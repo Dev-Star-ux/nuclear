@@ -1,0 +1,185 @@
+{
+  "moduleId": "hydrogen_spectrum",
+  "title": "Hydrogen Atomic Spectrum — Rydberg Formula — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Hydrogen emission lines come from electrons:",
+      "choices": [
+        "annihilating protons",
+        "jumping between levels",
+        "only vibrating molecules",
+        "orbiting with any energy"
+      ],
+      "answer": 1,
+      "explain": "ΔE = hf for transitions."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The Balmer series involves transitions ending at n = ____.",
+      "answer": "2",
+      "accept": [
+        "2",
+        "n=2"
+      ],
+      "explain": "Balmer: n→2."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If E₂ = −3.4 eV and E₃ = −1.51 eV, photon energy |ΔE| in eV ≈?",
+      "answer": 1.89,
+      "tolerance": 0.05,
+      "unit": "eV",
+      "explain": "3.4 − 1.51 = 1.89 eV."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Hydrogen emission lines come from electrons. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: orbiting with any energy",
+        "The law requires: ΔE = hf for transitions.",
+        "The law requires: annihilating protons",
+        "The law requires: only vibrating molecules"
+      ],
+      "answer": 1,
+      "explain": "ΔE = hf for transitions."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Charge Z and mass number A are conserved (photons carry neither).",
+        "Each bright line is a photon emitted when the electron drops from level n₂ to n₁.",
+        "A beam particle travels in a straight line until it strikes one.",
+        "Free electrons accelerate, ionize gas atoms, and start an avalanche."
+      ],
+      "answer": 1,
+      "explain": "Each bright line is a photon emitted when the electron drops from level n₂ to n₁."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "v = √(2·(e/m)·V_acc) · balance: v = E/B",
+        "(1)/( )=R_H ( 1n_1^2- 1n_2^2 )",
+        "dM/dt = γ M × B − (M_x/T2, M_y/T2, (M_z−M₀)/T1) · f_L = γB₀/2π",
+        "I_CL V^3/2 (space-charge limited)"
+      ],
+      "answer": 1,
+      "explain": "(1)/( )=R_H ( 1n_1^2- 1n_2^2 )"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Green: D+T fusion moves up from light A.",
+        "2D: energy ladder with coloured transition arrows and emission strip.",
+        "Markers show 1×, 2×, 3× half-life.",
+        "Raise the gradient and the two piles move apart."
+      ],
+      "answer": 1,
+      "explain": "2D: energy ladder with coloured transition arrows and emission strip."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Hydrogen Atomic Spectrum — Rydberg Formula, what does “Upper level n₂” change?",
+      "choices": [
+        "Aluminium is 13. Copper is 29. Zinc is 30.",
+        "Electron drops from n₂ to the series ground level n₁.",
+        "Only affects the mesh material — smaller holes shield better.",
+        "Known, adjustable resistor used to null the bridge."
+      ],
+      "answer": 1,
+      "explain": "Electron drops from n₂ to the series ground level n₁."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Hydrogen Atomic Spectrum — Rydberg Formula actually require?",
+      "choices": [
+        "At low p·d electrons lack enough collisions to ionize; at high p·d they collide too often to gain enough energy between collisions — both raise V_b, leaving a minimum in between.",
+        "The law requires: ΔE = hf for transitions.",
+        "The law requires: Δx Δp ≥ ħ/2.",
+        "Spin and orbit can sit two ways, so one jump has two energies."
+      ],
+      "answer": 1,
+      "explain": "The law requires: ΔE = hf for transitions."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Put the cool gas in front of the rainbow and dark lines appear in exactly those places.",
+        "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |ψ|².",
+        "Balmer, Lyman, and Paschen series follow 1/λ = R_H(1/n₁² − 1/n₂²).",
+        "Plot λ vs speed or energy (MatterWaveX-style), watch the matter wave, and let an AI discover h."
+      ],
+      "answer": 2,
+      "explain": "Balmer, Lyman, and Paschen series follow 1/λ = R_H(1/n₁² − 1/n₂²)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Hydrogen Atomic Spectrum — Rydberg Formula use the measured law?",
+      "choices": [
+        "Wien's law links peak wavelength and temperature: λ_max = b/T.",
+        "For a Gaussian packet the product Δx·Δp equals ħ/2 exactly.",
+        "Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor R_H.",
+        "The AI fits E(t) ≈ 100 − rate·t to noisy samples and grid-searches the decay rate."
+      ],
+      "answer": 2,
+      "explain": "Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor R_H."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Parallel atomic planes separated by d. Specular reflection plus interference produces Bragg peaks — wave nature of X-rays.",
+        "Single proton — hydrogen is the simplest atom.",
+        "Negative plate completes the capacitor gap that deflects the beam.",
+        "High-speed electrons slam into metal — sudden deceleration emits X-rays."
+      ],
+      "answer": 1,
+      "explain": "Single proton — hydrogen is the simplest atom."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Hydrogen Atomic Spectrum — Rydberg Formula make?",
+      "choices": [
+        "Finite light/statistics broaden peaks (FWHM).",
+        "The Rydberg formula links wavelength to the quantum numbers.",
+        "It splits uranium atoms (fission).",
+        "When both midpoints are at the same voltage, no current flows through the galvanometer — the bridge is balanced."
+      ],
+      "answer": 1,
+      "explain": "The Rydberg formula links wavelength to the quantum numbers."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Solid: lines end on the cage with induced +/−.",
+        "3D: Bohr orbits + ladder + spectrum panel.",
+        "Orange pieces flying out = fission fragments.",
+        "Green badges show what each sensor sees."
+      ],
+      "answer": 1,
+      "explain": "3D: Bohr orbits + ladder + spectrum panel."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

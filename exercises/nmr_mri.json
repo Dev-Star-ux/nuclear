@@ -1,0 +1,186 @@
+{
+  "moduleId": "nmr_mri",
+  "title": "NMR / MRI — Bloch Simulator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "After a 90° RF pulse, magnetisation lies mainly in the:",
+      "choices": [
+        "zero field direction",
+        "longitudinal direction only",
+        "transverse plane (M⊥)",
+        "RF coil axis only"
+      ],
+      "answer": 2,
+      "explain": "90° tips M from +z into the xy plane — FID is detected."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Transverse magnetisation decays with time constant ____.",
+      "answer": "T2",
+      "accept": [
+        "T2",
+        "T₂",
+        "t2"
+      ],
+      "explain": "FID envelope ∝ exp(−t/T2)."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "Proton γ ≈ 42.58 MHz/T. At B₀ = 1.5 T, Larmor frequency in MHz is approximately?",
+      "answer": 63.87,
+      "tolerance": 0.5,
+      "unit": "MHz",
+      "explain": "f = γB₀ ≈ 42.58 × 1.5 ≈ 64 MHz."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. After a 90° RF pulse, magnetisation lies mainly in the. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: RF coil axis only",
+        "The law requires: zero field direction",
+        "The law requires: longitudinal direction only",
+        "The law requires: 90° tips M from +z into the xy plane — FID is detected."
+      ],
+      "answer": 3,
+      "explain": "90° tips M from +z into the xy plane — FID is detected."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of NMR / MRI — Bloch Simulator?",
+      "choices": [
+        "Diagonalising gives approximate quantized energies.",
+        "Nuclear spins align with B₀ (longitudinal M_z).",
+        "Stable species form a valley of stability; radioactive ones decay by α, β⁻, β⁺, or other modes toward that valley.",
+        "AC and wave optics use e^iωt phasors."
+      ],
+      "answer": 1,
+      "explain": "Nuclear spins align with B₀ (longitudinal M_z)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to NMR / MRI — Bloch Simulator?",
+      "choices": [
+        "u(λ,T) = 8πhc/λ⁵ · 1/(e^hc/λkT−1) · λ_max T = b",
+        "u(λ,T) = 8πhc/λ⁵ · 1/(e^hc/λkT−1)",
+        "Q = It n = (Q)/(zF) m = (I t M)/(zF)",
+        "dM/dt = γ M × B − (M_x/T2, M_y/T2, (M_z−M₀)/T1) · f_L = γB₀/2π"
+      ],
+      "answer": 3,
+      "explain": "dM/dt = γ M × B − (M_x/T2, M_y/T2, (M_z−M₀)/T1) · f_L = γB₀/2π"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in NMR / MRI — Bloch Simulator?",
+      "choices": [
+        "Sweep g, A, and number of equivalent nuclei.",
+        "2D: Bloch sphere side view + FID plot.",
+        "Grey = U-238 (usually absorbs/scatters).",
+        "Compare measured λ with theory."
+      ],
+      "answer": 1,
+      "explain": "2D: Bloch sphere side view + FID plot."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In NMR / MRI — Bloch Simulator, what does “Static field B₀” change?",
+      "choices": [
+        "100–10,000 nuclei. Above ~400, the grid shows a subsample; the count is still fully probabilistic.",
+        "Stronger B₀ → higher Larmor frequency (MHz scale for protons).",
+        "Gray–Scott kill rate. Together with F it selects the pattern.",
+        "Supply voltage across the top-bottom diagonal. At true balance, V does not change the null."
+      ],
+      "answer": 1,
+      "explain": "Stronger B₀ → higher Larmor frequency (MHz scale for protons)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does NMR / MRI — Bloch Simulator actually require?",
+      "choices": [
+        "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+        "v = 8.854e-12 × 78 × (−0.05) × 1e5 / 1e-3 ≈ −3.45e-3 m/s; magnitude ≈ 3.45×10⁻³ m/s.",
+        "90° tips M from +z into the xy plane — FID is detected.",
+        "Because each stage multiplies the electron count by a factor δ, so G = δ^n compounds stage after stage"
+      ],
+      "answer": 2,
+      "explain": "90° tips M from +z into the xy plane — FID is detected."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches NMR / MRI — Bloch Simulator?",
+      "choices": [
+        "An AI reads the isotope pattern and identifies which element the sample is.",
+        "Dual 2D|3D Bloch lab: RF 90°/180° pulses, T1/T2 relaxation, Larmor precession, FID trace, tissue presets.",
+        "An AI discovers the prism refractive index n from line positions.",
+        "∂u/∂t=D∇²u — hot pulse spreading in 1D or 2D."
+      ],
+      "answer": 1,
+      "explain": "Dual 2D|3D Bloch lab: RF 90°/180° pulses, T1/T2 relaxation, Larmor precession, FID trace, tissue presets."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does NMR / MRI — Bloch Simulator use the measured law?",
+      "choices": [
+        "The AI receives noisy peak-angle measurements at different voltages.",
+        "Energies in a box scale as E_n ∝ n²/a².",
+        "For each measurement the AI predicts λ = h/p and scores how well h explains all points.",
+        "After a 90° pulse the FID envelope decays as exp(−t/T2)."
+      ],
+      "answer": 3,
+      "explain": "After a 90° pulse the FID envelope decays as exp(−t/T2)."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in NMR / MRI — Bloch Simulator?",
+      "choices": [
+        "Physical qubit inside a cryostat / vacuum stack — isolation and control.",
+        "Static magnetic field — sets Larmor frequency f = γB₀/2π.",
+        "High-speed electrons slam into metal — sudden deceleration emits X-rays.",
+        "Localized mass m moving with momentum p. The glowing ribbon is its de Broglie matter wave λ = h/p."
+      ],
+      "answer": 1,
+      "explain": "Static magnetic field — sets Larmor frequency f = γB₀/2π."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of NMR / MRI — Bloch Simulator make?",
+      "choices": [
+        "Same idea as Lab Canvas shielding.",
+        "True coincidences map the line of response; scatter and randoms add noise.",
+        "The leftover deflection then reveals the electron's charge-to-mass ratio.",
+        "An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while M_z recovers with T1."
+      ],
+      "answer": 3,
+      "explain": "An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while M_z recovers with T1."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab NMR / MRI — Bloch Simulator?",
+      "choices": [
+        "Widen resolution % to smear peaks.",
+        "3D: sphere, B₀, RF coil, MRI bore.",
+        "Laser raster on the drum; toner on the discharged arc; paper strip picks up the image; fuser green = bond OK.",
+        "2D: absorption vs B with peak markers."
+      ],
+      "answer": 1,
+      "explain": "3D: sphere, B₀, RF coil, MRI bore."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

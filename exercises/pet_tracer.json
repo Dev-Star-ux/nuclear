@@ -1,0 +1,186 @@
+{
+  "moduleId": "pet_tracer",
+  "title": "PET / Medical Tracer — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "PET imaging uses coincidence detection of:",
+      "choices": [
+        "alpha particles only",
+        "radio waves",
+        "511 keV gamma pairs from annihilation",
+        "visible light"
+      ],
+      "answer": 2,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ back-to-back."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Tracer activity falls as A(t) = A₀ e^(−____ t).",
+      "answer": "λ",
+      "accept": [
+        "λ",
+        "lambda"
+      ],
+      "explain": "Same exponential law as other decays."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "F-18 T½ ≈ 110 min. After 110 min, fraction remaining?",
+      "answer": 0.5,
+      "tolerance": 0.02,
+      "unit": "",
+      "explain": "One half-life → 50%."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. PET imaging uses coincidence detection of. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: radio waves",
+        "The law requires: visible light",
+        "The law requires: alpha particles only",
+        "The law requires: β⁺ annihilates with e⁻ → two 511 keV γ back-to-back."
+      ],
+      "answer": 3,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ back-to-back."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of PET / Medical Tracer?",
+      "choices": [
+        "Below the threshold frequency ν₀ = W/h, no electrons emerge regardless of intensity.",
+        "Positron emitters are produced in cyclotrons, injected, and imaged before they decay.",
+        "A Gaussian packet saturates Δx·Δp = ℏ/2.",
+        "Power P = VI is still large because I is large."
+      ],
+      "answer": 1,
+      "explain": "Positron emitters are produced in cyclotrons, injected, and imaged before they decay."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in PET / Medical Tracer?",
+      "choices": [
+        "Above: discrete ejection events.",
+        "Pink uptake fades as tracer decays.",
+        "Below T_c: expelled field + hovering magnet.",
+        "v-field heatmap evolves in time."
+      ],
+      "answer": 1,
+      "explain": "Pink uptake fades as tracer decays."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does PET / Medical Tracer actually require?",
+      "choices": [
+        "V_b is a function of the single variable p·d, not p or d individually.",
+        "in different 2p orbitals, with parallel spins",
+        "Fewer collisions in water → faster moderation in this teaching model.",
+        "511 keV gamma pairs from annihilation"
+      ],
+      "answer": 3,
+      "explain": "511 keV gamma pairs from annihilation"
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches PET / Medical Tracer?",
+      "choices": [
+        "One photon can eject one photoelectron — let an AI discover hc.",
+        "Short-lived β⁺ tracers (F-18 FDG) decay with known T½; annihilation γ pairs detected in a PET ring.",
+        "An AI discovers h from the KE vs frequency line.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 1,
+      "explain": "Short-lived β⁺ tracers (F-18 FDG) decay with known T½; annihilation γ pairs detected in a PET ring."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of PET / Medical Tracer make?",
+      "choices": [
+        "The pattern of landing positions — the mass spectrum — shows each isotope's mass and abundance, a fingerprint unique to the element.",
+        "β⁺ annihilates with e⁻ → two 511 keV γ in opposite directions — coincidence detection builds the scan.",
+        "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage.",
+        "(4) Transfer: another field pulls toner onto paper."
+      ],
+      "answer": 1,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ in opposite directions — coincidence detection builds the scan."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab PET / Medical Tracer?",
+      "choices": [
+        "Raise frequency past threshold — electrons appear instantly.",
+        "Radiation OFF: orbits look stable (unphysical).",
+        "In 3D follow the orange labels ①→⑤.",
+        "Purple lines = annihilation γ pair."
+      ],
+      "answer": 3,
+      "explain": "Purple lines = annihilation γ pair."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits PET / Medical Tracer?",
+      "choices": [
+        "It absorbs incident photons and ejects photoelectrons via the photoelectric effect",
+        "The law requires: Photoelectric absorption in matter.",
+        "β⁺ annihilates with e⁻ → two 511 keV γ back-to-back.",
+        "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released."
+      ],
+      "answer": 2,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ back-to-back."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these is the law used in PET / Medical Tracer?",
+      "choices": [
+        "k > 1 → each generation grows.",
+        "The rolling sphere's radius is the striking distance r_s, which depends on the prospective stroke current; the sphere's motion traces the boundary of the protected zone.",
+        "Same exponential law as other decays.",
+        "U-235 is fissile with slow neutrons."
+      ],
+      "answer": 2,
+      "explain": "Same exponential law as other decays."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which statement does PET / Medical Tracer actually require?",
+      "choices": [
+        "wavelength-dependent refraction",
+        "The law requires: ∂u/∂t=D∇²u is parabolic.",
+        "r_s = 10 · 10^0.65 ≈ 10 · 4.47 ≈ 44.7 m.",
+        "The law requires: β⁺ annihilates with e⁻ → two 511 keV γ back-to-back."
+      ],
+      "answer": 3,
+      "explain": "The law requires: β⁺ annihilates with e⁻ → two 511 keV γ back-to-back."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to PET / Medical Tracer?",
+      "choices": [
+        "Pink uptake fades as tracer decays.",
+        "Same exponential law as other decays.",
+        "β⁺ annihilates with e⁻ → two 511 keV γ in opposite directions — coincidence detection builds the scan.",
+        "Just inside the surface, B decays as B(x) = B₀ e^−x/λ_L over the London depth λ_L."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of PET / Medical Tracer."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

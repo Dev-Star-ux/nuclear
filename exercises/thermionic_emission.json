@@ -1,0 +1,199 @@
+{
+  "moduleId": "thermionic_emission",
+  "title": "Thermionic Emission — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Thermionic emission is best described as:",
+      "choices": [
+        "Photons ejecting electrons from a cold metal surface",
+        "Electrons tunneling through an insulator at any temperature",
+        "Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function",
+        "Electrons emitted only when the metal is negatively charged"
+      ],
+      "answer": 2,
+      "explain": "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "According to J = A T² e^(−W/k_BT), which change increases the saturated current density J the most?",
+      "choices": [
+        "None of these change J",
+        "Lowering T with W fixed",
+        "Raising T (since W/k_BT sits in the exponent)",
+        "Raising W with T fixed"
+      ],
+      "answer": 2,
+      "explain": "Because W/(k_BT) is in the exponent, J is extremely sensitive to T; raising W instead strongly suppresses emission."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "At low anode voltage the diode current is limited by the electron cloud near the cathode repelling further emission — this regime is called ____-limited.",
+      "answer": "space-charge",
+      "accept": [
+        "space-charge",
+        "space charge",
+        "Child-Langmuir"
+      ],
+      "explain": "At low V the current follows the Child-Langmuir V^1.5 law (space-charge-limited); at high V it saturates at the Richardson value (temperature-limited)."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "Using A = 6.0×10⁵ A/(m²·K²), T = 2000 K, W = 4.5 eV, k_B = 1.380649×10⁻²³ J/K, and 1 eV = 1.602176634×10⁻¹⁹ J, estimate J = A T² e^(−W/k_BT) in A/m² (answer as a power of 10, e.g. enter the coefficient rounded to 1 decimal times 10^n as a decimal number).",
+      "answer": 11,
+      "tolerance": 5,
+      "unit": "A/m²",
+      "explain": "W/(k_BT) = (4.5·1.602e-19)/(1.38e-23·2000) ≈ 26.1, so J ≈ 6.0e5 · (2000)² · e^(−26.1) ≈ 11 A/m² — a small but nonzero saturated current density at this temperature and work function."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Thermionic emission is best described as. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Electrons emitted only when the metal is negatively charged",
+        "The law requires: Electrons tunneling through an insulator at any temperature",
+        "The law requires: Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+        "The law requires: Photons ejecting electrons from a cold metal surface"
+      ],
+      "answer": 2,
+      "explain": "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Thermionic Emission?",
+      "choices": [
+        "Width sets Δx, momentum sets drift and λ, dispersion makes the packet spread — as in physics-simulations.org wave-packet demos.",
+        "Electrons in a metal sit behind a work-function barrier W.",
+        "That is true diamagnetism: the field that was present is pushed out, not frozen in.",
+        "Equations are true LaTeX (KaTeX), offline."
+      ],
+      "answer": 1,
+      "explain": "Electrons in a metal sit behind a work-function barrier W."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Thermionic Emission?",
+      "choices": [
+        "λ = 1 / (n·σ) · T = exp(−L / λ)",
+        "I_CL V^3/2 (space-charge limited)",
+        "λ_min = hc / (eV) · E_max = eV",
+        "v = √(2·(e/m)·V_acc) · balance: v = E/B"
+      ],
+      "answer": 1,
+      "explain": "I_CL V^3/2 (space-charge limited)"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Thermionic Emission?",
+      "choices": [
+        "2D: toggle ψ ↔ |ψ|² and watch amber bars fill the cyan curve.",
+        "Gold dot = operating point on the I–V curve.",
+        "2D: energy ladder with coloured transition arrows and emission strip.",
+        "Solar: more sunlight → more carriers → higher µA."
+      ],
+      "answer": 1,
+      "explain": "Gold dot = operating point on the I–V curve."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Thermionic Emission, what does “Cathode temperature” change?",
+      "choices": [
+        "Mean momentum ⟨p⟩ — controls drift speed and carrier wavelength.",
+        "Hotter cathode → far more electrons cross the work function barrier (exponential dependence).",
+        "Distance between cathode and anode.",
+        "Hotter filament → bluer peak in the rainbow."
+      ],
+      "answer": 1,
+      "explain": "Hotter cathode → far more electrons cross the work function barrier (exponential dependence)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Thermionic Emission actually require?",
+      "choices": [
+        "≈99.3% of natural U is ²³⁸U.",
+        "The law requires: Microwave quantum matches Zeeman splitting.",
+        "1080 is the next 120 hour mark after 1008. The repair at that same hour is not seen until 1200.",
+        "Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function"
+      ],
+      "answer": 3,
+      "explain": "Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function"
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Thermionic Emission?",
+      "choices": [
+        "Dual 2D|3D chain-reaction lab: k gauge, generation bars, U-235 grid, fragments & neutrons.",
+        "Heated cathode emits electrons over the work function; Richardson-Dushman J = A T² e^(−W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve.",
+        "Silver atoms fly through an uneven magnet.",
+        "Add electrons one at a time."
+      ],
+      "answer": 1,
+      "explain": "Heated cathode emits electrons over the work function; Richardson-Dushman J = A T² e^(−W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Thermionic Emission make?",
+      "choices": [
+        "Silver atoms fly between the poles of an uneven magnet.",
+        "A liquid at a high-voltage nozzle faces a grounded collector.",
+        "Heat the cathode and the high-energy tail of the thermal distribution can escape — thermionic emission.",
+        "Discretise −ℏ²/2m d²/dx² on a grid inside V=0 well."
+      ],
+      "answer": 2,
+      "explain": "Heat the cathode and the high-energy tail of the thermal distribution can escape — thermionic emission."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Thermionic Emission?",
+      "choices": [
+        "Raising n adds shells; raising ℓ adds lobes.",
+        "Filament brightens with T; electron dots race to the anode.",
+        "Plum pudding keeps angles small.",
+        "Photons mode: discrete hits sample the interference probability."
+      ],
+      "answer": 1,
+      "explain": "Filament brightens with T; electron dots race to the anode."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Thermionic Emission, what does “Work function” change?",
+      "choices": [
+        "Hotter → brighter, peak at shorter wavelength.",
+        "Starting displacement (v₀ = 0).",
+        "Lower work function → easier emission at the same temperature.",
+        "DEP force scales with the cube of particle radius."
+      ],
+      "answer": 2,
+      "explain": "Lower work function → easier emission at the same temperature."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Thermionic Emission?",
+      "choices": [
+        "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+        "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+        "Equal steps in Z are equal steps along the straight line.",
+        "R = FWHM/E; often given in % at 662 keV for NaI."
+      ],
+      "answer": 1,
+      "explain": "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

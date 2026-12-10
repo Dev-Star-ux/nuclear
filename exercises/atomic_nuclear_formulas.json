@@ -1,0 +1,187 @@
+{
+  "moduleId": "atomic_nuclear_formulas",
+  "title": "Atomic & Nuclear Formulas — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Binding energy of a nucleus is most directly related to:",
+      "choices": [
+        "room temperature",
+        "only the proton charge",
+        "Avogadro’s number alone",
+        "mass defect × c²"
+      ],
+      "answer": 3,
+      "explain": "B = Δm c² from the mass defect relative to free nucleons."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The radioactive decay law is N(t) = N₀ e^(−____ t).",
+      "answer": "λ",
+      "accept": [
+        "λ",
+        "lambda",
+        "Λ"
+      ],
+      "explain": "λ is the decay constant; T½ = ln2/λ."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If T½ = 2.0 h, what is λ in h⁻¹? (ln2 ≈ 0.693)",
+      "answer": 0.3465,
+      "tolerance": 0.01,
+      "unit": "h⁻¹",
+      "explain": "λ = ln2 / T½ = 0.693/2 ≈ 0.3465 h⁻¹."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Binding energy of a nucleus is most directly related to. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Avogadro’s number alone",
+        "The law requires: B = Δm c² from the mass defect relative to free nucleons.",
+        "The law requires: only the proton charge",
+        "The law requires: room temperature"
+      ],
+      "answer": 1,
+      "explain": "B = Δm c² from the mass defect relative to free nucleons."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Atomic & Nuclear Formulas?",
+      "choices": [
+        "After many detections the histogram converges to |ψ_n(x)|².",
+        "This handbook opens with conservation laws, atomic models, duality, quantum postulates, and nuclear ideas — then lists the working formulas.",
+        "Dielectrophoresis (DEP): a neutral but polarizable particle in a non-uniform field feels F ∝ r³ Re[CM] ∇(E²) — toward high field if Re[CM] > 0, away if negative.",
+        "Target atoms present an effective cross-section σ."
+      ],
+      "answer": 1,
+      "explain": "This handbook opens with conservation laws, atomic models, duality, quantum postulates, and nuclear ideas — then lists the working formulas."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Atomic & Nuclear Formulas?",
+      "choices": [
+        "2D and 3D: source → slits → screen.",
+        "Green pulses = counted · red = lost in τ.",
+        "Use topic chips: start with “Basic principles & theories”, then constants, atoms, QM, nuclei, decay, fission.",
+        "Grey = U-238 (usually absorbs/scatters)."
+      ],
+      "answer": 2,
+      "explain": "Use topic chips: start with “Basic principles & theories”, then constants, atoms, QM, nuclei, decay, fission."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Atomic & Nuclear Formulas, what does “Topics” change?",
+      "choices": [
+        "Magnetic field from the coils — deflects the beam down.",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate.",
+        "Speeds up the electrons (higher = faster beam).",
+        "Filter the handbook or jump to a section."
+      ],
+      "answer": 3,
+      "explain": "Filter the handbook or jump to a section."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Atomic & Nuclear Formulas actually require?",
+      "choices": [
+        "The law requires: A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so…",
+        "≈99.3% of natural U is ²³⁸U.",
+        "B = Δm c² from the mass defect relative to free nucleons.",
+        "Spontaneous emission is the electron falling by itself."
+      ],
+      "answer": 2,
+      "explain": "B = Δm c² from the mass defect relative to free nucleons."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Atomic & Nuclear Formulas?",
+      "choices": [
+        "Short-lived β⁺ tracers (F-18 FDG) decay with known T½; annihilation γ pairs detected in a PET ring.",
+        "Handbook of core principles and equations — rendered with offline LaTeX (KaTeX).",
+        "Classically the beam would smear.",
+        "Accelerate electrons through a gas-filled tube."
+      ],
+      "answer": 1,
+      "explain": "Handbook of core principles and equations — rendered with offline LaTeX (KaTeX)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Atomic & Nuclear Formulas make?",
+      "choices": [
+        "The wave equation governs ripples, sound, and EM waves.",
+        "²²²Rn is a gas that can accumulate indoors.",
+        "Equations are true LaTeX (KaTeX), offline.",
+        "AC and wave optics use e^iωt phasors."
+      ],
+      "answer": 2,
+      "explain": "Equations are true LaTeX (KaTeX), offline."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Atomic & Nuclear Formulas?",
+      "choices": [
+        "R³ = (5×10⁻⁶)³ = 1.25×10⁻¹⁶ m³. ε₀γR³ ≈ 8.854e-12 × 0.072 × 1.25e-16 ≈ 7.97e-29. √(...) ≈ 8.9×10⁻¹⁵. q_R = 8π × 8.9×10⁻¹⁵ ≈ 2.2×10⁻¹³ C ≈ 0.22×10⁻¹² C.",
+        "λ is the decay constant; T½ = ln2/λ.",
+        "orbit the nucleus like planets",
+        "thermal efficiency is much higher"
+      ],
+      "answer": 1,
+      "explain": "λ is the decay constant; T½ = ln2/λ."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Atomic & Nuclear Formulas?",
+      "choices": [
+        "Electrophoresis moves the charged particle itself; electroosmosis moves the bulk fluid via the wall's double layer",
+        "λ = ln2 / T½ = 0.693/2 ≈ 0.3465 h⁻¹.",
+        "Charge time t = R·C·ln[V_supply/(V_supply−V_b)] grows with both R and C, and frequency f = 1/t, so a longer charge time means a lower spark frequency.",
+        "Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet."
+      ],
+      "answer": 1,
+      "explain": "λ = ln2 / T½ = 0.693/2 ≈ 0.3465 h⁻¹."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which statement does Atomic & Nuclear Formulas actually require?",
+      "choices": [
+        "The law requires: Interference vs photon detection.",
+        "So it dissolves (Cu → Cu²⁺ + 2e⁻), replenishing Cu²⁺ and keeping the bath concentration roughly constant",
+        "The law requires: B = Δm c² from the mass defect relative to free nucleons.",
+        "R = FWHM/E; often given in % at 662 keV for NaI."
+      ],
+      "answer": 2,
+      "explain": "The law requires: B = Δm c² from the mass defect relative to free nucleons."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Atomic & Nuclear Formulas?",
+      "choices": [
+        "The law requires: B = Δm c² from the mass defect relative to free nucleons.",
+        "Bright bands where path difference = m lambda.",
+        "Handbook of core principles and equations — rendered with offline LaTeX (KaTeX).",
+        "Equations are true LaTeX (KaTeX), offline."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Atomic & Nuclear Formulas."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

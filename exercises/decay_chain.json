@@ -1,0 +1,187 @@
+{
+  "moduleId": "decay_chain",
+  "title": "U-238 Decay Series — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "The U-238 series ends at stable:",
+      "choices": [
+        "¹⁴C",
+        "²³⁸U",
+        "²²²Rn forever",
+        "²⁰⁶Pb"
+      ],
+      "answer": 3,
+      "explain": "Chain terminates at lead-206 after many α and β steps."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "²²²Rn is a ____ — relevant to indoor air.",
+      "answer": "gas",
+      "accept": [
+        "gas",
+        "noble gas",
+        "radon gas"
+      ],
+      "explain": "Radon is a gaseous decay product that can accumulate."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If one step has T½ = 3.82 d, after 3.82 d what fraction of that isotope remains?",
+      "answer": 0.5,
+      "tolerance": 0.02,
+      "unit": "",
+      "explain": "One half-life → 50% remain."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. The U-238 series ends at stable. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: ²²²Rn forever",
+        "The law requires: ¹⁴C",
+        "The law requires: Chain terminates at lead-206 after many α and β steps.",
+        "The law requires: ²³⁸U"
+      ],
+      "answer": 2,
+      "explain": "Chain terminates at lead-206 after many α and β steps."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of U-238 Decay Series?",
+      "choices": [
+        "Beta decay converts n→p (β⁻, ΔZ=+1) or p→n (β⁺, ΔZ=−1).",
+        "Below the threshold frequency ν₀ = W/h, no electrons emerge regardless of intensity.",
+        "Hot solids emit a continuous spectrum (every wavelength present).",
+        "U-238 decays through a long chain of α and β steps."
+      ],
+      "answer": 3,
+      "explain": "U-238 decays through a long chain of α and β steps."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to U-238 Decay Series?",
+      "choices": [
+        "r_n = n² a₀ · E_n = −13.6/n² eV · 1/λ = R_H(1/n₁² − 1/n₂²)",
+        "Each step: N → N e^(−λt) with its own T½",
+        "v = √(2·(e/m)·V_acc) · balance: v = E/B",
+        "(1)/( )=R_H ( 1n_1^2- 1n_2^2 )"
+      ],
+      "answer": 1,
+      "explain": "Each step: N → N e^(−λt) with its own T½"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in U-238 Decay Series?",
+      "choices": [
+        "Look for gold-marked U / Pu / Th / Ra (decay series).",
+        "3D: particle rides a glowing wave ribbon; yellow ticks mark one λ.",
+        "The teal path highlights the series on the chart.",
+        "Activity plot shows approach to secular equilibrium."
+      ],
+      "answer": 3,
+      "explain": "Activity plot shows approach to secular equilibrium."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does U-238 Decay Series actually require?",
+      "choices": [
+        "The atoms landed in two piles: spin +½ and spin −½.",
+        "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium'…",
+        "Chain terminates at lead-206 after many α and β steps.",
+        "Selection: often more activity — teaching qualitative."
+      ],
+      "answer": 2,
+      "explain": "Chain terminates at lead-206 after many α and β steps."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches U-238 Decay Series?",
+      "choices": [
+        "Corona wire charges dust, field drifts it onto grounded plates: Deutsch-Anderson collection efficiency vs particle size.",
+        "Hollow conductor in an external field E₀: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all.",
+        "A single spectral line splits into three when the atom sits in a magnetic field.",
+        "Full teaching chain from ²³⁸U to stable ²⁰⁶Pb — radon branch and secular equilibrium context."
+      ],
+      "answer": 3,
+      "explain": "Full teaching chain from ²³⁸U to stable ²⁰⁶Pb — radon branch and secular equilibrium context."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of U-238 Decay Series make?",
+      "choices": [
+        "A galvanometer connects the midpoints.",
+        "²²²Rn is a gas that can accumulate indoors.",
+        "The inner electron feels a charge of about Z−1, because the other K electron screens the nucleus.",
+        "After one half-life, about half remain; after two, about a quarter — with random statistical variation around that average."
+      ],
+      "answer": 1,
+      "explain": "²²²Rn is a gas that can accumulate indoors."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits U-238 Decay Series?",
+      "choices": [
+        "The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free",
+        "β⁺ annihilates with e⁻ → two back-to-back 511 keV photons.",
+        "Radon is a gaseous decay product that can accumulate.",
+        "The atoms landed in two piles: spin +½ and spin −½."
+      ],
+      "answer": 2,
+      "explain": "Radon is a gaseous decay product that can accumulate."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these does the principle of U-238 Decay Series require?",
+      "choices": [
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "The series ends at stable lead-206.",
+        "One photon frees at most one electron, and only if it carries more than the metal's work function φ.",
+        "Collection efficiency follows Deutsch–Anderson: η = 1 − exp(−wA/Q)."
+      ],
+      "answer": 1,
+      "explain": "The series ends at stable lead-206."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these is the law used in U-238 Decay Series?",
+      "choices": [
+        "It decreases — charging takes longer, so sparks occur less often",
+        "The law requires: Chain terminates at lead-206 after many α and β steps.",
+        "The law requires: k > 1 → each generation grows.",
+        "B(λ_L) = B_0 e^(−λ_L/λ_L) = B_0/e ≈ 0.368 B_0, about 37% of the surface value."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Chain terminates at lead-206 after many α and β steps."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to U-238 Decay Series?",
+      "choices": [
+        "The law requires: Chain terminates at lead-206 after many α and β steps.",
+        "Lights up when nλ = 2d sin θ — constructive interference.",
+        "Activity plot shows approach to secular equilibrium.",
+        "Radon is a gaseous decay product that can accumulate."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of U-238 Decay Series."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,190 @@
+{
+  "moduleId": "geiger_counter",
+  "title": "Geiger Counter & Sources — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Doubling distance in open geometry (fixed source) typically reduces rate by about:",
+      "choices": [
+        "2× only",
+        "4× (inverse square)",
+        "no change",
+        "exactly 8× always"
+      ],
+      "answer": 1,
+      "explain": "Flux ∝ 1/r² → rate ∝ 1/r²."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Shielding reduces intensity as I = I₀ e^(−____ x).",
+      "answer": "μ",
+      "accept": [
+        "μ",
+        "mu",
+        "mu x"
+      ],
+      "explain": "μ = linear attenuation coefficient."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If rate is 400 cps at 1 m, at 2 m (same geometry) rate is about?",
+      "answer": 100,
+      "tolerance": 5,
+      "unit": "cps",
+      "explain": "400×(1/2)² = 100."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Doubling distance in open geometry (fixed source) typically reduces rate by about. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: 2× only",
+        "The law requires: exactly 8× always",
+        "The law requires: Flux ∝ 1/r² → rate ∝ 1/r².",
+        "The law requires: no change"
+      ],
+      "answer": 2,
+      "explain": "Flux ∝ 1/r² → rate ∝ 1/r²."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Geiger Counter & Sources?",
+      "choices": [
+        "A rare sharp kink is a close encounter with a tiny nucleus.",
+        "The side colours move farther apart as the field gets stronger.",
+        "Geiger–Müller tubes detect ionizing radiation as discrete clicks.",
+        "This lab shows that general process — not reactor control hardware."
+      ],
+      "answer": 2,
+      "explain": "Geiger–Müller tubes detect ionizing radiation as discrete clicks."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Geiger Counter & Sources?",
+      "choices": [
+        "Plotted functions; product shows orthogonality when distinct.",
+        "Eigenstates only change colour (global phase).",
+        "Shrink σₓ → position peak narrows, momentum peak widens.",
+        "Shield slab between source and tube cuts rate."
+      ],
+      "answer": 3,
+      "explain": "Shield slab between source and tube cuts rate."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Geiger Counter & Sources actually require?",
+      "choices": [
+        "The law requires: Δt·Δω uncertainty.",
+        "The law requires: Standard weight on [-1,1].",
+        "μ = linear attenuation coefficient.",
+        "Capture cross-sections peak at thermal energies; moderators help fast beams."
+      ],
+      "answer": 2,
+      "explain": "μ = linear attenuation coefficient."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Geiger Counter & Sources?",
+      "choices": [
+        "Choose an isotope (C-14…), set N₀ up to 10,000, and watch probabilistic decay — green bars vs the ideal exponential law.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model.",
+        "Most go straight; rare kinks reveal a nucleus.",
+        "ψₙ(x) and |ψ|² for n=0…6; Eₙ=(n+½)ℏω."
+      ],
+      "answer": 1,
+      "explain": "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Geiger Counter & Sources make?",
+      "choices": [
+        "Target atoms present an effective cross-section σ.",
+        "The Planck curve is the measured blackbody spectrum.",
+        "Count rate drops with distance (~1/r² geometry) and falls exponentially through absorber (μ·x).",
+        "An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while M_z recovers with T1."
+      ],
+      "answer": 2,
+      "explain": "Count rate drops with distance (~1/r² geometry) and falls exponentially through absorber (μ·x)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which full statement fits Geiger Counter & Sources?",
+      "choices": [
+        "σ is an effective area for scattering.",
+        "The law requires: Flux ∝ 1/r² → rate ∝ 1/r².",
+        "Radiation damping collapses orbits.",
+        "Viscoelastic resistance keeps the jet intact; the whipping instability stretches and thins it into a long nanofiber rather than letting it fragment into droplets."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Flux ∝ 1/r² → rate ∝ 1/r²."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Geiger Counter & Sources?",
+      "choices": [
+        "μ = linear attenuation coefficient.",
+        "Centre of the highlighted wavelength band.",
+        "Shield slab between source and tube cuts rate.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Geiger Counter & Sources."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Geiger Counter & Sources?",
+      "choices": [
+        "The law requires: Flux ∝ 1/r² → rate ∝ 1/r².",
+        "Charge Z and mass number A are conserved (photons carry neither).",
+        "Geiger–Müller tubes detect ionizing radiation as discrete clicks.",
+        "Shield slab between source and tube cuts rate."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Geiger Counter & Sources."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Geiger Counter & Sources?",
+      "choices": [
+        "Geiger–Müller tubes detect ionizing radiation as discrete clicks.",
+        "μ = linear attenuation coefficient.",
+        "Shield slab between source and tube cuts rate.",
+        "Chain terminates at lead-206 after many α and β steps."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of Geiger Counter & Sources."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of Geiger Counter & Sources?",
+      "choices": [
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model.",
+        "The law requires: Flux ∝ 1/r² → rate ∝ 1/r².",
+        "Count rate drops with distance (~1/r² geometry) and falls exponentially through absorber (μ·x).",
+        "Add rotating phasors e^iφ; see resultant wave."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of Geiger Counter & Sources."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

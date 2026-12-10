@@ -1,0 +1,186 @@
+{
+  "moduleId": "rutherford",
+  "title": "Rutherford Scattering — the Nucleus — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Rutherford scattering showed the atom’s positive charge is:",
+      "choices": [
+        "spread uniformly (Thomson plum pudding)",
+        "concentrated in a tiny nucleus",
+        "zero",
+        "on the electron cloud only"
+      ],
+      "answer": 1,
+      "explain": "Large-angle α scatters require a compact massive nucleus."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The projectile in Rutherford’s classic experiment was an ____ particle.",
+      "answer": "alpha",
+      "accept": [
+        "alpha",
+        "α",
+        "helium nucleus"
+      ],
+      "explain": "α particles from radioactive sources."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If closest approach distance scales as 1/E, and E doubles, closest approach becomes what factor of the original?",
+      "answer": 0.5,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "d ∝ 1/E ⇒ half."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Rutherford scattering showed the atom’s positive charge is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: on the electron cloud only",
+        "The law requires: zero",
+        "The law requires: spread uniformly (Thomson plum pudding)",
+        "The law requires: Large-angle α scatters require a compact massive nucleus."
+      ],
+      "answer": 3,
+      "explain": "Large-angle α scatters require a compact massive nucleus."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Rutherford Scattering — the Nucleus?",
+      "choices": [
+        "Silver atoms fly between the poles of an uneven magnet.",
+        "Positively-charged alpha particles are repelled by the atom's positive charge.",
+        "Dielectrophoresis (DEP): a neutral but polarizable particle in a non-uniform field feels F ∝ r³ Re[CM] ∇(E²) — toward high field if Re[CM] > 0, away if negative.",
+        "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy."
+      ],
+      "answer": 1,
+      "explain": "Positively-charged alpha particles are repelled by the atom's positive charge."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Rutherford Scattering — the Nucleus?",
+      "choices": [
+        "Heat from fission → steam → spinning turbine → electricity",
+        "n = (m)/(1+m ) m = (n)/(1-n )",
+        "r = √(2·m·V / q) / B → r ∝ √m",
+        "N(θ) ∝ Z² / sin⁴(θ/2) · b = (D/2)·cot(θ/2)"
+      ],
+      "answer": 3,
+      "explain": "N(θ) ∝ Z² / sin⁴(θ/2) · b = (D/2)·cot(θ/2)"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Rutherford Scattering — the Nucleus?",
+      "choices": [
+        "Heatmap or curve flattens over time.",
+        "Reset to see a new noisy path.",
+        "Shorten τ: the decay curve dies faster and the Lorentzian spectrum gets wider.",
+        "Switch to Nuclear atom and Gold — watch back-scatter in the histogram."
+      ],
+      "answer": 3,
+      "explain": "Switch to Nuclear atom and Gold — watch back-scatter in the histogram."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Rutherford Scattering — the Nucleus, what does “Alpha energy” change?",
+      "choices": [
+        "Shape of the energy landscape the particle feels.",
+        "More photons per second → more ejected electrons, same max KE (quantum signature).",
+        "Higher energy → smaller scattering angles (faster alphas).",
+        "Photon energy = h·f. Below threshold → no electrons."
+      ],
+      "answer": 2,
+      "explain": "Higher energy → smaller scattering angles (faster alphas)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Rutherford Scattering — the Nucleus actually require?",
+      "choices": [
+        "The law requires: Accelerating charges radiate classically.",
+        "The law requires: Narrower packet ⇒ broader Δk.",
+        "samples a classical bit and collapses the state",
+        "concentrated in a tiny nucleus"
+      ],
+      "answer": 3,
+      "explain": "concentrated in a tiny nucleus"
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Rutherford Scattering — the Nucleus?",
+      "choices": [
+        "Scintillation MCA spectrum: photopeak, Compton continuum & edge, backscatter, and energy resolution (FWHM).",
+        "AI recovers T2 from decay envelope.",
+        "Plot λ vs speed or energy (MatterWaveX-style), watch the matter wave, and let an AI discover h.",
+        "PhET-style 2D + 3D dual lab: plum pudding vs nuclear atom, α trajectories, θ histogram; 3D beam with click tips; AI deduces Z from N(θ)."
+      ],
+      "answer": 3,
+      "explain": "PhET-style 2D + 3D dual lab: plum pudding vs nuclear atom, α trajectories, θ histogram; 3D beam with click tips; AI deduces Z from N(θ)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Rutherford Scattering — the Nucleus use the measured law?",
+      "choices": [
+        "The AI tries different values of h and scores how well each predicts the noisy KE measurements.",
+        "In the particle picture, photon energy is E = hν — one constant links every frequency.",
+        "Rutherford's law says the count at each angle follows N ∝ Z²/sin⁴(θ/2) — the only unknown is the nuclear charge Z.",
+        "At resonance the field satisfies hν = gμ_BB."
+      ],
+      "answer": 2,
+      "explain": "Rutherford's law says the count at each angle follows N ∝ Z²/sin⁴(θ/2) — the only unknown is the nuclear charge Z."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Rutherford Scattering — the Nucleus?",
+      "choices": [
+        "Positive plate creates an upward electric force on the negative electron beam.",
+        "Tiny dense core with charge +Z. Coulomb repulsion deflects incoming alpha particles.",
+        "Schrödinger equation pushes ψ forward in time.",
+        "Continuous: full rainbow. Gas lamp: sharp emission lines at fixed positions."
+      ],
+      "answer": 1,
+      "explain": "Tiny dense core with charge +Z. Coulomb repulsion deflects incoming alpha particles."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Rutherford Scattering — the Nucleus make?",
+      "choices": [
+        "Transmission drops exponentially with barrier width.",
+        "A slow neutron can split a uranium-235 nucleus into two lighter fragments, free 2–3 more neutrons, and release about 200 MeV.",
+        "In Thomson's plum pudding model the charge is spread out — alphas barely bend.",
+        "Narrow pulses have broad spectra (uncertainty principle)."
+      ],
+      "answer": 2,
+      "explain": "In Thomson's plum pudding model the charge is spread out — alphas barely bend."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Rutherford Scattering — the Nucleus?",
+      "choices": [
+        "Click Uranium — see isotopes, B/A, and both natural series.",
+        "Red dashed line = repulsion.",
+        "Bottom plot is Einstein KE vs f.",
+        "Plum pudding keeps angles small."
+      ],
+      "answer": 3,
+      "explain": "Plum pudding keeps angles small."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,186 @@
+{
+  "moduleId": "infinite_well",
+  "title": "Infinite Square Well — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Infinite square well energies are Eₙ ∝",
+      "choices": [
+        "1/n",
+        "n",
+        "n³",
+        "n²"
+      ],
+      "answer": 3,
+      "explain": "Eₙ = n² π² ħ² / (2 m L²)."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "ψ = 0 at the ____ of an infinite well.",
+      "answer": "walls",
+      "accept": [
+        "walls",
+        "boundaries",
+        "edges"
+      ],
+      "explain": "Boundary condition."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "E₂ / E₁ for the infinite well equals?",
+      "answer": 4,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "(2/1)² = 4."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Infinite square well energies are Eₙ ∝. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: n³",
+        "The law requires: 1/n",
+        "The law requires: n",
+        "The law requires: Eₙ = n² π² ħ² / (2 m L²)."
+      ],
+      "answer": 3,
+      "explain": "Eₙ = n² π² ħ² / (2 m L²)."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Infinite Square Well?",
+      "choices": [
+        "In a PWR the water that touches the fuel stays in a closed loop and never mixes with the steam that spins the turbine.",
+        "A nuclear power plant does not burn fuel like coal.",
+        "Ionising alphas leave white droplet trails.",
+        "A particle between infinite walls has standing-wave eigenstates ψ_n ∝ sin(nπx/a)."
+      ],
+      "answer": 3,
+      "explain": "A particle between infinite walls has standing-wave eigenstates ψ_n ∝ sin(nπx/a)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Infinite Square Well?",
+      "choices": [
+        "The bottom card follows the field slider.",
+        "A 1+2 superposition breathes as relative phase evolves.",
+        "Widen d → fringes squeeze; raise λ → fringes spread.",
+        "3D: detector glows when constructive."
+      ],
+      "answer": 1,
+      "explain": "A 1+2 superposition breathes as relative phase evolves."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Infinite Square Well, what does “Select eigenstate n” change?",
+      "choices": [
+        "X-band ≈ 9.5 GHz — sets resonance field via hν = gμ_BB.",
+        "Sets a single energy eigenstate (clears other amplitudes).",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate.",
+        "Scattering angle measured from the surface."
+      ],
+      "answer": 1,
+      "explain": "Sets a single energy eigenstate (clears other amplitudes)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Infinite Square Well actually require?",
+      "choices": [
+        "decreases exponentially with width",
+        "The law requires: Eₙ = n² π² ħ² / (2 m L²).",
+        "The law requires: The curve peaks near A≈56 — most stable per nucleon.",
+        "λ = decay constant; T½ = ln2/λ."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Eₙ = n² π² ħ² / (2 m L²)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Infinite Square Well?",
+      "choices": [
+        "Light arrives as photons E = hν.",
+        "2×2 matrix eigenvectors + string modes sin(nπx/L).",
+        "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |ψ|².",
+        "Short-lived excited states have broad spectral lines."
+      ],
+      "answer": 2,
+      "explain": "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |ψ|²."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Infinite Square Well use the measured law?",
+      "choices": [
+        "Born's rule says the hit density follows |ψ|² ∝ exp(−x²/σ²).",
+        "The AI tries temperatures and minimises relative error vs noisy u(λ) measurements.",
+        "Each level energy depends on the box width: E_n = n²π²ℏ²/(2ma²).",
+        "Compton's formula is linear in (1−cos θ) with slope λ_C."
+      ],
+      "answer": 2,
+      "explain": "Each level energy depends on the box width: E_n = n²π²ℏ²/(2ma²)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Infinite Square Well?",
+      "choices": [
+        "Turns used steam back into water and dumps leftover heat. Then the water can be boiled again.",
+        "V = ∞ outside — ψ must be zero at both walls.",
+        "Net nuclear magnetisation — precesses and relaxes.",
+        "Collects the amplified electron pulse — one photon became δ^N electrons."
+      ],
+      "answer": 1,
+      "explain": "V = ∞ outside — ψ must be zero at both walls."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Infinite Square Well make?",
+      "choices": [
+        "Below the threshold frequency ν₀ = W/h, no electrons emerge regardless of intensity.",
+        "High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low.",
+        "Any state is a superposition of these; each amplitude rotates in the complex plane at a rate ∝ E_n ∝ n² — the picture used in Schroeder’s Quantum Square Well.",
+        "The same tip physics appears in lightning rods and ESP corona wires."
+      ],
+      "answer": 2,
+      "explain": "Any state is a superposition of these; each amplitude rotates in the complex plane at a rate ∝ E_n ∝ n² — the picture used in Schroeder’s Quantum Square Well."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Infinite Square Well, what does “Box width a” change?",
+      "choices": [
+        "Cells with radioactive isotopes are tinted. Gold = full decay series in this app (easiest to find U, Pu, Th, Ra).",
+        "Width of the infinite square well.",
+        "How many PDE steps run per frame.",
+        "Electrons emitted per impact at each dynode."
+      ],
+      "answer": 1,
+      "explain": "Width of the infinite square well."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "How does Infinite Square Well use the measured law?",
+      "choices": [
+        "PMT gain grows as δ raised to the number of dynodes.",
+        "Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor R_H.",
+        "The AI scores candidate a values against noisy E_n measurements.",
+        "Energies in a box scale as E_n ∝ n²/a²."
+      ],
+      "answer": 2,
+      "explain": "The AI scores candidate a values against noisy E_n measurements."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

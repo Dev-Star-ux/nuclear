@@ -1,0 +1,184 @@
+{
+  "moduleId": "uncertainty_et",
+  "title": "ΔE Δt ≥ ħ/2 — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Energy–time uncertainty roughly says short-lived states have:",
+      "choices": [
+        "infinite lifetime",
+        "zero energy",
+        "no spectrum",
+        "broad energy width"
+      ],
+      "answer": 3,
+      "explain": "ΔE Δt ≳ ħ/2."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "ΔE Δt ≥ ħ/____.",
+      "answer": "2",
+      "accept": [
+        "2"
+      ],
+      "explain": "Same ħ/2 form as xp."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If lifetime Δt halves, minimum ΔE becomes what factor?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "ΔE ∝ 1/Δt."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Energy–time uncertainty roughly says short-lived states have. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: infinite lifetime",
+        "The law requires: ΔE Δt ≳ ħ/2.",
+        "The law requires: zero energy",
+        "The law requires: no spectrum"
+      ],
+      "answer": 1,
+      "explain": "ΔE Δt ≳ ħ/2."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of ΔE Δt ≥ ħ/2?",
+      "choices": [
+        "Where the colour vanishes is a node.",
+        "Yₗᵐ are eigenfunctions of L² and L_z on the sphere.",
+        "A short-lived excited state (lifetime τ ≈ Δt) cannot have a sharp energy.",
+        "Below threshold frequency nothing happens no matter how bright the light — brightness only adds more photons."
+      ],
+      "answer": 2,
+      "explain": "A short-lived excited state (lifetime τ ≈ Δt) cannot have a sharp energy."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in ΔE Δt ≥ ħ/2?",
+      "choices": [
+        "Larger scattering angle → bigger Δλ.",
+        "Shorten τ: the decay curve dies faster and the Lorentzian spectrum gets wider.",
+        "The newest electron is highlighted.",
+        "Open “Match detector to particle”."
+      ],
+      "answer": 1,
+      "explain": "Shorten τ: the decay curve dies faster and the Lorentzian spectrum gets wider."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In ΔE Δt ≥ ħ/2, what does “State lifetime τ” change?",
+      "choices": [
+        "Z is the number of electrons in the neutral atom. Hydrogen is 1. Krypton is 36.",
+        "Phase velocity of each harmonic component.",
+        "Spin-lattice recovery — M_z returns to M₀.",
+        "Excited-state lifetime in femtoseconds. Shorter τ → larger ΔE."
+      ],
+      "answer": 3,
+      "explain": "Excited-state lifetime in femtoseconds. Shorter τ → larger ΔE."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does ΔE Δt ≥ ħ/2 actually require?",
+      "choices": [
+        "α removes 2p+2n: A → A−4, Z → Z−2 → ²³⁴Th.",
+        "cathode rays / discharge tubes",
+        "The law requires: Control rods are neutron absorbers; more insertion → lower reactivity → lower power.",
+        "The law requires: ΔE Δt ≳ ħ/2."
+      ],
+      "answer": 3,
+      "explain": "The law requires: ΔE Δt ≳ ħ/2."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches ΔE Δt ≥ ħ/2?",
+      "choices": [
+        "Rectangular barrier — ψ(x) and transmission T(E).",
+        "Polytechnique-style ψ(x) and φ(p): phase-coloured packet, |ψ|², and Born-rule detections.",
+        "Short-lived excited states have broad spectral lines.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 2,
+      "explain": "Short-lived excited states have broad spectral lines."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does ΔE Δt ≥ ħ/2 use the measured law?",
+      "choices": [
+        "The Rydberg formula links wavelength to the level numbers — R_H is the only scale factor.",
+        "Energy–time uncertainty links lifetime and linewidth: ΔE ≈ ħ/2τ.",
+        "Each diffraction peak links electron wavelength (from V) to scattering angle via Bragg's law.",
+        "Fusion probability rises with temperature."
+      ],
+      "answer": 1,
+      "explain": "Energy–time uncertainty links lifetime and linewidth: ΔE ≈ ħ/2τ."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in ΔE Δt ≥ ħ/2?",
+      "choices": [
+        "Monochromatic beam of wavelength λ. Comparable to d so diffraction is visible.",
+        "Collects photoelectrons. A stopping voltage can turn them back before they arrive.",
+        "Short-lived pulse in time has broad energy spread Delta E.",
+        "Confines hν photons that drive spin transitions."
+      ],
+      "answer": 2,
+      "explain": "Short-lived pulse in time has broad energy spread Delta E."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of ΔE Δt ≥ ħ/2 make?",
+      "choices": [
+        "A beam particle travels in a straight line until it strikes one.",
+        "The natural linewidth Γ ≈ ħ/τ (or ΔE ≈ ħ/2τ) widens as τ shortens — the energy–time uncertainty relation.",
+        "Fringe spacing Δy = λL/d — change λ, d, or L and watch the I(y) plot.",
+        "Each bright line is a photon emitted when the electron drops from level n₂ to n₁."
+      ],
+      "answer": 1,
+      "explain": "The natural linewidth Γ ≈ ħ/τ (or ΔE ≈ ħ/2τ) widens as τ shortens — the energy–time uncertainty relation."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which picture fits ΔE Δt ≥ ħ/2?",
+      "choices": [
+        "X-rays scatter off electrons with a wavelength shift Δλ = λ_C(1−cos θ).",
+        "Toggle classical radiation to watch the spiral collapse.",
+        "Watch decay and linewidth track the energy–time uncertainty relation — let an AI discover ħ.",
+        "Why a Geiger counter cannot measure energy, how dead time loses counts at high rate, and the HV plateau."
+      ],
+      "answer": 2,
+      "explain": "Watch decay and linewidth track the energy–time uncertainty relation — let an AI discover ħ."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "How does ΔE Δt ≥ ħ/2 use the measured law?",
+      "choices": [
+        "PMT gain grows as δ raised to the number of dynodes.",
+        "The AI fits noisy u(λ) data by searching temperature — the inverse blackbody problem.",
+        "The AI scores candidate a values against noisy E_n measurements.",
+        "The AI scores a candidate ħ by how well it predicts every measured ΔE from τ."
+      ],
+      "answer": 3,
+      "explain": "The AI scores a candidate ħ by how well it predicts every measured ΔE from τ."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,185 @@
+{
+  "moduleId": "planetary",
+  "title": "Planetary Nuclear Model — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "In a classical planetary atom model, electrons are imagined to:",
+      "choices": [
+        "fill standing-wave orbitals only",
+        "sit still at the nucleus",
+        "orbit the nucleus like planets",
+        "have no charge"
+      ],
+      "answer": 2,
+      "explain": "Rutherford–Bohr era “solar system” picture of the atom."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Coulomb force provides the ____ force for a classical orbiting electron.",
+      "answer": "centripetal",
+      "accept": [
+        "centripetal",
+        "centrepetal"
+      ],
+      "explain": "k e²/r² = m v²/r."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If orbital radius doubles and speed is unchanged, centripetal acceleration v²/r becomes what factor of the original?",
+      "answer": 0.5,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "a ∝ 1/r ⇒ half."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. In a classical planetary atom model, electrons are imagined to. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: fill standing-wave orbitals only",
+        "The law requires: sit still at the nucleus",
+        "The law requires: have no charge",
+        "The law requires: Rutherford–Bohr era “solar system” picture of the atom."
+      ],
+      "answer": 3,
+      "explain": "Rutherford–Bohr era “solar system” picture of the atom."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Planetary Nuclear Model?",
+      "choices": [
+        "Knock out a K-shell electron and an L electron falls in, emitting one X-ray.",
+        "Diagonalising gives approximate quantized energies.",
+        "Rutherford's scattering showed positive charge concentrated in a tiny nucleus with electrons orbiting outside — like a miniature solar system.",
+        "An electron in an atom isn't a dot on an orbit — it's a cloud of probability."
+      ],
+      "answer": 2,
+      "explain": "Rutherford's scattering showed positive charge concentrated in a tiny nucleus with electrons orbiting outside — like a miniature solar system."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Planetary Nuclear Model?",
+      "choices": [
+        "v = √(2·(e/m)·V_acc) · balance: v = E/B",
+        "ω ∝ r^-3/2 (Kepler-like) · radiating electron loses energy → spiral",
+        "r_n = n² a₀ · E_n = −13.6/n² eV · 1/λ = R_H(1/n₁² − 1/n₂²)",
+        "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2"
+      ],
+      "answer": 1,
+      "explain": "ω ∝ r^-3/2 (Kepler-like) · radiating electron loses energy → spiral"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Planetary Nuclear Model?",
+      "choices": [
+        "Energy view: flat bars vs proportional rising bars.",
+        "Radiation OFF: orbits look stable (unphysical).",
+        "A 1+2 superposition breathes as relative phase evolves.",
+        "Red dashed line = repulsion."
+      ],
+      "answer": 1,
+      "explain": "Radiation OFF: orbits look stable (unphysical)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Planetary Nuclear Model, what does “Electrons” change?",
+      "choices": [
+        "Angle between incident beam and the crystal planes.",
+        "Number of orbiting electrons.",
+        "The unknown resistance you are trying to measure — find the balance point.",
+        "Sets a single energy eigenstate (clears other amplitudes)."
+      ],
+      "answer": 1,
+      "explain": "Number of orbiting electrons."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Planetary Nuclear Model actually require?",
+      "choices": [
+        "A spark is a transient breakdown, not self-sustained, while glow and arc discharges are steady, self-sustained conduction",
+        "The law requires: Interference vs photon detection.",
+        "orbit the nucleus like planets",
+        "After a noble gas, the next electron opens the next period of the table."
+      ],
+      "answer": 2,
+      "explain": "orbit the nucleus like planets"
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Planetary Nuclear Model?",
+      "choices": [
+        "Photomultiplier tubes amplify single photons through dynode cascades; solar cells convert light directly to electricity.",
+        "Turn the field up and watch the side lines walk apart.",
+        "Dual 2D|3D D–T fusion: tokamak plasma view, 4 collision lanes, Coulomb barrier plot, cumulative energy.",
+        "Electrons orbit a tiny nucleus."
+      ],
+      "answer": 3,
+      "explain": "Electrons orbit a tiny nucleus."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Planetary Nuclear Model use the measured law?",
+      "choices": [
+        "The AI gets noisy power readings at many rod settings.",
+        "Orbital period depends on radius through ω ∝ r^-1.5.",
+        "Fringe spacing Δy = λL/d links wavelength, distance, and slit separation.",
+        "The AI searches for the half-life that best fits the noisy fractions."
+      ],
+      "answer": 1,
+      "explain": "Orbital period depends on radius through ω ∝ r^-1.5."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Planetary Nuclear Model?",
+      "choices": [
+        "Delivers B₁ pulse to tip magnetisation.",
+        "Almost all mass and positive charge in a volume ~10⁴× smaller than the atom.",
+        "Invisible until a close hit — then a brief flash marks where the α was deflected.",
+        "Parallel atomic planes separated by d. Specular reflection plus interference produces Bragg peaks — wave nature of X-rays."
+      ],
+      "answer": 1,
+      "explain": "Almost all mass and positive charge in a volume ~10⁴× smaller than the atom."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Planetary Nuclear Model make?",
+      "choices": [
+        "Hot hydrogen glows at a few colours.",
+        "Pure classical orbits are unstable: accelerating charges must radiate.",
+        "Nuclear spins align with B₀ (longitudinal M_z).",
+        "Unpaired electrons resonate when microwave energy hν matches the Zeeman splitting gμ_BB."
+      ],
+      "answer": 1,
+      "explain": "Pure classical orbits are unstable: accelerating charges must radiate."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Planetary Nuclear Model?",
+      "choices": [
+        "Bars: true / scatter / random rates vs activity and window.",
+        "Compare measured λ with theory.",
+        "Radiation ON: electrons spiral inward, emitting light — atom collapses in ~10⁻¹¹ s classically.",
+        "Apply 90° to start FID; compare tissue T1/T2."
+      ],
+      "answer": 2,
+      "explain": "Radiation ON: electrons spiral inward, emitting light — atom collapses in ~10⁻¹¹ s classically."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

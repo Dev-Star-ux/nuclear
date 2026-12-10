@@ -1,0 +1,185 @@
+{
+  "moduleId": "wave_particle_probability",
+  "title": "Wave–Particle & Probability — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Born’s rule: probability density is related to:",
+      "choices": [
+        "arg(ψ) only",
+        "∇ψ only",
+        "|ψ|²",
+        "Re(ψ) only"
+      ],
+      "answer": 2,
+      "explain": "P(x) = |ψ(x)|²."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The wavefunction ψ is a ____ amplitude.",
+      "answer": "probability",
+      "accept": [
+        "probability",
+        "complex probability"
+      ],
+      "explain": "Probability amplitude."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If |ψ| doubles everywhere in a normalized region (then renormalize later conceptually), |ψ|² becomes what factor before renorm?",
+      "answer": 4,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "|ψ|² → 4|ψ|²."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Born’s rule: probability density is related to. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: ∇ψ only",
+        "The law requires: P(x) = |ψ(x)|².",
+        "The law requires: Re(ψ) only",
+        "The law requires: arg(ψ) only"
+      ],
+      "answer": 1,
+      "explain": "P(x) = |ψ(x)|²."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wave–Particle & Probability?",
+      "choices": [
+        "Light comes in packets (photons) of energy E = hf.",
+        "That electron is accelerated into the first dynode and knocks out several secondary electrons (yield δ, which rises with inter-dynode voltage).",
+        "On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close.",
+        "Like the École Polytechnique free-wavepacket lab: momentum φ(p) sits above position ψ(x)."
+      ],
+      "answer": 3,
+      "explain": "Like the École Polytechnique free-wavepacket lab: momentum φ(p) sits above position ψ(x)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Wave–Particle & Probability?",
+      "choices": [
+        "ω ∝ r^-3/2 (Kepler-like) · radiating electron loses energy → spiral",
+        "nλ = 2d sin θ · δ = 2d sin θ",
+        "P(x) = |ψ(x)|² · Δx Δp ≥ ħ/2",
+        "I_CL V^3/2 (space-charge limited)"
+      ],
+      "answer": 2,
+      "explain": "P(x) = |ψ(x)|² · Δx Δp ≥ ħ/2"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Wave–Particle & Probability?",
+      "choices": [
+        "Bottom plot is Einstein KE vs f.",
+        "Widen σ: |ψ| spreads in x while φ(p) narrows.",
+        "Tube lights in bands only when V > V_b.",
+        "2D: traveling matter wave + λ(v) or λ(E) curve (green marker = now)."
+      ],
+      "answer": 1,
+      "explain": "Widen σ: |ψ| spreads in x while φ(p) narrows."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Wave–Particle & Probability, what does “Packet width σ” change?",
+      "choices": [
+        "The unknown resistance you are trying to measure — find the balance point.",
+        "Gaussian width. Larger σ → wider in x, narrower in p.",
+        "Target for the generator. In 2D, match the green power line to this yellow demand.",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate."
+      ],
+      "answer": 1,
+      "explain": "Gaussian width. Larger σ → wider in x, narrower in p."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Wave–Particle & Probability actually require?",
+      "choices": [
+        "The law requires: Superposition = add complex amplitudes.",
+        "The law requires: P(x) = |ψ(x)|².",
+        "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "Fewer collisions in water → faster moderation in this teaching model."
+      ],
+      "answer": 1,
+      "explain": "The law requires: P(x) = |ψ(x)|²."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Wave–Particle & Probability?",
+      "choices": [
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+        "Short-lived β⁺ tracers (F-18 FDG) decay with known T½; annihilation γ pairs detected in a PET ring.",
+        "Polytechnique-style ψ(x) and φ(p): phase-coloured packet, |ψ|², and Born-rule detections.",
+        "Blackbody u(λ,T) vs wavelength."
+      ],
+      "answer": 2,
+      "explain": "Polytechnique-style ψ(x) and φ(p): phase-coloured packet, |ψ|², and Born-rule detections."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Wave–Particle & Probability use the measured law?",
+      "choices": [
+        "The AI sees noisy k at many enrichments and searches for the % that best gives k=1.",
+        "Photon energy and wavelength are linked by hc.",
+        "The AI scores a candidate ħ by how well it predicts every measured ΔE from τ.",
+        "Born's rule says the hit density follows |ψ|² ∝ exp(−x²/σ²)."
+      ],
+      "answer": 3,
+      "explain": "Born's rule says the hit density follows |ψ|² ∝ exp(−x²/σ²)."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Wave–Particle & Probability?",
+      "choices": [
+        "A charged atom moving through the instrument. Colour shows mass — lighter = cyan, heavier = pink.",
+        "Position-space wavefunction. Phase colour matches the wheel; only |ψ|² is measured.",
+        "Bright bands = high probability. In Photons mode, hits accumulate into fringes.",
+        "Internal field separates photogenerated e⁻ and h⁺ — no battery needed."
+      ],
+      "answer": 1,
+      "explain": "Position-space wavefunction. Phase colour matches the wheel; only |ψ|² is measured."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wave–Particle & Probability make?",
+      "choices": [
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "Born rule: you never see ψ itself — detections sample |ψ|² one hit at a time.",
+        "Grey background is the potential V(x).",
+        "Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray."
+      ],
+      "answer": 1,
+      "explain": "Born rule: you never see ψ itself — detections sample |ψ|² one hit at a time."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wave–Particle & Probability?",
+      "choices": [
+        "The top strip is what a simple spectroscope shows.",
+        "Needle centers + green = balanced.",
+        "Green = photopeak · orange band = Compton continuum · pink = backscatter.",
+        "Switch to Detections — random dots rebuild the |ψ|² envelope."
+      ],
+      "answer": 3,
+      "explain": "Switch to Detections — random dots rebuild the |ψ|² envelope."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

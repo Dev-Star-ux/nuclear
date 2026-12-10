@@ -1,0 +1,186 @@
+{
+  "moduleId": "double_slit",
+  "title": "Double-Slit Interference — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Electrons in a double-slit build an interference pattern, showing:",
+      "choices": [
+        "nuclear fission",
+        "wave behaviour of matter",
+        "only particle hits with no wave",
+        "gravity waves"
+      ],
+      "answer": 1,
+      "explain": "Matter-wave interference."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Which-path information destroys the ____ pattern.",
+      "answer": "interference",
+      "accept": [
+        "interference",
+        "fringe",
+        "fringes"
+      ],
+      "explain": "Complementarity."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If slit separation doubles, fringe angular spacing roughly becomes what factor?",
+      "answer": 0.5,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "θ ∝ λ/d."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Electrons in a double-slit build an interference pattern, showing. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only particle hits with no wave",
+        "The law requires: nuclear fission",
+        "The law requires: gravity waves",
+        "The law requires: Matter-wave interference."
+      ],
+      "answer": 3,
+      "explain": "Matter-wave interference."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Double-Slit Interference?",
+      "choices": [
+        "NaI(Tl) scintillators (~6–8% at 662 keV) are cheap and room-temperature.",
+        "A coherent wave hits two slits and interferes on a far screen.",
+        "Quantum computers evolve complex amplitudes with unitary gates, then measurement samples |α|² and |β|².",
+        "²²²Rn is a gas that can accumulate indoors."
+      ],
+      "answer": 1,
+      "explain": "A coherent wave hits two slits and interferes on a far screen."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Double-Slit Interference?",
+      "choices": [
+        "With air, gold spectrum shifts left and widens.",
+        "2D and 3D both show source → slits → wavefronts → screen fringes + I(y).",
+        "Every element from aluminium to zinc is on the board at once.",
+        "Dashed arc = rolling sphere; shaded triangle = protected zone; gold marker = (I, R_p)."
+      ],
+      "answer": 1,
+      "explain": "2D and 3D both show source → slits → wavefronts → screen fringes + I(y)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Double-Slit Interference, what does “Light frequency” change?",
+      "choices": [
+        "Energy eigenstate ψₙ of the harmonic oscillator.",
+        "Oscillation rate of the source.",
+        "Animation clock (seconds). Physical half-life is shown below — e.g. C-14 is 5,730 years.",
+        "Higher frequency → shorter wavelength → tighter fringes."
+      ],
+      "answer": 3,
+      "explain": "Higher frequency → shorter wavelength → tighter fringes."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Double-Slit Interference actually require?",
+      "choices": [
+        "v is eigenvector, λ is eigenvalue.",
+        "B(λ_L) = B_0 e^(−λ_L/λ_L) = B_0/e ≈ 0.368 B_0, about 37% of the surface value.",
+        "The law requires: Matter-wave interference.",
+        "The law requires: P(x) = |ψ(x)|²."
+      ],
+      "answer": 2,
+      "explain": "The law requires: Matter-wave interference."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Double-Slit Interference?",
+      "choices": [
+        "AI measures h from V_s vs f.",
+        "Two slits produce fringes I ∝ cos²(πdy/λL).",
+        "Silver atoms fly through an uneven magnet.",
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening."
+      ],
+      "answer": 1,
+      "explain": "Two slits produce fringes I ∝ cos²(πdy/λL)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Double-Slit Interference use the measured law?",
+      "choices": [
+        "The shape of the decay curve encodes T½.",
+        "Fringe spacing Δy = λL/d links wavelength, distance, and slit separation.",
+        "de Broglie says λ and p are linked by one constant: h.",
+        "The AI receives noisy cutoff measurements at different voltages."
+      ],
+      "answer": 1,
+      "explain": "Fringe spacing Δy = λL/d links wavelength, distance, and slit separation."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Double-Slit Interference?",
+      "choices": [
+        "Stream of alpha particles fired at the foil target from the left.",
+        "Single wavelength — needed for stable interference.",
+        "Incoming X-ray with wavelength λ.",
+        "Grey curve — the particle feels this energy landscape."
+      ],
+      "answer": 1,
+      "explain": "Single wavelength — needed for stable interference."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Double-Slit Interference make?",
+      "choices": [
+        "Always run α spectroscopy in vacuum (or with a tiny source–detector gap).",
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "Wavefunctions are Hermite polynomials × Gaussian.",
+        "Bright fringes: path difference ≈ mλ."
+      ],
+      "answer": 3,
+      "explain": "Bright fringes: path difference ≈ mλ."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Double-Slit Interference?",
+      "choices": [
+        "Orange pieces flying out = fission fragments.",
+        "Widen d → fringes squeeze; raise λ → fringes spread.",
+        "Activity plot shows approach to secular equilibrium.",
+        "Raise momentum excess → product climbs above ℏ/2."
+      ],
+      "answer": 1,
+      "explain": "Widen d → fringes squeeze; raise λ → fringes spread."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Double-Slit Interference, what does “Slit separation d” change?",
+      "choices": [
+        "Scatter added to each measured charge.",
+        "Wider spacing weakens the field E = V/d for the same voltage.",
+        "First phasor e^iφ₁ on the unit circle.",
+        "Distance between the two slits."
+      ],
+      "answer": 3,
+      "explain": "Distance between the two slits."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

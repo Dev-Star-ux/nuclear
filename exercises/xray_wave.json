@@ -1,0 +1,186 @@
+{
+  "moduleId": "xray_wave",
+  "title": "Wave Property of X-Rays — Bragg Diffraction — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Bragg's law for constructive reflection is:",
+      "choices": [
+        "E = hf only",
+        "nλ = d sin θ",
+        "λ = 2d cos θ",
+        "nλ = 2d sin θ"
+      ],
+      "answer": 3,
+      "explain": "Path difference 2d sinθ = nλ."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "In Bragg’s law, d is the ____ between crystal planes.",
+      "answer": "spacing",
+      "accept": [
+        "spacing",
+        "distance",
+        "separation"
+      ],
+      "explain": "Interplanar spacing."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "For n=1, λ=100 pm, d=200 pm, sin θ = λ/(2d). What is θ in degrees (nearest)?",
+      "answer": 14.5,
+      "tolerance": 0.5,
+      "unit": "°",
+      "explain": "sinθ = 0.25 ⇒ θ ≈ 14.5°."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Bragg's law for constructive reflection is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: λ = 2d cos θ",
+        "The law requires: Path difference 2d sinθ = nλ.",
+        "The law requires: nλ = d sin θ",
+        "The law requires: E = hf only"
+      ],
+      "answer": 1,
+      "explain": "Path difference 2d sinθ = nλ."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wave Property of X-Rays — Bragg Diffraction?",
+      "choices": [
+        "Silver atoms fly between the poles of an uneven magnet.",
+        "X-rays reflect from regularly spaced crystal planes.",
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold V_b(p·d).",
+        "Positively-charged alpha particles are repelled by the atom's positive charge."
+      ],
+      "answer": 1,
+      "explain": "X-rays reflect from regularly spaced crystal planes."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Wave Property of X-Rays — Bragg Diffraction?",
+      "choices": [
+        "λ = h/√(2meV) · nλ = D sin θ",
+        "nλ = 2d sin θ · δ = 2d sin θ",
+        "v = √(2·(e/m)·V_acc) · balance: v = E/B",
+        "PMT gain ≈ δ^N · Solar: I ∝ light intensity"
+      ],
+      "answer": 1,
+      "explain": "nλ = 2d sin θ · δ = 2d sin θ"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Wave Property of X-Rays — Bragg Diffraction?",
+      "choices": [
+        "The dashed curve is a check every 120 hours.",
+        "2D: two rays + wavefronts; green I(θ) peaks at Bragg angles.",
+        "Gold dot = operating point on the I–V curve.",
+        "Time plot + phase-space spirals (Euler) vs closed loops (leapfrog)."
+      ],
+      "answer": 1,
+      "explain": "2D: two rays + wavefronts; green I(θ) peaks at Bragg angles."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Wave Property of X-Rays — Bragg Diffraction, what does “X-ray wavelength λ” change?",
+      "choices": [
+        "Raise voltage above onset to form a Taylor cone and start jetting.",
+        "Fraction of the raster line the laser exposes — higher means a darker page.",
+        "Only affects the mesh material — smaller holes shield better.",
+        "Wavelength in picometres (comparable to atomic spacing)."
+      ],
+      "answer": 3,
+      "explain": "Wavelength in picometres (comparable to atomic spacing)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Wave Property of X-Rays — Bragg Diffraction actually require?",
+      "choices": [
+        "The law requires: One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost.",
+        "Path difference 2d sinθ = nλ.",
+        "Einstein/Planck picture: discrete quanta.",
+        "n = It/(zF) = (1.0×965)/(2×96485) ≈ 5.00×10⁻³ mol; m = nM ≈ 5.00×10⁻³ × 63.55 ≈ 0.318 g."
+      ],
+      "answer": 1,
+      "explain": "Path difference 2d sinθ = nλ."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Wave Property of X-Rays — Bragg Diffraction?",
+      "choices": [
+        "Numerically evolve ψ(x,t) in 1D — choose a potential and initial state, watch |ψ| and phase, and see probability flow.",
+        "Balmer, Lyman, and Paschen series follow 1/λ = R_H(1/n₁² − 1/n₂²).",
+        "Turn the field up and watch the side lines walk apart.",
+        "X-rays interfere from crystal planes."
+      ],
+      "answer": 3,
+      "explain": "X-rays interfere from crystal planes."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Wave Property of X-Rays — Bragg Diffraction use the measured law?",
+      "choices": [
+        "The AI receives noisy spread measurements at different envelope widths.",
+        "de Broglie says λ and p are linked by one constant: h.",
+        "Bragg's law links wavelength, angle, and plane spacing.",
+        "The AI scores a candidate ħ by how well it predicts every measured ΔE from τ."
+      ],
+      "answer": 2,
+      "explain": "Bragg's law links wavelength, angle, and plane spacing."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Wave Property of X-Rays — Bragg Diffraction?",
+      "choices": [
+        "Each impacting electron knocks out ~δ secondary electrons (secondary emission).",
+        "Parallel atomic planes separated by d. Specular reflection plus interference produces Bragg peaks — wave nature of X-rays.",
+        "Energy arrives in quanta hf — explains photoelectric threshold.",
+        "A charged atom moving through the instrument. Colour shows mass — lighter = cyan, heavier = pink."
+      ],
+      "answer": 1,
+      "explain": "Parallel atomic planes separated by d. Specular reflection plus interference produces Bragg peaks — wave nature of X-rays."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wave Property of X-Rays — Bragg Diffraction make?",
+      "choices": [
+        "The periodic table organizes elements by atomic number Z.",
+        "The extra path from the deeper plane is 2d sin θ.",
+        "A PMT: one photon frees one electron at the photocathode; each dynode emits δ secondary electrons, so gain ≈ δ^N.",
+        "When an X-ray photon collides with a nearly free electron, the scattered photon emerges at angle θ with a longer wavelength."
+      ],
+      "answer": 1,
+      "explain": "The extra path from the deeper plane is 2d sin θ."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wave Property of X-Rays — Bragg Diffraction?",
+      "choices": [
+        "Info panel shows charge time and spark frequency.",
+        "3D: detector glows when constructive.",
+        "The sentence under the cards gives the real size.",
+        "Green = photopeak · orange band = Compton continuum · pink = backscatter."
+      ],
+      "answer": 1,
+      "explain": "3D: detector glows when constructive."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

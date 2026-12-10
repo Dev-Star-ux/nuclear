@@ -1,0 +1,190 @@
+{
+  "moduleId": "quantum_ho",
+  "title": "Quantum Harmonic Oscillator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "HO energy spacing is:",
+      "choices": [
+        "continuous",
+        "zero always",
+        "equally spaced ℏω",
+        "like 1/n²"
+      ],
+      "answer": 2,
+      "explain": "Eₙ=(n+½)ℏω."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Ground state HO energy is E₀ = ____ ℏω.",
+      "answer": "1/2",
+      "accept": [
+        "1/2",
+        "0.5",
+        "½"
+      ],
+      "explain": "Zero-point energy ½ℏω."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If E₀=0.5 and spacing is 1 (units ℏω), what is E₂?",
+      "answer": 2.5,
+      "tolerance": 0.01,
+      "unit": "ℏω",
+      "explain": "E₂=(2+½)=2.5."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. HO energy spacing is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: zero always",
+        "The law requires: continuous",
+        "The law requires: Eₙ=(n+½)ℏω.",
+        "The law requires: like 1/n²"
+      ],
+      "answer": 2,
+      "explain": "Eₙ=(n+½)ℏω."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Quantum Harmonic Oscillator?",
+      "choices": [
+        "This plotter mirrors MatterWaveX: choose particle, velocity or kinetic energy, non-relativistic or relativistic.",
+        "A prism bends each wavelength by a different amount, spreading the beam on a screen.",
+        "Wavefunctions are Hermite polynomials × Gaussian.",
+        "Fourier modes decay exponentially — high k modes die fastest."
+      ],
+      "answer": 2,
+      "explain": "Wavefunctions are Hermite polynomials × Gaussian."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Quantum Harmonic Oscillator?",
+      "choices": [
+        "KE = e·V · dips at V = n·E₀/e",
+        "N(θ) ∝ Z² / sin⁴(θ/2) · b = (D/2)·cot(θ/2)",
+        "r = √(2·m·V / q) / B → r ∝ √m",
+        "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2"
+      ],
+      "answer": 3,
+      "explain": "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Quantum Harmonic Oscillator, what does “Level n” change?",
+      "choices": [
+        "Aluminium is 13. Copper is 29. Zinc is 30.",
+        "Higher D spreads heat faster (watch stability).",
+        "Energy eigenstate ψₙ of the harmonic oscillator.",
+        "h → 0 recovers classical Rayleigh–Jeans (UV catastrophe)."
+      ],
+      "answer": 2,
+      "explain": "Energy eigenstate ψₙ of the harmonic oscillator."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Quantum Harmonic Oscillator actually require?",
+      "choices": [
+        "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "The law requires: Eₙ=(n+½)ℏω.",
+        "dE/dx loss + straggling → lower centroid and larger FWHM."
+      ],
+      "answer": 2,
+      "explain": "The law requires: Eₙ=(n+½)ℏω."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Quantum Harmonic Oscillator?",
+      "choices": [
+        "An AI discovers ħ from the product.",
+        "ψₙ(x) and |ψ|² for n=0…6; Eₙ=(n+½)ℏω.",
+        "Most go straight; rare kinks reveal a nucleus.",
+        "AllVisualizer-style lab: coloured photons hit a metal."
+      ],
+      "answer": 1,
+      "explain": "ψₙ(x) and |ψ|² for n=0…6; Eₙ=(n+½)ℏω."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Quantum Harmonic Oscillator make?",
+      "choices": [
+        "The tip concentrates the field (mild corona can bleed some charge), but the critical job is preferential attachment: a nearby strike prefers the rod’s low-impedance path to earth…",
+        "Born rule: you never see ψ itself — detections sample |ψ|² one hit at a time.",
+        "Energies are equally spaced.",
+        "Major natural series (U-238, U-235, Th-232) are stored offline for classroom use."
+      ],
+      "answer": 2,
+      "explain": "Energies are equally spaced."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Quantum Harmonic Oscillator?",
+      "choices": [
+        "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2",
+        "Given noisy E_n measurements the AI scores candidate widths by how well they reproduce every level.",
+        "Wavefunctions are Hermite polynomials × Gaussian.",
+        "Energy eigenstate ψₙ of the harmonic oscillator."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Quantum Harmonic Oscillator?",
+      "choices": [
+        "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2",
+        "ψₙ(x) and |ψ|² for n=0…6; Eₙ=(n+½)ℏω.",
+        "The newest electron is highlighted.",
+        "Energies are equally spaced."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Quantum Harmonic Oscillator?",
+      "choices": [
+        "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2",
+        "Energy eigenstate ψₙ of the harmonic oscillator.",
+        "Energies are equally spaced.",
+        "When that feedback sustains the avalanche, the gas breaks down — a self-maintained glow."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of Quantum Harmonic Oscillator?",
+      "choices": [
+        "ψₙ(x) and |ψ|² for n=0…6; Eₙ=(n+½)ℏω.",
+        "v = E/B = 2×10⁴ / 10⁻³ = 2×10⁷ m/s.",
+        "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2",
+        "Wavefunctions are Hermite polynomials × Gaussian."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

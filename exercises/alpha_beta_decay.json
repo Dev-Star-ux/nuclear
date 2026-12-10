@@ -1,0 +1,191 @@
+{
+  "moduleId": "alpha_beta_decay",
+  "title": "Alpha & Beta Decay Schemes — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Beta decay spectra are continuous because:",
+      "choices": [
+        "gamma has no energy",
+        "half-life is zero",
+        "alpha mass is wrong",
+        "energy is shared with a neutrino"
+      ],
+      "answer": 3,
+      "explain": "Neutrino carries variable energy → electron energy spectrum is continuous."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Alpha decay emits a ____ nucleus.",
+      "answer": "helium",
+      "accept": [
+        "helium",
+        "He",
+        "⁴He",
+        "alpha"
+      ],
+      "explain": "α particle = ²He⁴ nucleus."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "In alpha decay, the daughter nucleus:",
+      "choices": [
+        "becomes a neutrino",
+        "recoils and shares energy with the alpha",
+        "gains two protons always",
+        "never moves"
+      ],
+      "answer": 1,
+      "explain": "Momentum conservation: daughter recoils; alpha carries most of Q but not always exactly all of it as KE."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Beta decay spectra are continuous because. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: alpha mass is wrong",
+        "The law requires: gamma has no energy",
+        "The law requires: half-life is zero",
+        "The law requires: Neutrino carries variable energy → electron energy spectrum is continuous."
+      ],
+      "answer": 3,
+      "explain": "Neutrino carries variable energy → electron energy spectrum is continuous."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Alpha & Beta Decay Schemes?",
+      "choices": [
+        "The electron does not radiate while on one orbit.",
+        "Alpha decay ejects ⁴He (ΔZ=−2).",
+        "Where the colour vanishes is a node.",
+        "Diffusion smooths sharp temperature gradients."
+      ],
+      "answer": 1,
+      "explain": "Alpha decay ejects ⁴He (ΔZ=−2)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Alpha & Beta Decay Schemes?",
+      "choices": [
+        "3D: particle rides a glowing wave ribbon; yellow ticks mark one λ.",
+        "Left: proton (red) / neutron (gray) before & after.",
+        "2D: apparatus + I(θ) curve — green marker is your detector.",
+        "Switch hydrogen, helium, and sodium."
+      ],
+      "answer": 1,
+      "explain": "Left: proton (red) / neutron (gray) before & after."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Alpha & Beta Decay Schemes actually require?",
+      "choices": [
+        "1895 cathode-ray experiments.",
+        "energy is shared with a neutrino",
+        "The law requires: Electron diffraction from Ni crystal.",
+        "The law requires: λ = h/p = h/(mv) non-relativistically."
+      ],
+      "answer": 1,
+      "explain": "energy is shared with a neutrino"
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Alpha & Beta Decay Schemes?",
+      "choices": [
+        "An AI discovers h from the KE vs frequency line.",
+        "Nucleon diagrams, energy-level schemes, and spectra for α, β⁻, β⁺, and γ — including Co-60 cascade and PET β⁺.",
+        "Matched |ψ(x)|² and |φ(p)|² — narrow one, the other widens.",
+        "An AI measures the Compton wavelength λ_C from shift data."
+      ],
+      "answer": 1,
+      "explain": "Nucleon diagrams, energy-level schemes, and spectra for α, β⁻, β⁺, and γ — including Co-60 cascade and PET β⁺."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Alpha & Beta Decay Schemes make?",
+      "choices": [
+        "Thermal neutrons are detected far more efficiently than fast ones; a moderator helps thermalize a fast beam.",
+        "Beta decay converts n→p (β⁻, ΔZ=+1) or p→n (β⁺, ΔZ=−1).",
+        "Av=λv defines special directions unchanged by A.",
+        "(3) Collect: dust sticks on the plates; clean gas exits."
+      ],
+      "answer": 1,
+      "explain": "Beta decay converts n→p (β⁻, ΔZ=+1) or p→n (β⁺, ΔZ=−1)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Alpha & Beta Decay Schemes?",
+      "choices": [
+        "Plotted functions; product shows orthogonality when distinct.",
+        "3D: tube view of the same physics.",
+        "Centre: level diagram with transition arrows.",
+        "3D: sphere, B₀, RF coil, MRI bore."
+      ],
+      "answer": 2,
+      "explain": "Centre: level diagram with transition arrows."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Alpha & Beta Decay Schemes?",
+      "choices": [
+        "The law requires: Eₙ=(n+½)ℏω.",
+        "The law requires: Accelerating charges radiate classically.",
+        "thermal efficiency is much higher",
+        "Neutrino carries variable energy → electron energy spectrum is continuous."
+      ],
+      "answer": 3,
+      "explain": "Neutrino carries variable energy → electron energy spectrum is continuous."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Alpha & Beta Decay Schemes require?",
+      "choices": [
+        "That is a Weibull lifetime, not a constant failure rate.",
+        "X-rays reflect from regularly spaced crystal planes.",
+        "β⁺ annihilates with e⁻ → two 511 keV γ in opposite directions — coincidence detection builds the scan.",
+        "Gamma de-excites daughter levels with discrete photon energies."
+      ],
+      "answer": 3,
+      "explain": "Gamma de-excites daughter levels with discrete photon energies."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "What should you watch in Alpha & Beta Decay Schemes?",
+      "choices": [
+        "Orange = U-235 (can fission).",
+        "Bottom: spectrum shape for each radiation type.",
+        "Markers show 1×, 2×, 3× half-life.",
+        "Modes only highlight what to focus on."
+      ],
+      "answer": 1,
+      "explain": "Bottom: spectrum shape for each radiation type."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Alpha & Beta Decay Schemes?",
+      "choices": [
+        "The law requires: ΔE Δt ≳ ħ/2.",
+        "recoils and shares energy with the alpha",
+        "The law requires: Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to R1·Rx = R2·R3.",
+        "B = Δm c² from the mass defect relative to free nucleons."
+      ],
+      "answer": 1,
+      "explain": "recoils and shares energy with the alpha"
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

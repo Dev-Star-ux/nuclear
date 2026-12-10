@@ -1,0 +1,186 @@
+{
+  "moduleId": "applications",
+  "title": "Applications of the Photoelectric Effect — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A practical use of the photoelectric effect is:",
+      "choices": [
+        "only CRT magnetic focusing",
+        "measuring g",
+        "light sensors / photodiodes",
+        "nuclear fission reactors"
+      ],
+      "answer": 2,
+      "explain": "Photocells and detectors rely on photoemission / photoconduction."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Solar cells convert light into ____ energy.",
+      "answer": "electrical",
+      "accept": [
+        "electrical",
+        "electric",
+        "electricity"
+      ],
+      "explain": "Photovoltaic conversion."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If each photon frees at most one electron, 100 photons free at most how many electrons?",
+      "answer": 100,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "One-to-one in the ideal Einstein picture."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A practical use of the photoelectric effect is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only CRT magnetic focusing",
+        "The law requires: measuring g",
+        "The law requires: nuclear fission reactors",
+        "The law requires: Photocells and detectors rely on photoemission / photoconduction."
+      ],
+      "answer": 3,
+      "explain": "Photocells and detectors rely on photoemission / photoconduction."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Applications of the Photoelectric Effect?",
+      "choices": [
+        "2D is the Wavefiz-style plot; 3D is a chamber — glowing lobes mark likely regions, amber hits fall and stack on the detector.",
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+        "A PMT: one photon frees one electron at the photocathode; each dynode emits δ secondary electrons, so gain ≈ δ^N.",
+        "(1) Charge: a thin HV wire runs corona and ions attach to dust."
+      ],
+      "answer": 2,
+      "explain": "A PMT: one photon frees one electron at the photocathode; each dynode emits δ secondary electrons, so gain ≈ δ^N."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Applications of the Photoelectric Effect?",
+      "choices": [
+        "i ( )/( t)=- ^22m ^2 x^2+V(x)",
+        "PMT gain ≈ δ^N · Solar: I ∝ light intensity",
+        "σ_fission ↑ as E → 0.025 eV · N collisions ~ ln(E/E_th)/ξ",
+        "λ_min = hc / (eV) · E_max = eV"
+      ],
+      "answer": 1,
+      "explain": "PMT gain ≈ δ^N · Solar: I ∝ light intensity"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Applications of the Photoelectric Effect?",
+      "choices": [
+        "The picture exaggerates a shift that is a tiny fraction of a nanometre.",
+        "PMT: green photon → 1 electron → δ at each dynode → huge pulse at anode.",
+        "3D: phase-coloured Re/Im ribbon over a |ψ|² glow.",
+        "Pull rods OUT to raise power; push IN to shut down."
+      ],
+      "answer": 1,
+      "explain": "PMT: green photon → 1 electron → δ at each dynode → huge pulse at anode."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Applications of the Photoelectric Effect, what does “Number of dynodes N” change?",
+      "choices": [
+        "How fast random detections fire in Detections view.",
+        "Higher energy → smaller scattering angles (faster alphas).",
+        "More air → more energy loss and straggling (teaching model).",
+        "More stages → gain grows as δ^N (exponential)."
+      ],
+      "answer": 3,
+      "explain": "More stages → gain grows as δ^N (exponential)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Applications of the Photoelectric Effect actually require?",
+      "choices": [
+        "Microwave quantum matches Zeeman splitting.",
+        "τ = dead time; observed rate n is less than true rate m.",
+        "Photocells and detectors rely on photoemission / photoconduction.",
+        "The Ayrton-style relation V = a + b/I + (c + d/I)L has terms that fall with increasing I, giving the arc's characteristic falling V–I curve."
+      ],
+      "answer": 2,
+      "explain": "Photocells and detectors rely on photoemission / photoconduction."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Applications of the Photoelectric Effect?",
+      "choices": [
+        "A glowing cavity follows Planck's law — shrink h toward zero and the classical Rayleigh–Jeans catastrophe returns.",
+        "Balance a four-arm resistor bridge (R1, R2, R3, Rx) with a galvanometer null to measure an unknown resistance precisely.",
+        "Photomultiplier tubes amplify single photons through dynode cascades; solar cells convert light directly to electricity.",
+        "An AI reads the isotope pattern and identifies which element the sample is."
+      ],
+      "answer": 2,
+      "explain": "Photomultiplier tubes amplify single photons through dynode cascades; solar cells convert light directly to electricity."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Applications of the Photoelectric Effect use the measured law?",
+      "choices": [
+        "The AI fits noisy P(T) to find where P crosses about one half.",
+        "PMT gain grows as δ raised to the number of dynodes.",
+        "In the particle picture, photon energy is E = hν — one constant links every frequency.",
+        "Each level energy depends on the box width: E_n = n²π²ℏ²/(2ma²)."
+      ],
+      "answer": 1,
+      "explain": "PMT gain grows as δ raised to the number of dynodes."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Applications of the Photoelectric Effect?",
+      "choices": [
+        "The sample is ionised here. Atoms lose electrons and become charged ions.",
+        "Classical model fails: radiating electrons should spiral inward.",
+        "Index n(λ) varies with wavelength — each colour bends by a different angle.",
+        "One photon ejects one photoelectron (photoelectric effect)."
+      ],
+      "answer": 3,
+      "explain": "One photon ejects one photoelectron (photoelectric effect)."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Applications of the Photoelectric Effect make?",
+      "choices": [
+        "Charge transferred is Q = It.",
+        "A solar cell: photons at a p-n junction create e-h pairs swept to contacts, driving current through a load.",
+        "An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while M_z recovers with T1.",
+        "Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray."
+      ],
+      "answer": 1,
+      "explain": "A solar cell: photons at a p-n junction create e-h pairs swept to contacts, driving current through a load."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Applications of the Photoelectric Effect?",
+      "choices": [
+        "Which-path: red detectors → two clumps, no fringes.",
+        "Solar: more sunlight → more carriers → higher µA.",
+        "The top strip is what a simple spectroscope shows.",
+        "The bottom one is the smear that was not seen."
+      ],
+      "answer": 1,
+      "explain": "Solar: more sunlight → more carriers → higher µA."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

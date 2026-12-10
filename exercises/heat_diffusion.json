@@ -1,0 +1,188 @@
+{
+  "moduleId": "heat_diffusion",
+  "title": "Heat & Diffusion Equation — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Heat equation type is:",
+      "choices": [
+        "elliptic only",
+        "algebraic",
+        "hyperbolic",
+        "parabolic"
+      ],
+      "answer": 3,
+      "explain": "∂u/∂t=D∇²u is parabolic."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Higher spatial Fourier modes decay ____ (faster/slower).",
+      "answer": "faster",
+      "accept": [
+        "faster",
+        "more quickly"
+      ],
+      "explain": "Decay rate ∝ k²."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If D doubles, diffusion spreads ____ as fast (same geometry).",
+      "answer": 2,
+      "tolerance": 0.1,
+      "unit": "×",
+      "explain": "Spreading scales ~√(Dt) ⇒ 2× D gives √2 times faster spread in rms sense; teaching: linear D in rate."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Heat equation type is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: algebraic",
+        "The law requires: hyperbolic",
+        "The law requires: ∂u/∂t=D∇²u is parabolic.",
+        "The law requires: elliptic only"
+      ],
+      "answer": 2,
+      "explain": "∂u/∂t=D∇²u is parabolic."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Heat & Diffusion Equation?",
+      "choices": [
+        "Quantum computers evolve complex amplitudes with unitary gates, then measurement samples |α|² and |β|².",
+        "Diffusion smooths sharp temperature gradients.",
+        "FDG (¹⁸F) is a common metabolic tracer.",
+        "Beta spectra are continuous because the neutrino carries variable energy."
+      ],
+      "answer": 1,
+      "explain": "Diffusion smooths sharp temperature gradients."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Heat & Diffusion Equation?",
+      "choices": [
+        "Tube lights in bands only when V > V_b.",
+        "Heatmap or curve flattens over time.",
+        "Photons mode: discrete hits sample the interference probability.",
+        "2D: traveling matter wave + λ(v) or λ(E) curve (green marker = now)."
+      ],
+      "answer": 1,
+      "explain": "Heatmap or curve flattens over time."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Heat & Diffusion Equation, what does “Diffusion D” change?",
+      "choices": [
+        "Second phasor e^iφ₂. Watch constructive / destructive sum.",
+        "Higher D spreads heat faster (watch stability).",
+        "Distance between cathode and anode.",
+        "Classical theory ties KE to brightness; experiment does not."
+      ],
+      "answer": 1,
+      "explain": "Higher D spreads heat faster (watch stability)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Heat & Diffusion Equation actually require?",
+      "choices": [
+        "Probability density is time-independent.",
+        "Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet.",
+        "511 keV gamma pairs from annihilation",
+        "Spreading scales ~√(Dt) ⇒ 2× D gives √2 times faster spread in rms sense; teaching: linear D in rate."
+      ],
+      "answer": 3,
+      "explain": "Spreading scales ~√(Dt) ⇒ 2× D gives √2 times faster spread in rms sense; teaching: linear D in rate."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Heat & Diffusion Equation?",
+      "choices": [
+        "Real hydrogen orbitals in GPU 3D, with a neural network that learns the wavefunction live.",
+        "∂u/∂t=D∇²u — hot pulse spreading in 1D or 2D.",
+        "An AI discovers the Rydberg constant R_H from line wavelengths.",
+        "Handbook of core principles and equations — rendered with offline LaTeX (KaTeX)."
+      ],
+      "answer": 1,
+      "explain": "∂u/∂t=D∇²u — hot pulse spreading in 1D or 2D."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Heat & Diffusion Equation make?",
+      "choices": [
+        "Ionising alphas leave white droplet trails.",
+        "Fourier modes decay exponentially — high k modes die fastest.",
+        "Av=λv defines special directions unchanged by A.",
+        "Each pump has one small fault tree with every way it can fail."
+      ],
+      "answer": 1,
+      "explain": "Fourier modes decay exponentially — high k modes die fastest."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Heat & Diffusion Equation?",
+      "choices": [
+        "n − 1 nodes in the full wavefunction counting.",
+        "The law requires: ∂u/∂t=D∇²u is parabolic.",
+        "Electron diffraction from Ni crystal.",
+        "The law requires: 1 → 1/2 → 1/4."
+      ],
+      "answer": 1,
+      "explain": "The law requires: ∂u/∂t=D∇²u is parabolic."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Heat & Diffusion Equation?",
+      "choices": [
+        "Spreading scales ~√(Dt) ⇒ 2× D gives √2 times faster spread in rms sense; teaching: linear D in rate.",
+        "Each emission line's screen position depends on wavelength and the prism index n.",
+        "Heatmap or curve flattens over time.",
+        "∂u/∂t=D∇²u — hot pulse spreading in 1D or 2D."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Heat & Diffusion Equation."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Heat & Diffusion Equation?",
+      "choices": [
+        "The law requires: ∂u/∂t=D∇²u is parabolic.",
+        "Spreading scales ~√(Dt) ⇒ 2× D gives √2 times faster spread in rms sense; teaching: linear D in rate.",
+        "With the magnet off, the atom emits one colour.",
+        "Fourier modes decay exponentially — high k modes die fastest."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Heat & Diffusion Equation."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Heat & Diffusion Equation?",
+      "choices": [
+        "∂u/∂t=D∇²u — hot pulse spreading in 1D or 2D.",
+        "The law requires: Positive charges → Coulomb barrier.",
+        "Spreading scales ~√(Dt) ⇒ 2× D gives √2 times faster spread in rms sense; teaching: linear D in rate.",
+        "The law requires: ∂u/∂t=D∇²u is parabolic."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Heat & Diffusion Equation."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

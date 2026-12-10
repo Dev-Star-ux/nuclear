@@ -1,0 +1,185 @@
+{
+  "moduleId": "light_duality",
+  "title": "Wave–Particle Duality of Light — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Wave–particle duality means light can show:",
+      "choices": [
+        "only particles",
+        "neither",
+        "both interference and photoelectric hits",
+        "only waves"
+      ],
+      "answer": 2,
+      "explain": "Interference vs photon detection."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Young’s double slit demonstrates the ____ nature of light.",
+      "answer": "wave",
+      "accept": [
+        "wave",
+        "waves"
+      ],
+      "explain": "Interference fringes."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If fringe spacing doubles when slit separation halves (small-angle), spacing becomes what factor?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "Δy ∝ 1/d."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Wave–particle duality means light can show. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only waves",
+        "The law requires: Interference vs photon detection.",
+        "The law requires: neither",
+        "The law requires: only particles"
+      ],
+      "answer": 1,
+      "explain": "Interference vs photon detection."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wave–Particle Duality of Light?",
+      "choices": [
+        "Electroosmosis (EO): the field drags the wall’s electric double layer, so the fluid itself plugs along (same formula with wall ζ) and carries particles with it.",
+        "Light is neither purely wave nor purely particle.",
+        "A gas absorbs the same wavelengths it emits.",
+        "(4) Transfer: another field pulls toner onto paper."
+      ],
+      "answer": 1,
+      "explain": "Light is neither purely wave nor purely particle."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Wave–Particle Duality of Light?",
+      "choices": [
+        "nλ = 2d sin θ · δ = 2d sin θ",
+        "N(θ) ∝ Z² / sin⁴(θ/2) · b = (D/2)·cot(θ/2)",
+        "Wave: I ∝ cos²(δ) · Particle: E = hν · Observe path → no fringes",
+        "hν = g μ_B B · ΔB_hf = A · m_I · 2ⁿ lines (n equiv. I=½)"
+      ],
+      "answer": 2,
+      "explain": "Wave: I ∝ cos²(δ) · Particle: E = hν · Observe path → no fringes"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Wave–Particle Duality of Light?",
+      "choices": [
+        "Gold dot = current thickness on the transmission curve.",
+        "2D and 3D: source → slits → screen.",
+        "Left: eigenvectors from matrix.",
+        "Energy view: flat bars vs proportional rising bars."
+      ],
+      "answer": 1,
+      "explain": "2D and 3D: source → slits → screen."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Wave–Particle Duality of Light, what does “Light frequency ν” change?",
+      "choices": [
+        "Mean momentum ⟨p⟩ — controls drift speed and carrier wavelength.",
+        "Sets wavelength (fringe spacing) and photon energy E = hν.",
+        "How well we keep particles together (tokamak-style boost).",
+        "Sets the point marked on the Rayleigh charge-limit curve below."
+      ],
+      "answer": 1,
+      "explain": "Sets wavelength (fringe spacing) and photon energy E = hν."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Wave–Particle Duality of Light actually require?",
+      "choices": [
+        "The law requires: Planck / Wien / Stefan–Boltzmann all involve T.",
+        "both interference and photoelectric hits",
+        "where that gas would glow if it were hot",
+        "The law requires: L² and L_z on sphere."
+      ],
+      "answer": 1,
+      "explain": "both interference and photoelectric hits"
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Wave–Particle Duality of Light?",
+      "choices": [
+        "Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low.",
+        "Interactive N×Z chart — click a nuclide for properties, then show its decay chain (α / β⁻ steps).",
+        "lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it.",
+        "Turn the field up and watch the side lines walk apart."
+      ],
+      "answer": 2,
+      "explain": "lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Wave–Particle Duality of Light use the measured law?",
+      "choices": [
+        "The AI receives noisy shift measurements at different angles.",
+        "In the particle picture, photon energy is E = hν — one constant links every frequency.",
+        "Born's rule says the hit density follows |ψ|² ∝ exp(−x²/σ²).",
+        "For a Gaussian packet the product Δx·Δp equals ħ/2 exactly."
+      ],
+      "answer": 1,
+      "explain": "In the particle picture, photon energy is E = hν — one constant links every frequency."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Wave–Particle Duality of Light?",
+      "choices": [
+        "Stream of alpha particles fired at the foil target from the left.",
+        "Coherent source. Frequency sets λ and photon energy E = hν.",
+        "Emits photons at the chosen frequency. Higher frequency = more energetic light quanta.",
+        "Compton scattering: photon collides with electron like a particle collision."
+      ],
+      "answer": 1,
+      "explain": "Coherent source. Frequency sets λ and photon energy E = hν."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wave–Particle Duality of Light make?",
+      "choices": [
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold V_b(p·d).",
+        "Unobserved photons through a double slit build an interference pattern (wave).",
+        "AC and wave optics use e^iωt phasors.",
+        "Like the École Polytechnique free-wavepacket lab: momentum φ(p) sits above position ψ(x)."
+      ],
+      "answer": 1,
+      "explain": "Unobserved photons through a double slit build an interference pattern (wave)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wave–Particle Duality of Light?",
+      "choices": [
+        "Below threshold: photons arrive but no electrons.",
+        "Wave mode shows continuous fringes.",
+        "Raise the gradient and the two piles move apart.",
+        "3D: watch electrons scatter; detector glows at a Bragg peak."
+      ],
+      "answer": 1,
+      "explain": "Wave mode shows continuous fringes."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

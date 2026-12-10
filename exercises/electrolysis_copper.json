@@ -1,0 +1,200 @@
+{
+  "moduleId": "electrolysis_copper",
+  "title": "Copper Sulfate Electrolysis — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "At the cathode of this copper electrorefining cell, the half-reaction is:",
+      "choices": [
+        "2H₂O → O₂ + 4H⁺ + 4e⁻",
+        "Cu²⁺ + 2e⁻ → Cu",
+        "Cu → Cu²⁺ + 2e⁻",
+        "Cu²⁺ → Cu³⁺ + e⁻"
+      ],
+      "answer": 1,
+      "explain": "Reduction happens at the cathode: Cu²⁺ ions gain two electrons and deposit as solid copper."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Why is the anode in this cell made of copper metal rather than an inert material?",
+      "choices": [
+        "Because inert anodes are more expensive",
+        "So it dissolves (Cu → Cu²⁺ + 2e⁻), replenishing Cu²⁺ and keeping the bath concentration roughly constant",
+        "So the anode gains mass instead of the cathode",
+        "It has no effect on the reaction — any conductor works identically"
+      ],
+      "answer": 1,
+      "explain": "A copper anode oxidizes and dissolves at the same rate copper deposits on the cathode, transferring copper from anode to cathode without depleting the solution — the basis of electrorefining/electroplating."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "According to Faraday's law, the mass of copper deposited is directly proportional to ____ passed through the cell.",
+      "answer": "charge",
+      "accept": [
+        "charge",
+        "Q",
+        "the charge",
+        "current times time"
+      ],
+      "explain": "m = ItM/(zF): mass is proportional to charge Q = It, for fixed z, F, M."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If I = 1.0 A flows for t = 965 s (z = 2, F = 96485 C/mol, M = 63.55 g/mol), what mass of copper (in grams) deposits at the cathode?",
+      "answer": 0.318,
+      "tolerance": 0.02,
+      "unit": "g",
+      "explain": "n = It/(zF) = (1.0×965)/(2×96485) ≈ 5.00×10⁻³ mol; m = nM ≈ 5.00×10⁻³ × 63.55 ≈ 0.318 g."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. At the cathode of this copper electrorefining cell, the half-reaction is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Cu → Cu²⁺ + 2e⁻",
+        "The law requires: Cu²⁺ → Cu³⁺ + e⁻",
+        "The law requires: 2H₂O → O₂ + 4H⁺ + 4e⁻",
+        "The law requires: Reduction happens at the cathode: Cu²⁺ ions gain two electrons and deposit as solid copper."
+      ],
+      "answer": 3,
+      "explain": "Reduction happens at the cathode: Cu²⁺ ions gain two electrons and deposit as solid copper."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Copper Sulfate Electrolysis?",
+      "choices": [
+        "The Paschen curve is U-shaped: both very small and very large p·d need higher voltage to strike.",
+        "In a copper sulfate cell with copper electrodes, cathode reduction plates solid copper (Cu²⁺ + 2e⁻ → Cu) while the anode oxidizes and dissolves (Cu → Cu²⁺ + 2e⁻).",
+        "Geiger–Müller tubes detect ionizing radiation as discrete clicks.",
+        "The pattern of landing positions — the mass spectrum — shows each isotope's mass and abundance, a fingerprint unique to the element."
+      ],
+      "answer": 1,
+      "explain": "In a copper sulfate cell with copper electrodes, cathode reduction plates solid copper (Cu²⁺ + 2e⁻ → Cu) while the anode oxidizes and dissolves (Cu → Cu²⁺ + 2e⁻)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Copper Sulfate Electrolysis?",
+      "choices": [
+        "ω ∝ r^-3/2 (Kepler-like) · radiating electron loses energy → spiral",
+        "Classical: KE ∝ I · Quantum: KE_max = hν − W",
+        "Q = It n = (Q)/(zF) m = (I t M)/(zF)",
+        "n = (m)/(1+m ) m = (n)/(1-n )"
+      ],
+      "answer": 2,
+      "explain": "Q = It n = (Q)/(zF) m = (I t M)/(zF)"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Copper Sulfate Electrolysis?",
+      "choices": [
+        "Tube lights in bands only when V > V_b.",
+        "Deposit thickens on the cathode; anode thins slightly.",
+        "Raise temperature → peak shifts to shorter λ.",
+        "3D: detector glows when constructive."
+      ],
+      "answer": 1,
+      "explain": "Deposit thickens on the cathode; anode thins slightly."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Copper Sulfate Electrolysis, what does “Current I” change?",
+      "choices": [
+        "Larger radius → larger cross-section σ.",
+        "Hotter → brighter, peak shifts to shorter λ.",
+        "Hotter filament → bluer peak in the rainbow.",
+        "Higher current deposits copper faster (mass ∝ I at fixed t)."
+      ],
+      "answer": 3,
+      "explain": "Higher current deposits copper faster (mass ∝ I at fixed t)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Copper Sulfate Electrolysis actually require?",
+      "choices": [
+        "Better long-term energy behaviour.",
+        "Reduction happens at the cathode: Cu²⁺ ions gain two electrons and deposit as solid copper.",
+        "λ = decay constant; T½ = ln2/λ.",
+        "the product p·d (pressure × electrode spacing)"
+      ],
+      "answer": 1,
+      "explain": "Reduction happens at the cathode: Cu²⁺ ions gain two electrons and deposit as solid copper."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Copper Sulfate Electrolysis?",
+      "choices": [
+        "PhET-style 2D + 3D dual lab: plum pudding vs nuclear atom, α trajectories, θ histogram; 3D beam with click tips; AI deduces Z from N(θ).",
+        "Light arrives as photons E = hν.",
+        "An AI measures the Compton wavelength λ_C from shift data.",
+        "Electrorefining cell: Cu²⁺ deposits at the cathode, copper anode dissolves — Faraday's laws relate mass deposited to current and time."
+      ],
+      "answer": 3,
+      "explain": "Electrorefining cell: Cu²⁺ deposits at the cathode, copper anode dissolves — Faraday's laws relate mass deposited to current and time."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Copper Sulfate Electrolysis make?",
+      "choices": [
+        "Endothermic channels need enough beam energy to pass threshold.",
+        "Charge transferred is Q = It.",
+        "PET accepts events when both detectors fire within a coincidence window.",
+        "Classical physics predicted infinite energy at short wavelengths (the ultraviolet catastrophe)."
+      ],
+      "answer": 1,
+      "explain": "Charge transferred is Q = It."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Copper Sulfate Electrolysis?",
+      "choices": [
+        "Raise intensity — classical bar grows, quantum bar unchanged.",
+        "Blue marker = elapsed time on the m–t line.",
+        "Gold dot = operating point on the falling V–I curve.",
+        "Above T_c: magnet down, field through."
+      ],
+      "answer": 1,
+      "explain": "Blue marker = elapsed time on the m–t line."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Copper Sulfate Electrolysis, what does “Run time t” change?",
+      "choices": [
+        "Raise voltage above onset to form a Taylor cone and start jetting.",
+        "Higher n → wider orbit, electron less tightly bound (less negative energy).",
+        "≈ −1.6 is thermal (~0.025 eV). Positive → keV–MeV (fast).",
+        "Target duration for the mass–time curve (not a wall-clock stopwatch)."
+      ],
+      "answer": 3,
+      "explain": "Target duration for the mass–time curve (not a wall-clock stopwatch)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Copper Sulfate Electrolysis?",
+      "choices": [
+        "Z = 92 protons. A = 238 or 235 labels isotopes.",
+        "So it dissolves (Cu → Cu²⁺ + 2e⁻), replenishing Cu²⁺ and keeping the bath concentration roughly constant",
+        "both interference and photoelectric hits",
+        "orbit the nucleus like planets"
+      ],
+      "answer": 1,
+      "explain": "So it dissolves (Cu → Cu²⁺ + 2e⁻), replenishing Cu²⁺ and keeping the bath concentration roughly constant"
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

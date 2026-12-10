@@ -1,0 +1,186 @@
+{
+  "moduleId": "xray_discovery",
+  "title": "Discovery of X-Rays — Röntgen — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Röntgen discovered X-rays while studying:",
+      "choices": [
+        "radioactivity of uranium only",
+        "cathode rays / discharge tubes",
+        "NMR",
+        "only sunlight"
+      ],
+      "answer": 1,
+      "explain": "1895 cathode-ray experiments."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "X-rays are a form of ____ radiation.",
+      "answer": "electromagnetic",
+      "accept": [
+        "electromagnetic",
+        "EM",
+        "em"
+      ],
+      "explain": "High-energy EM waves/photons."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If tube voltage is 50 kV, max photon energy in keV is about?",
+      "answer": 50,
+      "tolerance": 1,
+      "unit": "keV",
+      "explain": "E_max ≈ eV_tube."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Röntgen discovered X-rays while studying. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: NMR",
+        "The law requires: 1895 cathode-ray experiments.",
+        "The law requires: only sunlight",
+        "The law requires: radioactivity of uranium only"
+      ],
+      "answer": 1,
+      "explain": "1895 cathode-ray experiments."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Classical equipartition gives u = 8πkT/λ⁴, matching experiment only at long wavelengths.",
+        "Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping.",
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+        "Gas proportional counters detect them through capture reactions that yield charged particles: ³He(n,p)³H or ¹⁰B(n,α)⁷Li."
+      ],
+      "answer": 1,
+      "explain": "Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2",
+        "f(t)=Σ aₙ sin(nωt)+bₙ cos(nωt)",
+        "|ψ⟩ = α|0⟩ + β|1⟩ · P(0)=|α|² · H|0⟩ = |+⟩",
+        "λ_min = hc / (eV) · E_max = eV"
+      ],
+      "answer": 3,
+      "explain": "λ_min = hc / (eV) · E_max = eV"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Green badges show what each sensor sees.",
+        "2D: cyan Re(ψ) above purple |ψ|².",
+        "Raise voltage → shorter λ_min and harder, more penetrating X-rays.",
+        "Raising n adds shells; raising ℓ adds lobes."
+      ],
+      "answer": 2,
+      "explain": "Raise voltage → shorter λ_min and harder, more penetrating X-rays."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Discovery of X-Rays — Röntgen, what does “Tube voltage” change?",
+      "choices": [
+        "Only affects the mesh material — smaller holes shield better.",
+        "Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength.",
+        "Excited-state lifetime in femtoseconds. Shorter τ → larger ΔE.",
+        "Electron drops from n₂ to the series ground level n₁."
+      ],
+      "answer": 1,
+      "explain": "Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Discovery of X-Rays — Röntgen actually require?",
+      "choices": [
+        "The law requires: B = Δm c² from the mass defect relative to free nucleons.",
+        "Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "cathode rays / discharge tubes",
+        "The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade."
+      ],
+      "answer": 2,
+      "explain": "cathode rays / discharge tubes"
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Numerically evolve ψ(x,t) in 1D — choose a potential and initial state, watch |ψ| and phase, and see probability flow.",
+        "Electrons accelerated in a high-voltage tube produce penetrating X-rays.",
+        "λ = h/√(2meV) — let an AI discover crystal spacing d.",
+        "Three classical failures: radiative collapse, continuous spectra, no stable radius."
+      ],
+      "answer": 1,
+      "explain": "Electrons accelerated in a high-voltage tube produce penetrating X-rays."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Discovery of X-Rays — Röntgen use the measured law?",
+      "choices": [
+        "Each density gives a measured transmission fraction.",
+        "The AI tries different values of h and compares predicted u(λ,T) to noisy measurements.",
+        "The AI scores candidate widths by how well ψ_n(x,a) explains the hit histogram.",
+        "Duane–Hunt says the shortest X-ray wavelength depends only on tube voltage: λ_min = hc/V."
+      ],
+      "answer": 3,
+      "explain": "Duane–Hunt says the shortest X-ray wavelength depends only on tube voltage: λ_min = hc/V."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Nearly free electron at rest before collision.",
+        "Cold cathode emits electrons when struck — start of the discharge.",
+        "Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough.",
+        "Helium nucleus (2 protons + 2 neutrons), +2 charge. Most pass with small angles; rare head-on hits bounce back."
+      ],
+      "answer": 1,
+      "explain": "Cold cathode emits electrons when struck — start of the discharge."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Discovery of X-Rays — Röntgen make?",
+      "choices": [
+        "If those neutrons cause more fissions, you get a chain reaction.",
+        "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage.",
+        "Light comes in packets (photons) of energy E = hf.",
+        "Below threshold frequency nothing happens no matter how bright the light — brightness only adds more photons."
+      ],
+      "answer": 1,
+      "explain": "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Discovery of X-Rays — Röntgen, what does “Beam intensity” change?",
+      "choices": [
+        "Spin-lattice recovery — M_z returns to M₀.",
+        "Electric field between the plates — deflects the beam up.",
+        "Electron beam current — more electrons → more X-rays.",
+        "100–10,000 nuclei. Above ~400, the grid shows a subsample; the count is still fully probabilistic."
+      ],
+      "answer": 2,
+      "explain": "Electron beam current — more electrons → more X-rays."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,186 @@
+{
+  "moduleId": "wave_beam",
+  "title": "Wave Beam — Matter-Wave Packet — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A wave packet’s spatial width Δx and spread in k are linked by:",
+      "choices": [
+        "Stefan–Boltzmann",
+        "uncertainty / Fourier width",
+        "Bragg only",
+        "Ohm’s law"
+      ],
+      "answer": 1,
+      "explain": "Narrower packet ⇒ broader Δk."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Group velocity of a packet is roughly the particle’s ____.",
+      "answer": "velocity",
+      "accept": [
+        "velocity",
+        "speed",
+        "v"
+      ],
+      "explain": "v_g ≈ dω/dk ≈ p/m."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If Δx halves (minimum packet), Δk roughly becomes what factor?",
+      "answer": 2,
+      "tolerance": 0.2,
+      "unit": "×",
+      "explain": "Δk ∼ 1/Δx."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A wave packet’s spatial width Δx and spread in k are linked by. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Ohm’s law",
+        "The law requires: Bragg only",
+        "The law requires: Stefan–Boltzmann",
+        "The law requires: Narrower packet ⇒ broader Δk."
+      ],
+      "answer": 3,
+      "explain": "Narrower packet ⇒ broader Δk."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wave Beam — Matter-Wave Packet?",
+      "choices": [
+        "Transmission drops exponentially with barrier width.",
+        "A rare sharp kink is a close encounter with a tiny nucleus.",
+        "A slow neutron can split a uranium-235 nucleus into two lighter fragments, free 2–3 more neutrons, and release about 200 MeV.",
+        "A localized particle is a wave packet: carrier oscillations (Re ψ) inside a Gaussian envelope (|ψ|²)."
+      ],
+      "answer": 3,
+      "explain": "A localized particle is a wave packet: carrier oscillations (Re ψ) inside a Gaussian envelope (|ψ|²)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Wave Beam — Matter-Wave Packet?",
+      "choices": [
+        "A Gaussian packet spreads, reflects, and can tunnel through a barrier.",
+        "2D: cyan Re(ψ) above purple |ψ|².",
+        "Watch continuous white trails.",
+        "Widen d → fringes squeeze; raise λ → fringes spread."
+      ],
+      "answer": 1,
+      "explain": "2D: cyan Re(ψ) above purple |ψ|²."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Wave Beam — Matter-Wave Packet, what does “Width” change?",
+      "choices": [
+        "Electrode separation — changes p·d and thus V_b.",
+        "Initial envelope width Δx. Narrower → larger Δk.",
+        "Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV.",
+        "Rotates the Bloch arrow around z — phase until you interfere."
+      ],
+      "answer": 1,
+      "explain": "Initial envelope width Δx. Narrower → larger Δk."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Wave Beam — Matter-Wave Packet actually require?",
+      "choices": [
+        "samples a classical bit and collapses the state",
+        "Narrower packet ⇒ broader Δk.",
+        "DEP does not require the particle to carry net charge. The Clausius–Mossotti factor compares the particle's polarizability to the surrounding medium's; a positive value pulls the…",
+        "The law requires: Classical RJ ∝ T/λ⁴ diverges as λ→0."
+      ],
+      "answer": 1,
+      "explain": "Narrower packet ⇒ broader Δk."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Wave Beam — Matter-Wave Packet?",
+      "choices": [
+        "Turn the field up and watch the side lines walk apart.",
+        "Dual 2D|3D D–T fusion: tokamak plasma view, 4 collision lanes, Coulomb barrier plot, cumulative energy.",
+        "Localized matter-wave packet: Re(ψ) rides inside |ψ|², drifts with momentum, and spreads with dispersion.",
+        "Two slits produce fringes I ∝ cos²(πdy/λL)."
+      ],
+      "answer": 2,
+      "explain": "Localized matter-wave packet: Re(ψ) rides inside |ψ|², drifts with momentum, and spreads with dispersion."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Wave Beam — Matter-Wave Packet use the measured law?",
+      "choices": [
+        "Each spectral line corresponds to a transition between Bohr levels.",
+        "A Gaussian packet has Δk inversely proportional to its width Δx.",
+        "The AI searches for the half-life that best fits the noisy fractions.",
+        "Each emission line's screen position depends on wavelength and the prism index n."
+      ],
+      "answer": 1,
+      "explain": "A Gaussian packet has Δk inversely proportional to its width Δx."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Wave Beam — Matter-Wave Packet?",
+      "choices": [
+        "Region filled with scattering targets. Beam particles collide or pass through.",
+        "Aperture launching the matter-wave packet. Momentum sets how fast it drifts.",
+        "Collects electrons that survived inelastic collisions. Current drops at excitation thresholds.",
+        "Position-space wavefunction. Phase colour matches the wheel; only |ψ|² is measured."
+      ],
+      "answer": 1,
+      "explain": "Aperture launching the matter-wave packet. Momentum sets how fast it drifts."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wave Beam — Matter-Wave Packet make?",
+      "choices": [
+        "The sample is ionised and accelerated to the same energy, then a magnetic field bends each ion into a semicircle.",
+        "Width sets Δx, momentum sets drift and λ, dispersion makes the packet spread — as in physics-simulations.org wave-packet demos.",
+        "An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while M_z recovers with T1.",
+        "Sodium's yellow line is the famous pair: 589.0 nm and 589.6 nm."
+      ],
+      "answer": 1,
+      "explain": "Width sets Δx, momentum sets drift and λ, dispersion makes the packet spread — as in physics-simulations.org wave-packet demos."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wave Beam — Matter-Wave Packet?",
+      "choices": [
+        "A 1+2 superposition breathes as relative phase evolves.",
+        "Red dashed line = repulsion.",
+        "Beam fades through the slab.",
+        "3D: phase-coloured Re/Im ribbon over a |ψ|² glow."
+      ],
+      "answer": 3,
+      "explain": "3D: phase-coloured Re/Im ribbon over a |ψ|² glow."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Wave Beam — Matter-Wave Packet, what does “Momentum” change?",
+      "choices": [
+        "Cells with radioactive isotopes are tinted. Gold = full decay series in this app (easiest to find U, Pu, Th, Ra).",
+        "Mean momentum ⟨p⟩ — controls drift speed and carrier wavelength.",
+        "Distance from slits to detection screen.",
+        "Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength."
+      ],
+      "answer": 1,
+      "explain": "Mean momentum ⟨p⟩ — controls drift speed and carrier wavelength."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

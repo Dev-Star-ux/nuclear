@@ -1,0 +1,187 @@
+{
+  "moduleId": "cross_section",
+  "title": "Effective Cross-section — Mean Free Path — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A scattering cross-section has dimensions of:",
+      "choices": [
+        "energy",
+        "volume",
+        "area",
+        "force"
+      ],
+      "answer": 2,
+      "explain": "σ is an effective area for scattering."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The geometric cross-section of a hard sphere of radius R is σ = ____.",
+      "answer": "πR²",
+      "accept": [
+        "πR^2",
+        "pi R^2",
+        "πR²",
+        "pi*R^2"
+      ],
+      "explain": "Target presents area πR²."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If R = 2 (same units), what is πR²? Use π ≈ 3.14.",
+      "answer": 12.56,
+      "tolerance": 0.1,
+      "unit": "",
+      "explain": "π×4 ≈ 12.56."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A scattering cross-section has dimensions of. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: energy",
+        "The law requires: volume",
+        "The law requires: σ is an effective area for scattering.",
+        "The law requires: force"
+      ],
+      "answer": 2,
+      "explain": "σ is an effective area for scattering."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "Unobserved photons through a double slit build an interference pattern (wave).",
+        "Target atoms present an effective cross-section σ.",
+        "Electroosmosis (EO): the field drags the wall’s electric double layer, so the fluid itself plugs along (same formula with wall ζ) and carries particles with it.",
+        "Moderators slow them by elastic collisions."
+      ],
+      "answer": 1,
+      "explain": "Target atoms present an effective cross-section σ."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "ω ∝ r^-3/2 (Kepler-like) · radiating electron loses energy → spiral",
+        "σ_fission ↑ as E → 0.025 eV · N collisions ~ ln(E/E_th)/ξ",
+        "hν = g μ_B B · ΔB_hf = A · m_I · 2ⁿ lines (n equiv. I=½)",
+        "λ = 1 / (n·σ) · T = exp(−L / λ)"
+      ],
+      "answer": 3,
+      "explain": "λ = 1 / (n·σ) · T = exp(−L / λ)"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "The bottom strip is the same line opened up.",
+        "A gold flash marks the nucleus at the kink.",
+        "Bottom: harmonic amplitudes.",
+        "Raise density or target size → more collisions, lower transmission."
+      ],
+      "answer": 3,
+      "explain": "Raise density or target size → more collisions, lower transmission."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Effective Cross-section — Mean Free Path, what does “Target density” change?",
+      "choices": [
+        "Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV.",
+        "Magnetic field from the coils — deflects the beam down.",
+        "Number of target spheres in the slab.",
+        "More ions = easier to see the mass separation."
+      ],
+      "answer": 2,
+      "explain": "Number of target spheres in the slab."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Effective Cross-section — Mean Free Path actually require?",
+      "choices": [
+        "Evanescent wave in classically forbidden region.",
+        "σ is an effective area for scattering.",
+        "the same line with the magnet off",
+        "The law requires: Semiconductor HPGe peaks are far sharper than scintillator NaI peaks."
+      ],
+      "answer": 1,
+      "explain": "σ is an effective area for scattering."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "The square root of that frequency is a straight line in atomic number.",
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V–I characteristic.",
+        "Fire a particle beam through a target slab.",
+        "Silver atoms fly through an uneven magnet."
+      ],
+      "answer": 2,
+      "explain": "Fire a particle beam through a target slab."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Effective Cross-section — Mean Free Path use the measured law?",
+      "choices": [
+        "The AI knows the ideal fingerprint of each candidate element.",
+        "Each density gives a measured transmission fraction.",
+        "The AI receives noisy amplitude samples vs time.",
+        "Given fixed microwave frequency ν, measuring B₀ determines g."
+      ],
+      "answer": 1,
+      "explain": "Each density gives a measured transmission fraction."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "Negative plate completes the capacitor gap that deflects the beam.",
+        "Counts where ions land. The bar heights build the mass spectrum fingerprint.",
+        "Region filled with scattering targets. Beam particles collide or pass through.",
+        "Coherent source. Frequency sets λ and photon energy E = hν."
+      ],
+      "answer": 2,
+      "explain": "Region filled with scattering targets. Beam particles collide or pass through."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Effective Cross-section — Mean Free Path make?",
+      "choices": [
+        "2D is the Wavefiz-style plot; 3D is a chamber — glowing lobes mark likely regions, amber hits fall and stack on the detector.",
+        "After n stages the gain is G = δⁿ, so a single photon can become a large anode pulse — I_out = I_cathode · G.",
+        "A beam particle travels in a straight line until it strikes one.",
+        "On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close."
+      ],
+      "answer": 2,
+      "explain": "A beam particle travels in a straight line until it strikes one."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "The last picture is those copies, between two mirrors, leaving as one beam.",
+        "Compare measured λ with theory.",
+        "Every element from aluminium to zinc is on the board at once.",
+        "Try λ=100 pm, d=200 pm, θ=30° (n=2)."
+      ],
+      "answer": 1,
+      "explain": "Compare measured λ with theory."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

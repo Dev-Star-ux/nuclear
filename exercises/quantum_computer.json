@@ -1,0 +1,226 @@
+{
+  "moduleId": "quantum_computer",
+  "title": "Quantum Computer — Bits to Qubits — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A qubit state α|0⟩ + β|1⟩ must satisfy:",
+      "choices": [
+        "α, β are only 0 or 1",
+        "α = β always",
+        "|α|² + |β|² = 1",
+        "α + β = 1"
+      ],
+      "answer": 2,
+      "explain": "Amplitudes are normalized complex numbers."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Hadamard on |0⟩ produces the equal superposition ____.",
+      "answer": "|+⟩",
+      "accept": [
+        "|+⟩",
+        "|+>",
+        "+",
+        "(|0>+|1>)/√2",
+        "(|0⟩+|1⟩)/√2"
+      ],
+      "explain": "H|0⟩ = (|0⟩+|1⟩)/√2 = |+⟩."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Measurement of a qubit:",
+      "choices": [
+        "is a unitary gate like H",
+        "always returns 0",
+        "samples a classical bit and collapses the state",
+        "reads α and β without changing anything"
+      ],
+      "answer": 2,
+      "explain": "P(0)=|α|², P(1)=|β|²; the state collapses."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "The CNOT gate is important because it can:",
+      "choices": [
+        "only flip a classical LED",
+        "create entanglement between qubits",
+        "remove all noise",
+        "measure both qubits at once unitarily"
+      ],
+      "answer": 1,
+      "explain": "CNOT is a standard entangling two-qubit gate."
+    },
+    {
+      "id": "q5",
+      "type": "calculation",
+      "prompt": "If |α|² = 0.25, what is P(1) = |β|²?",
+      "answer": 0.75,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "|α|²+|β|²=1 ⇒ P(1)=0.75."
+    },
+    {
+      "id": "q6",
+      "type": "blank",
+      "prompt": "Pauli X is the quantum ____ gate (swaps |0⟩ and |1⟩).",
+      "answer": "NOT",
+      "accept": [
+        "NOT",
+        "not",
+        "X"
+      ],
+      "explain": "X|0⟩=|1⟩, X|1⟩=|0⟩."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A qubit state α|0⟩ + β|1⟩ must satisfy. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: α + β = 1",
+        "The law requires: α = β always",
+        "The law requires: Amplitudes are normalized complex numbers.",
+        "The law requires: α, β are only 0 or 1"
+      ],
+      "answer": 2,
+      "explain": "Amplitudes are normalized complex numbers."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Quantum Computer — Bits to Qubits?",
+      "choices": [
+        "In a PWR the water that touches the fuel stays in a closed loop and never mixes with the steam that spins the turbine.",
+        "Rutherford's nuclear model concentrates charge in a tiny core — rare head-on hits bounce back.",
+        "Classical computers move definite bits through logic gates.",
+        "Symplectic leapfrog preserves energy better than Euler."
+      ],
+      "answer": 2,
+      "explain": "Classical computers move definite bits through logic gates."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Quantum Computer — Bits to Qubits?",
+      "choices": [
+        "R_1 R_x = R_2 R_3 R_x = (R_2 R_3)/(R_1)",
+        "r_n = n² a₀ · E_n = −13.6/n² eV · 1/λ = R_H(1/n₁² − 1/n₂²)",
+        "B/A(A) peak ≈ 8.8 MeV at Fe · ΔE from moving up the curve",
+        "|ψ⟩ = α|0⟩ + β|1⟩ · P(0)=|α|² · H|0⟩ = |+⟩"
+      ],
+      "answer": 3,
+      "explain": "|ψ⟩ = α|0⟩ + β|1⟩ · P(0)=|α|² · H|0⟩ = |+⟩"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Quantum Computer — Bits to Qubits?",
+      "choices": [
+        "Raise momentum excess → product climbs above ℏ/2.",
+        "Top status: classical register, quantum state, P(0)/P(1).",
+        "Watch the loop, the risk curve, and the ranking.",
+        "Solar: more sunlight → more carriers → higher µA."
+      ],
+      "answer": 1,
+      "explain": "Top status: classical register, quantum state, P(0)/P(1)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Quantum Computer — Bits to Qubits, what does “Noise” change?",
+      "choices": [
+        "Fraction of incident photons that eject a photoelectron.",
+        "Depolarizing-style shrink of the Bloch vector — fragile quantum states.",
+        "Electrode separation — changes p·d and thus V_b.",
+        "Only meaningful while superconducting — sets the levitation gap."
+      ],
+      "answer": 1,
+      "explain": "Depolarizing-style shrink of the Bloch vector — fragile quantum states."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Quantum Computer — Bits to Qubits actually require?",
+      "choices": [
+        "At low V the current follows the Child-Langmuir V^1.5 law (space-charge-limited); at high V it saturates at the Richardson value (temperature-limited).",
+        "1080 is the next 120 hour mark after 1008. The repair at that same hour is not seen until 1200.",
+        "The law requires: Interference vs photon detection.",
+        "Amplitudes are normalized complex numbers."
+      ],
+      "answer": 3,
+      "explain": "Amplitudes are normalized complex numbers."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Quantum Computer — Bits to Qubits?",
+      "choices": [
+        "Add electrons one at a time.",
+        "QEntangle-style 2D lab: classical bits beside qubits — Bloch sphere, circuit, amplitudes, shot histogram, and hardware stack.",
+        "A single spectral line splits into three when the atom sits in a magnetic field.",
+        "Legendre Pₗ(x) and Bessel Jₙ(x) — orthogonality on intervals."
+      ],
+      "answer": 1,
+      "explain": "QEntangle-style 2D lab: classical bits beside qubits — Bloch sphere, circuit, amplitudes, shot histogram, and hardware stack."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Quantum Computer — Bits to Qubits use the measured law?",
+      "choices": [
+        "Wien's law links peak wavelength and temperature: λ_max = b/T.",
+        "A Y-rotation Ry(θ) on |0⟩ gives P(1) = sin²(θ/2).",
+        "Backscatter probability grows with nuclear charge Z.",
+        "The AI tries temperatures and minimises relative error vs noisy u(λ) measurements."
+      ],
+      "answer": 1,
+      "explain": "A Y-rotation Ry(θ) on |0⟩ gives P(1) = sin²(θ/2)."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Quantum Computer — Bits to Qubits?",
+      "choices": [
+        "Black base cooled so alcohol vapour becomes supersaturated. White trails of droplets form on ions left by alphas.",
+        "Emits photons at the chosen frequency. Higher frequency = more energetic light quanta.",
+        "Single-qubit pure states live on a sphere. Gates rotate the arrow; noise shortens it.",
+        "Fourier partner of |ψ(x)|². Narrower in x ⇒ broader in p."
+      ],
+      "answer": 2,
+      "explain": "Single-qubit pure states live on a sphere. Gates rotate the arrow; noise shortens it."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Quantum Computer — Bits to Qubits make?",
+      "choices": [
+        "The tip concentrates the field (mild corona can bleed some charge), but the critical job is preferential attachment: a nearby strike prefers the rod’s low-impedance path to earth…",
+        "A liquid at a high-voltage nozzle faces a grounded collector.",
+        "Positron emitters are produced in cyclotrons, injected, and imaged before they decay.",
+        "Quantum computers evolve complex amplitudes with unitary gates, then measurement samples |α|² and |β|²."
+      ],
+      "answer": 3,
+      "explain": "Quantum computers evolve complex amplitudes with unitary gates, then measurement samples |α|² and |β|²."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Quantum Computer — Bits to Qubits?",
+      "choices": [
+        "In 3D follow the orange labels ①→⑤.",
+        "Right = quantum (circuit, Bloch, amplitudes, cryostat, histogram).",
+        "Info panel shows charge time and spark frequency.",
+        "Follow α then β⁻ → β⁻ → α … down to stable Pb-206."
+      ],
+      "answer": 1,
+      "explain": "Right = quantum (circuit, Bloch, amplitudes, cryostat, histogram)."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

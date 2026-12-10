@@ -1,0 +1,188 @@
+{
+  "moduleId": "spherical_harmonics",
+  "title": "Spherical Harmonics Yₗᵐ — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Y_l^m are eigenfunctions of:",
+      "choices": [
+        "time translation only",
+        "angular momentum operators",
+        "only radial r",
+        "mass matrix"
+      ],
+      "answer": 1,
+      "explain": "L² and L_z on sphere."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "For given l, m ranges from −l to ____.",
+      "answer": "l",
+      "accept": [
+        "l",
+        "+l"
+      ],
+      "explain": "m=-l,…,l."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "How many m values for l=2?",
+      "answer": 5,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "2l+1=5."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Y_l^m are eigenfunctions of. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only radial r",
+        "The law requires: L² and L_z on sphere.",
+        "The law requires: time translation only",
+        "The law requires: mass matrix"
+      ],
+      "answer": 1,
+      "explain": "L² and L_z on sphere."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Spherical Harmonics Yₗᵐ?",
+      "choices": [
+        "PET accepts events when both detectors fire within a coincidence window.",
+        "An electron in an atom isn't a dot on an orbit — it's a cloud of probability.",
+        "Light is neither purely wave nor purely particle.",
+        "Yₗᵐ are eigenfunctions of L² and L_z on the sphere."
+      ],
+      "answer": 3,
+      "explain": "Yₗᵐ are eigenfunctions of L² and L_z on the sphere."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Spherical Harmonics Yₗᵐ?",
+      "choices": [
+        "At V ≈ 54 V the first peak is near θ ≈ 50° (Ni D ≈ 218 pm).",
+        "Heatmap over θ (vertical) and φ (horizontal).",
+        "Both screens are on the board at once.",
+        "Green: D+T fusion moves up from light A."
+      ],
+      "answer": 1,
+      "explain": "Heatmap over θ (vertical) and φ (horizontal)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Spherical Harmonics Yₗᵐ, what does “Orbital ℓ” change?",
+      "choices": [
+        "Classical theory ties KE to brightness; experiment does not.",
+        "Total angular momentum quantum number (0…4).",
+        "Rotates the Bloch arrow around z — phase until you interfere.",
+        "Incident particle energy (teaching units)."
+      ],
+      "answer": 1,
+      "explain": "Total angular momentum quantum number (0…4)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Spherical Harmonics Yₗᵐ actually require?",
+      "choices": [
+        "Large-angle α scatters require a compact massive nucleus.",
+        "The law requires: 90° tips M from +z into the xy plane — FID is detected.",
+        "The law requires: L² and L_z on sphere.",
+        "The law requires: Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+      ],
+      "answer": 2,
+      "explain": "The law requires: L² and L_z on sphere."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Spherical Harmonics Yₗᵐ?",
+      "choices": [
+        "A single spectral line splits into three when the atom sits in a magnetic field.",
+        "2D map of |Yₗᵐ(θ,φ)|² — quantum angular momentum shapes.",
+        "An AI measures the Compton wavelength λ_C from shift data.",
+        "Electrons scatter from a Ni crystal with intensity peaks at Bragg angles."
+      ],
+      "answer": 1,
+      "explain": "2D map of |Yₗᵐ(θ,φ)|² — quantum angular momentum shapes."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Spherical Harmonics Yₗᵐ make?",
+      "choices": [
+        "Power P = VI is still large because I is large.",
+        "An orbital holds at most two electrons, and those two must have opposite spins.",
+        "Heisenberg (1927): you cannot know position and momentum sharply at once.",
+        "They label atomic orbital angular patterns."
+      ],
+      "answer": 3,
+      "explain": "They label atomic orbital angular patterns."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Spherical Harmonics Yₗᵐ, what does “Magnetic m” change?",
+      "choices": [
+        "Photon energy E = hν. Below threshold → no electrons.",
+        "Azimuthal quantum number (−ℓ…+ℓ).",
+        "Charge grows as r², drag grows as r — drift velocity w scales with r.",
+        "How well we keep particles together (tokamak-style boost)."
+      ],
+      "answer": 1,
+      "explain": "Azimuthal quantum number (−ℓ…+ℓ)."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Spherical Harmonics Yₗᵐ?",
+      "choices": [
+        "Total angular momentum quantum number (0…4).",
+        "(1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage.",
+        "2D map of |Yₗᵐ(θ,φ)|² — quantum angular momentum shapes.",
+        "They label atomic orbital angular patterns."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Spherical Harmonics Yₗᵐ."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Spherical Harmonics Yₗᵐ?",
+      "choices": [
+        "Heatmap over θ (vertical) and φ (horizontal).",
+        "They label atomic orbital angular patterns.",
+        "n = It/(zF) = (1.0×965)/(2×96485) ≈ 5.00×10⁻³ mol; m = nM ≈ 5.00×10⁻³ × 63.55 ≈ 0.318 g.",
+        "Azimuthal quantum number (−ℓ…+ℓ)."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Spherical Harmonics Yₗᵐ."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Spherical Harmonics Yₗᵐ?",
+      "choices": [
+        "Azimuthal quantum number (−ℓ…+ℓ).",
+        "Power P = VI is still large because I is large.",
+        "The law requires: L² and L_z on sphere.",
+        "Heatmap over θ (vertical) and φ (horizontal)."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Spherical Harmonics Yₗᵐ."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

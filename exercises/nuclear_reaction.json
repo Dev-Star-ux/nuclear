@@ -1,0 +1,186 @@
+{
+  "moduleId": "nuclear_reaction",
+  "title": "Nuclear Reaction Simulator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A thermal neutron on ²³⁵U can induce:",
+      "choices": [
+        "Only elastic scatter off electrons",
+        "Only β⁺ decay of the neutron",
+        "Fission (among other channels)",
+        "Only pair production"
+      ],
+      "answer": 2,
+      "explain": "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The Q-value is the energy from the ____ defect (converted with ≈931.5 MeV/u).",
+      "answer": "mass",
+      "accept": [
+        "mass",
+        "Mass",
+        "mass defect"
+      ],
+      "explain": "Q = (m_reactants − m_products)c²."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If Q = −1.88 MeV for ⁷Li(p,n)⁷Be, is E_lab = 1.0 MeV above threshold? Enter 0 for no, 1 for yes.",
+      "answer": 0,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "Need E ≳ threshold (~1.88 MeV); 1.0 MeV is below — channel closed."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A thermal neutron on ²³⁵U can induce. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Only elastic scatter off electrons",
+        "The law requires: ²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+        "The law requires: Only pair production",
+        "The law requires: Only β⁺ decay of the neutron"
+      ],
+      "answer": 1,
+      "explain": "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Nuclear Reaction Simulator?",
+      "choices": [
+        "EPR identifies radicals, defects, and spin labels in chemistry and materials.",
+        "A nuclear reaction rearranges nucleons.",
+        "Energies are equally spaced.",
+        "The energy diagram and spectrum strip are linked."
+      ],
+      "answer": 1,
+      "explain": "A nuclear reaction rearranges nucleons."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Nuclear Reaction Simulator?",
+      "choices": [
+        "Needle centers + green = balanced.",
+        "Try neutron + U-235 at thermal energy — fission channels open with Q≈200 MeV.",
+        "Green dashed = vacuum line energies.",
+        "2D: cyan Re(ψ) above purple |ψ|²."
+      ],
+      "answer": 1,
+      "explain": "Try neutron + U-235 at thermal energy — fission channels open with Q≈200 MeV."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Nuclear Reaction Simulator, what does “Lab energy E” change?",
+      "choices": [
+        "Hotter filament → bluer peak in the rainbow.",
+        "Second phasor e^iφ₂. Watch constructive / destructive sum.",
+        "Total angular momentum quantum number (0…4).",
+        "Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV."
+      ],
+      "answer": 3,
+      "explain": "Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Nuclear Reaction Simulator actually require?",
+      "choices": [
+        "So it dissolves (Cu → Cu²⁺ + 2e⁻), replenishing Cu²⁺ and keeping the bath concentration roughly constant",
+        "concentrated in a tiny nucleus",
+        "Fission (among other channels)",
+        "The law requires: Exponential law with linear attenuation coefficient μ."
+      ],
+      "answer": 2,
+      "explain": "Fission (among other channels)"
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Nuclear Reaction Simulator?",
+      "choices": [
+        "Dual 2D|3D Bloch lab: RF 90°/180° pulses, T1/T2 relaxation, Larmor precession, FID trace, tissue presets.",
+        "AI recovers g from resonance field B₀.",
+        "Offline reaction engine — choose projectile, target, and energy; see channels, products, Q-value, thresholds, and conservation.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 2,
+      "explain": "Offline reaction engine — choose projectile, target, and energy; see channels, products, Q-value, thresholds, and conservation."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Nuclear Reaction Simulator make?",
+      "choices": [
+        "The natural linewidth Γ ≈ ħ/τ (or ΔE ≈ ħ/2τ) widens as τ shortens — the energy–time uncertainty relation.",
+        "The Q-value is the mass-energy released (or absorbed).",
+        "Different radiations and materials have very different μ: α/β stop easily; γ needs dense high-Z; neutrons favor hydrogenous / borated materials.",
+        "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage."
+      ],
+      "answer": 1,
+      "explain": "The Q-value is the mass-energy released (or absorbed)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Nuclear Reaction Simulator?",
+      "choices": [
+        "Grey = U-238 (usually absorbs/scatters).",
+        "Raise energy on ⁷Li(p,n) to cross the ~1.88 MeV threshold.",
+        "Info panel shows charge time and spark frequency.",
+        "Top: target (dashed) vs partial sum."
+      ],
+      "answer": 1,
+      "explain": "Raise energy on ⁷Li(p,n) to cross the ~1.88 MeV threshold."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Nuclear Reaction Simulator?",
+      "choices": [
+        "The law requires: A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously…",
+        "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+        "The law requires: Positive charges → Coulomb barrier.",
+        "Rutherford–Bohr era “solar system” picture of the atom."
+      ],
+      "answer": 1,
+      "explain": "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Nuclear Reaction Simulator require?",
+      "choices": [
+        "Discretise −ℏ²/2m d²/dx² on a grid inside V=0 well.",
+        "β⁺ annihilates with e⁻ → two 511 keV γ in opposite directions — coincidence detection builds the scan.",
+        "Endothermic channels need enough beam energy to pass threshold.",
+        "U-238 decays through a long chain of α and β steps."
+      ],
+      "answer": 2,
+      "explain": "Endothermic channels need enough beam energy to pass threshold."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Nuclear Reaction Simulator?",
+      "choices": [
+        "energy is shared with a neutrino",
+        "Q = (m_reactants − m_products)c².",
+        "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "Rutherford–Bohr era “solar system” picture of the atom."
+      ],
+      "answer": 1,
+      "explain": "Q = (m_reactants − m_products)c²."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

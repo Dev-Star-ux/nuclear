@@ -1,0 +1,186 @@
+{
+  "moduleId": "uncertainty_xp",
+  "title": "Heisenberg Uncertainty — Position & Momentum — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Heisenberg: Δx Δp ≥",
+      "choices": [
+        "0",
+        "mc",
+        "h",
+        "ħ/2"
+      ],
+      "answer": 3,
+      "explain": "Δx Δp ≥ ħ/2."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "More precise position means ____ precise momentum.",
+      "answer": "less",
+      "accept": [
+        "less",
+        "worse",
+        "lower"
+      ],
+      "explain": "Trade-off in the product."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If Δx = 1×10⁻¹⁰ m and ħ/2 ≈ 5×10⁻³⁵, minimum Δp (order) in kg·m/s is about 5×10^?",
+      "answer": -25,
+      "tolerance": 1,
+      "unit": "(exponent)",
+      "explain": "Δp ≥ (ħ/2)/Δx ≈ 5×10⁻²⁵."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Heisenberg: Δx Δp ≥. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: 0",
+        "The law requires: mc",
+        "The law requires: h",
+        "The law requires: Δx Δp ≥ ħ/2."
+      ],
+      "answer": 3,
+      "explain": "Δx Δp ≥ ħ/2."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Heisenberg Uncertainty — Position & Momentum?",
+      "choices": [
+        "Gas discharge lamps emit discrete lines characteristic of the element.",
+        "Empirically the V–I curve falls: raising I lowers V (negative differential resistance), often written with Ayrton’s form.",
+        "Heisenberg (1927): you cannot know position and momentum sharply at once.",
+        "Wien’s law λ_max = b/T shifts the peak; Stefan–Boltzmann power grows as σT⁴."
+      ],
+      "answer": 2,
+      "explain": "Heisenberg (1927): you cannot know position and momentum sharply at once."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Heisenberg Uncertainty — Position & Momentum?",
+      "choices": [
+        "Heavier isotopes swing wider; raise B or lower V shrinks every radius.",
+        "Shrink σₓ → position peak narrows, momentum peak widens.",
+        "Red arrows: U fission splits to medium A.",
+        "2D and 3D: source → slits → screen."
+      ],
+      "answer": 1,
+      "explain": "Shrink σₓ → position peak narrows, momentum peak widens."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Heisenberg Uncertainty — Position & Momentum, what does “Position width σₓ” change?",
+      "choices": [
+        "Sweep across T_c to switch between superconducting and normal states.",
+        "Gaussian width in ångströms (≈ Δx).",
+        "Second index — compare orthogonality when the two orders differ.",
+        "Raise V to strengthen the field and speed up drift (only while the field is On)."
+      ],
+      "answer": 1,
+      "explain": "Gaussian width in ångströms (≈ Δx)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Heisenberg Uncertainty — Position & Momentum actually require?",
+      "choices": [
+        "Balance is a null (zero-current) condition, so the result does not depend on knowing the battery voltage or galvanometer sensitivity precisely",
+        "The law requires: Δx Δp ≥ ħ/2.",
+        "The law requires: Eₙ=(n+½)ℏω.",
+        "n = It/(zF) = (1.0×965)/(2×96485) ≈ 5.00×10⁻³ mol; m = nM ≈ 5.00×10⁻³ × 63.55 ≈ 0.318 g."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Δx Δp ≥ ħ/2."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Heisenberg Uncertainty — Position & Momentum?",
+      "choices": [
+        "Overlay MCA spectra for the same γ source — sharp HPGe peaks (~0.2%) vs broad NaI (~7%), FWHM and R = FWHM/E.",
+        "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |ψ|².",
+        "Matched |ψ(x)|² and |φ(p)|² — narrow one, the other widens.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 2,
+      "explain": "Matched |ψ(x)|² and |φ(p)|² — narrow one, the other widens."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Heisenberg Uncertainty — Position & Momentum use the measured law?",
+      "choices": [
+        "The AI receives noisy energy–wavelength pairs from X-ray photons.",
+        "The AI receives noisy path-difference measurements at various (n, λ, θ).",
+        "At resonance the field satisfies hν = gμ_BB.",
+        "For a Gaussian packet the product Δx·Δp equals ħ/2 exactly."
+      ],
+      "answer": 3,
+      "explain": "For a Gaussian packet the product Δx·Δp equals ħ/2 exactly."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Heisenberg Uncertainty — Position & Momentum?",
+      "choices": [
+        "A tiny charged drop. Colour shows how many electron charges it carries. Motion reveals the balance voltage.",
+        "Pillar heights are |α|² and |β|² — measurement probabilities.",
+        "Localized in x — a narrow packet needs many momentum components.",
+        "One photon ejects one photoelectron (photoelectric effect)."
+      ],
+      "answer": 2,
+      "explain": "Localized in x — a narrow packet needs many momentum components."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Heisenberg Uncertainty — Position & Momentum make?",
+      "choices": [
+        "Different radiations and materials have very different μ: α/β stop easily; γ needs dense high-Z; neutrons favor hydrogenous / borated materials.",
+        "A Gaussian packet saturates Δx·Δp = ℏ/2.",
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "Energies are equally spaced."
+      ],
+      "answer": 1,
+      "explain": "A Gaussian packet saturates Δx·Δp = ℏ/2."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Heisenberg Uncertainty — Position & Momentum?",
+      "choices": [
+        "Change series/n2 to highlight a line.",
+        "Larger scattering angle → bigger Δλ.",
+        "Raise momentum excess → product climbs above ℏ/2.",
+        "2D: two rays + wavefronts; green I(θ) peaks at Bragg angles."
+      ],
+      "answer": 2,
+      "explain": "Raise momentum excess → product climbs above ℏ/2."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Heisenberg Uncertainty — Position & Momentum, what does “Momentum excess” change?",
+      "choices": [
+        "Faster gas flow means less time in the duct to drift onto a plate.",
+        "Multiplies σₚ above the minimum σₚ = ℏ/(2σₓ). 1× = minimum-uncertainty packet.",
+        "Splitting between hyperfine lines in mT.",
+        "Only affects the mesh material — smaller holes shield better."
+      ],
+      "answer": 1,
+      "explain": "Multiplies σₚ above the minimum σₚ = ℏ/(2σₓ). 1× = minimum-uncertainty packet."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

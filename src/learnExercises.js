@@ -2,6 +2,7 @@
 // Content comes from learn/*.html and exercises/*.json when a server is running,
 // and from the copy embedded in the bundle when index.html is opened directly.
 import { el } from './modules/common/ui.js';
+import { fillMath, typesetRoot } from './modules/common/latex.js';
 import { loadLearnHtml, loadExercisePack } from './contentStore.js';
 import { mountStepChecker } from './stepUi.js';
 import { withShuffledChoices } from './choiceOrder.js';
@@ -54,6 +55,15 @@ export class LearnExercisesController {
         body.innerHTML = '';
         const frame = el('iframe', 'le-iframe');
         frame.setAttribute('title', self.t('learn.title'));
+        frame.onload = function () {
+          const doc = frame.contentDocument;
+          if (!doc || !doc.head) return;
+          const link = doc.createElement('link');
+          link.rel = 'stylesheet';
+          link.href = new URL('vendor/katex/katex.min.css', location.href).href;
+          doc.head.appendChild(link);
+          typesetRoot(doc);
+        };
         frame.srcdoc = html;
         body.appendChild(frame);
       })
@@ -155,7 +165,9 @@ export class LearnExercisesController {
         : p.type === 'blank' ? this.t('exercises.typeBlank')
           : this.t('exercises.typeCalc');
     card.appendChild(el('div', 'le-prob-type', typeLabel));
-    card.appendChild(el('div', 'le-prob-prompt', num + '. ' + (p.prompt || '')));
+    const prompt = el('div', 'le-prob-prompt');
+    fillMath(prompt, num + '. ' + (p.prompt || ''));
+    card.appendChild(prompt);
 
     const answerBox = el('div', 'le-answer hidden');
     answerBox.appendChild(el('div', 'le-answer-label', this.t('exercises.answer')));
@@ -168,8 +180,10 @@ export class LearnExercisesController {
     } else {
       answerText = String(p.answer) + (p.unit ? ' ' + p.unit : '');
     }
-    answerBox.appendChild(el('div', 'le-answer-val', answerText));
-    if (p.explain) answerBox.appendChild(el('p', 'le-explain', p.explain));
+    const answerVal = el('div', 'le-answer-val');
+    fillMath(answerVal, answerText);
+    answerBox.appendChild(answerVal);
+    this._work(answerBox, p);
 
     const feedback = el('div', 'le-feedback');
 
@@ -178,7 +192,8 @@ export class LearnExercisesController {
       let selected = -1;
       const btns = [];
       for (let c = 0; c < (p.choices || []).length; c++) {
-        const b = el('button', 'le-choice', p.choices[c]);
+        const b = el('button', 'le-choice');
+        fillMath(b, p.choices[c]);
         b.type = 'button';
         b.onclick = (function (idx, btn) {
           return function () {
@@ -237,6 +252,26 @@ export class LearnExercisesController {
       card.appendChild(answerBox);
     }
     return card;
+  }
+
+  _work(box, p) {
+    if (p.reason) {
+      const why = el('p', 'le-reason');
+      why.appendChild(el('b', null, this.t('exercises.reason') + ' '));
+      const text = el('span');
+      fillMath(text, p.reason);
+      why.appendChild(text);
+      box.appendChild(why);
+    }
+    const solution = p.solution || p.explain;
+    if (solution) {
+      const how = el('p', 'le-solution');
+      how.appendChild(el('b', null, this.t('exercises.solution') + ' '));
+      const text = el('span');
+      fillMath(text, solution);
+      how.appendChild(text);
+      box.appendChild(how);
+    }
   }
 
   _record(ok) {

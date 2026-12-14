@@ -323,7 +323,8 @@ export function createAssessment(shell) {
       [examScript(quizPayload(paper))],
       { type: 'text/javascript' }
     ));
-    const html = buildExamHtml(scriptUrl);
+    const base = location.href.split('#')[0].split('?')[0].replace(/[^/]*$/, '');
+    const html = buildExamHtml(scriptUrl, base);
     const page = window.open('', '_blank');
     if (!page) {
       const body = ui.body;

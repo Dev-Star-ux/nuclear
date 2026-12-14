@@ -1,5 +1,6 @@
 // One-step-at-a-time form. The final number stays hidden until Show answer.
 import { el } from './modules/common/ui.js';
+import { fillMath } from './modules/common/latex.js';
 import { stepsFor, checkStep } from './stepCheck.js';
 
 export function mountStepChecker(parent, problem, t, opts) {
@@ -14,8 +15,26 @@ export function mountStepChecker(parent, problem, t, opts) {
   const answerBox = el('div', 'le-answer hidden');
   answerBox.appendChild(el('div', 'le-answer-label', t('exercises.answer')));
   const answerText = String(problem.answer) + (problem.unit ? ' ' + problem.unit : '');
-  answerBox.appendChild(el('div', 'le-answer-val', answerText));
-  if (problem.explain) answerBox.appendChild(el('p', 'le-explain', problem.explain));
+  const answerVal = el('div', 'le-answer-val');
+  fillMath(answerVal, answerText);
+  answerBox.appendChild(answerVal);
+  if (problem.reason) {
+    const why = el('p', 'le-reason');
+    why.appendChild(el('b', null, t('exercises.reason') + ' '));
+    const text = el('span');
+    fillMath(text, problem.reason);
+    why.appendChild(text);
+    answerBox.appendChild(why);
+  }
+  const solution = problem.solution || problem.explain;
+  if (solution) {
+    const how = el('p', 'le-solution');
+    how.appendChild(el('b', null, t('exercises.solution') + ' '));
+    const text = el('span');
+    fillMath(text, solution);
+    how.appendChild(text);
+    answerBox.appendChild(how);
+  }
 
   let index = 0;
   let finished = false;

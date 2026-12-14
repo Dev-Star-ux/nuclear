@@ -63,6 +63,8 @@ export function quizPayload(items) {
       tolerance: p.tolerance != null ? p.tolerance : null,
       unit: p.unit || '',
       explain: p.explain || '',
+      reason: p.reason || '',
+      solution: p.solution || '',
       hard: !!p.hard,
     });
   }

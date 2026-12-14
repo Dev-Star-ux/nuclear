@@ -13,7 +13,9 @@
         "two photons going the same way"
       ],
       "answer": 3,
-      "explain": "The incoming photon is copied. Two matching photons leave."
+      "explain": "The incoming photon is copied. Two matching photons leave.",
+      "reason": "In stimulated emission, one incoming photon leads to. The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The required statement is: two photons going the same way. The incoming photon is copied. Two matching photons leave."
     },
     {
       "id": "q2",
@@ -26,7 +28,9 @@
         "a dark line"
       ],
       "answer": 1,
-      "explain": "Spontaneous emission is the electron falling by itself."
+      "explain": "Spontaneous emission is the electron falling by itself.",
+      "reason": "Ordinary glow, with the photon leaving any way, is. The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The required statement is: spontaneous emission."
     },
     {
       "id": "q3",
@@ -37,7 +41,9 @@
         "mirrors",
         "mirror"
       ],
-      "explain": "Light that stays along the mirror axis keeps copying. The rest leaks away."
+      "explain": "Light that stays along the mirror axis keeps copying. The rest leaks away.",
+      "reason": "A laser beam is many copies of one photon, kept by two ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is mirrors. Light that stays along the mirror axis keeps copying. The rest leaks away."
     },
     {
       "id": "q-hard",
@@ -51,7 +57,9 @@
         "The law requires: no photons"
       ],
       "answer": 1,
-      "explain": "The incoming photon is copied. Two matching photons leave."
+      "explain": "The incoming photon is copied. Two matching photons leave.",
+      "reason": "Harder follow-up. In stimulated emission, one incoming photon leads to. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The law requires: The incoming photon is copied. Two matching photons leave."
     },
     {
       "id": "q-x1",
@@ -64,20 +72,24 @@
         "The chart of nuclides maps every nucleus by neutron number N (horizontal) and proton number Z (vertical)."
       ],
       "answer": 1,
-      "explain": "Absorption: a photon arrives and the electron jumps up."
+      "explain": "Absorption: a photon arrives and the electron jumps up.",
+      "reason": "The principle of Stimulated Emission is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Absorption: a photon arrives and the electron jumps up."
     },
     {
       "id": "q-x2",
       "type": "selection",
       "prompt": "What should you watch in Stimulated Emission — How a Laser Starts?",
       "choices": [
-        "Raise energy on ⁷Li(p,n) to cross the ~1.88 MeV threshold.",
+        "Raise energy on $^{7}Li(p,n)$ to cross the ~1.88 MeV threshold.",
         "Read the three rows top to bottom.",
-        "Green pulses = counted · red = lost in τ.",
+        "Green pulses = counted $\\cdot$ red = lost in $\\tau$.",
         "Open “Match detector to particle”."
       ],
       "answer": 1,
-      "explain": "Read the three rows top to bottom."
+      "explain": "Read the three rows top to bottom.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Read the three rows top to bottom."
     },
     {
       "id": "q-x3",
@@ -90,33 +102,39 @@
         "two photons going the same way"
       ],
       "answer": 3,
-      "explain": "two photons going the same way"
+      "explain": "two photons going the same way",
+      "reason": "Which statement does Stimulated Emission — How a Laser Starts actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The required statement is: two photons going the same way."
     },
     {
       "id": "q-x4",
       "type": "selection",
       "prompt": "Which description matches Stimulated Emission — How a Laser Starts?",
       "choices": [
-        "Each element emits a characteristic Kα X-ray.",
+        "Each element emits a characteristic $K\\alpha$ X-ray.",
         "An atom can swallow a photon, emit one on its own, or be nudged to emit a second photon that matches the first.",
-        "Source → shield → detector: α/β/γ/n attenuation by lead, concrete, water, borated poly; live I/I₀ curve.",
-        "PhET-style 2D + 3D dual lab: plum pudding vs nuclear atom, α trajectories, θ histogram; 3D beam with click tips; AI deduces Z from N(θ)."
+        "Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve.",
+        "PhET-style 2D + 3D dual lab: plum pudding vs nuclear atom, $\\alpha$ trajectories, $\\theta$ histogram; 3D beam with click tips; AI deduces Z from $N(\\theta)$."
       ],
       "answer": 1,
-      "explain": "An atom can swallow a photon, emit one on its own, or be nudged to emit a second photon that matches the first."
+      "explain": "An atom can swallow a photon, emit one on its own, or be nudged to emit a second photon that matches the first.",
+      "reason": "Which description matches Stimulated Emission — How a Laser Starts? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The required statement is: An atom can swallow a photon, emit one on its own, or be nudged to emit a second photon that matches the first."
     },
     {
       "id": "q-x5",
       "type": "selection",
       "prompt": "Which claim does the principle of Stimulated Emission — How a Laser Starts make?",
       "choices": [
-        "Non-paralyzable model: n = m/(1+mτ).",
+        "Non-paralyzable model: n = $m/(1+m\\tau)$.",
         "Spontaneous emission: the electron falls by itself and the photon can leave any way.",
         "An orbital holds at most two electrons, and those two must have opposite spins.",
-        "Alpha decay ejects ⁴He (ΔZ=−2)."
+        "Alpha decay ejects $^{4}He (\\Delta Z=-2)$."
       ],
       "answer": 1,
-      "explain": "Spontaneous emission: the electron falls by itself and the photon can leave any way."
+      "explain": "Spontaneous emission: the electron falls by itself and the photon can leave any way.",
+      "reason": "The principle of Stimulated Emission is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Spontaneous emission: the electron falls by itself and the photon can leave any way."
     },
     {
       "id": "q-x6",
@@ -129,7 +147,9 @@
         "Heavier isotopes swing wider; raise B or lower V shrinks every radius."
       ],
       "answer": 1,
-      "explain": "The last picture is those copies, between two mirrors, leaving as one beam."
+      "explain": "The last picture is those copies, between two mirrors, leaving as one beam.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The last picture is those copies, between two mirrors, leaving as one beam."
     },
     {
       "id": "q-x7",
@@ -142,20 +162,24 @@
         "The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free"
       ],
       "answer": 1,
-      "explain": "The incoming photon is copied. Two matching photons leave."
+      "explain": "The incoming photon is copied. Two matching photons leave.",
+      "reason": "Which full statement fits Stimulated Emission — How a Laser Starts? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The required statement is: The incoming photon is copied. Two matching photons leave."
     },
     {
       "id": "q-x8",
       "type": "selection",
       "prompt": "Which of these does the principle of Stimulated Emission — How a Laser Starts require?",
       "choices": [
-        "Plotting KE_max vs ν gives a line of slope h.",
+        "Plotting $KE_max$ vs $\\nu$ gives a line of slope h.",
         "Stimulated emission: a photon hits an already excited atom, the electron falls, and two identical photons leave together.",
-        "The fraction transmitted through thickness L falls as exp(−L/λ).",
-        "Wavefunctions are Hermite polynomials × Gaussian."
+        "The fraction transmitted through thickness L falls as $exp(-L/\\lambda)$.",
+        "Wavefunctions are Hermite polynomials $\\times$ Gaussian."
       ],
       "answer": 1,
-      "explain": "Stimulated emission: a photon hits an already excited atom, the electron falls, and two identical photons leave together."
+      "explain": "Stimulated emission: a photon hits an already excited atom, the electron falls, and two identical photons leave together.",
+      "reason": "The principle of Stimulated Emission is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Stimulated emission: a photon hits an already excited atom, the electron falls, and two identical photons leave together."
     },
     {
       "id": "q-x9",
@@ -168,7 +192,9 @@
         "The law requires: In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double…"
       ],
       "answer": 1,
-      "explain": "Spontaneous emission is the electron falling by itself."
+      "explain": "Spontaneous emission is the electron falling by itself.",
+      "reason": "Which of these is the law used in Stimulated Emission — How a Laser Starts? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The required statement is: Spontaneous emission is the electron falling by itself."
     },
     {
       "id": "q-x10",
@@ -178,10 +204,12 @@
         "The law requires: Accelerating charges radiate classically.",
         "Light that stays along the mirror axis keeps copying. The rest leaks away.",
         "The law requires: In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double…",
-        "Cooling (LN₂ or cryocooler) keeps leakage noise low so peaks stay sharp."
+        "Cooling $(LN_{2}$ or cryocooler) keeps leakage noise low so peaks stay sharp."
       ],
       "answer": 1,
-      "explain": "Light that stays along the mirror axis keeps copying. The rest leaks away."
+      "explain": "Light that stays along the mirror axis keeps copying. The rest leaks away.",
+      "reason": "Which statement does Stimulated Emission — How a Laser Starts actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stimulated Emission requires.",
+      "solution": "The required statement is: Light that stays along the mirror axis keeps copying. The rest leaks away."
     }
   ],
   "choiceOrder": "shuffled-v1",

@@ -1,6 +1,7 @@
 // Search agent. It moves a real slider on the open lab until a readout
 // is close to a target. The student can watch that search, or race it.
 import { el } from './modules/common/ui.js';
+import { fillMath } from './modules/common/latex.js';
 import { bindDrag } from './dragDialog.js';
 
 export function chooseTarget(atMin, atMax, current) {
@@ -159,9 +160,9 @@ export function createLabAgent(shell) {
     const eq = root.querySelector('.equation, .equation-stack');
     const ob = root.querySelector('.observe');
     return {
-      desc: desc ? desc.textContent.trim() : '',
-      equation: eq ? eq.textContent.replace(/\s+/g, ' ').trim() : '',
-      observe: ob ? ob.textContent.replace(/^👁\s*/, '').trim() : '',
+      desc: desc ? (desc.dataset.source || desc.textContent).trim() : '',
+      equation: eq ? (eq.dataset.source || eq.textContent).replace(/\s+/g, ' ').trim() : '',
+      observe: ob ? (ob.dataset.source || ob.textContent).replace(/^👁\s*/, '').trim() : '',
     };
   }
 
@@ -267,8 +268,14 @@ export function createLabAgent(shell) {
     if (idea.desc) {
       const block = el('div', 'agent-principle');
       block.appendChild(el('div', 'agent-kicker', t('agent.principle')));
-      block.appendChild(el('p', 'agent-desc', idea.desc));
-      if (idea.equation) block.appendChild(el('p', 'agent-equation', idea.equation));
+      const desc = el('p', 'agent-desc');
+      fillMath(desc, idea.desc);
+      block.appendChild(desc);
+      if (idea.equation) {
+        const equation = el('p', 'agent-equation');
+        fillMath(equation, idea.equation);
+        block.appendChild(equation);
+      }
       body.appendChild(block);
     }
     body.appendChild(el('p', 'agent-note', t('agent.intro')));

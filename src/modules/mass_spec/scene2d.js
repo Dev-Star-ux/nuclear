@@ -16,7 +16,8 @@ export class MassSpec2D {
     this.V = 2000;
     this.B = 1;
     this.nIons = 8;
-    this.elementName = 'Chlorine (Cl)';
+    this.elementName = 'Neon (Ne)';
+    this.revealNames = true;
     this.isos = ELEMENTS[this.elementName];
     this.labels = {};
     this.showSelector = true;
@@ -68,6 +69,7 @@ export class MassSpec2D {
     this.hits = {};
     this._respawnAll();
   }
+  setReveal(v) { this.revealNames = !!v; }
   setParams(V, B) {
     if (V != null) this.V = V;
     if (B != null) this.B = B;
@@ -82,6 +84,36 @@ export class MassSpec2D {
       if (p.B != null) this.B = p.B;
       if (p.elementName) this.setElement(p.elementName);
       if (p.ionCount != null) this.setIonCount(p.ionCount);
+    }
+  }
+
+  _isoTag(m) {
+    const found = String(this.elementName).match(/\(([^)]+)\)/);
+    const sym = found ? found[1] : '';
+    return sym + '-' + m;
+  }
+
+  _drawIsoCard(ctx, W) {
+    const isos = this.isos || [];
+    if (!isos.length) return;
+    const boxW = 176;
+    const boxH = 36 + isos.length * 16;
+    const x = W - boxW - 14;
+    const y = 58;
+    ctx.fillStyle = 'rgba(10,17,34,0.92)';
+    ctx.fillRect(x, y, boxW, boxH);
+    ctx.strokeStyle = '#334155';
+    ctx.strokeRect(x, y, boxW, boxH);
+    ctx.fillStyle = '#fde047';
+    ctx.font = '700 12px system-ui,sans-serif';
+    ctx.textAlign = 'left';
+    const neon = this.elementName.indexOf('Neon') === 0;
+    ctx.fillText(neon ? 'Neon has 3 isotopes' : (isos.length + ' isotopes'), x + 10, y + 16);
+    ctx.fillStyle = '#eaf0fb';
+    ctx.font = '12px system-ui,sans-serif';
+    for (let i = 0; i < isos.length; i++) {
+      const pct = (isos[i].ab * 100).toFixed(isos[i].ab < 0.01 ? 2 : 1);
+      ctx.fillText(this._isoTag(isos[i].m) + '   ' + pct + '%', x + 10, y + 34 + i * 16);
     }
   }
 
@@ -256,6 +288,7 @@ export class MassSpec2D {
       36
     );
     ctx.textAlign = 'left';
+    if (this.revealNames) this._drawIsoCard(ctx, W);
 
     const boxH = 96;
     const boxTop = L.midY - boxH / 2;
@@ -357,11 +390,11 @@ export class MassSpec2D {
       ctx.arc(lx, ly, 5, 0, Math.PI * 2);
       ctx.fill();
       if (this.showRadius) {
-        // Labels to the right of the hit, staggered so isotopes stay readable
+        const tag = this.revealNames ? this._isoTag(m) : ('m = ' + m);
         ctx.fillStyle = '#eaf0fb';
-        ctx.font = '11px system-ui,sans-serif';
+        ctx.font = '12px system-ui,sans-serif';
         ctx.textAlign = 'left';
-        ctx.fillText('m = ' + m, lx + 14, ly + 4 + (i - (isos.length - 1) / 2) * 2);
+        ctx.fillText(tag, lx + 12, ly + 4);
       }
     }
 

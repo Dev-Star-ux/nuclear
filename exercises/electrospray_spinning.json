@@ -13,7 +13,9 @@
         "The shape of the collector plate"
       ],
       "answer": 1,
-      "explain": "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning)."
+      "explain": "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning).",
+      "reason": "Above the onset voltage, what mainly determines whether a liquid electrosprays (fine droplets) or electrospins (a continuous fiber)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The required statement is: The liquid's viscosity. Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning)."
     },
     {
       "id": "q2",
@@ -26,7 +28,9 @@
         "Rayleigh charge",
         "Rayleigh limit"
       ],
-      "explain": "This is the Rayleigh limit, q_R = 8π√(ε₀γR³)."
+      "explain": "This is the Rayleigh limit, q_R = 8π√(ε₀γR³).",
+      "reason": "A charged droplet breaks apart (fissions) into smaller droplets once its charge exceeds the ____ limit, at which Coulomb repulsion overcomes surface tension. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is Rayleigh. This is the Rayleigh limit, $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$."
     },
     {
       "id": "q3",
@@ -39,16 +43,20 @@
         "Surface tension is zero in polymer solutions"
       ],
       "answer": 1,
-      "explain": "Viscoelastic resistance keeps the jet intact; the whipping instability stretches and thins it into a long nanofiber rather than letting it fragment into droplets."
+      "explain": "Viscoelastic resistance keeps the jet intact; the whipping instability stretches and thins it into a long nanofiber rather than letting it fragment into droplets.",
+      "reason": "Why does electrospinning produce a continuous fiber instead of separate droplets? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The required statement is: High viscosity resists the jet breaking apart, so it instead stretches and thins under a whipping/bending instability. Viscoelastic resistance keeps the jet intact; the whipping instability stretches and thins it into a long nanofiber rather than letting it fragment into droplets."
     },
     {
       "id": "q4",
       "type": "calculation",
-      "prompt": "A droplet has radius R = 5 µm and surface tension γ = 72 mN/m (0.072 N/m). Using q_R = 8π√(ε₀γR³) with ε₀ = 8.854×10⁻¹² F/m, estimate q_R in coulombs (×10⁻¹²).",
+      "prompt": "A droplet has radius R = 5 µm and surface tension $\\gamma = 72$ mN/m (0.072 N/m). Using $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$ with $\\varepsilon_{0} = 8.854\\times10^{-12}$ F/m, estimate $q_R$ in coulombs $(\\times10^{-12})$.",
       "answer": 0.22,
       "tolerance": 0.05,
       "unit": "×10⁻¹² C",
-      "explain": "R³ = (5×10⁻⁶)³ = 1.25×10⁻¹⁶ m³. ε₀γR³ ≈ 8.854e-12 × 0.072 × 1.25e-16 ≈ 7.97e-29. √(...) ≈ 8.9×10⁻¹⁵. q_R = 8π × 8.9×10⁻¹⁵ ≈ 2.2×10⁻¹³ C ≈ 0.22×10⁻¹² C."
+      "explain": "R³ = (5×10⁻⁶)³ = 1.25×10⁻¹⁶ m³. ε₀γR³ ≈ 8.854e-12 × 0.072 × 1.25e-16 ≈ 7.97e-29. √(...) ≈ 8.9×10⁻¹⁵. q_R = 8π × 8.9×10⁻¹⁵ ≈ 2.2×10⁻¹³ C ≈ 0.22×10⁻¹² C.",
+      "reason": "A droplet has radius R = 5 µm and surface tension $\\gamma = 72$ mN/m (0.072 N/m). Using $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$ with $\\varepsilon_{0} = 8.854\\times10^{-12}$ F/m, estimate $q_R$ in coulombs $(\\times10^{-12})$.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $R^{3} = (5\\times10^{-6})^{3} = 1.25\\times10^{-16} m^{3}. \\varepsilon_{0}\\gamma R^{3} \\approx 8.854e-12 \\times 0.072 \\times 1.25e-16 \\approx 7.97e-29. \\sqrt{...} \\approx 8.9\\times10^{-15}$. $q_R = 8\\pi \\times 8.9\\times10^{-15} \\approx 2.2\\times10^{-13}$ C $\\approx 0.22\\times10^{-12}$ C."
     },
     {
       "id": "q-hard",
@@ -62,7 +70,9 @@
         "The law requires: Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning)."
       ],
       "answer": 3,
-      "explain": "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning)."
+      "explain": "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning).",
+      "reason": "Harder follow-up. Above the onset voltage, what mainly determines whether a liquid electrosprays (fine droplets) or electrospins (a continuous fiber)? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The law requires: Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning)."
     },
     {
       "id": "q-x1",
@@ -70,38 +80,44 @@
       "prompt": "Which statement is part of the principle of Electrostatic Spraying and Spinning?",
       "choices": [
         "(3) Develop: charged toner sticks to the discharged latent image.",
-        "Each bright line is a photon emitted when the electron drops from level n₂ to n₁.",
+        "Each bright line is a photon emitted when the electron drops from level $n_{2}$ to $n_{1}$.",
         "A liquid at a high-voltage nozzle faces a grounded collector.",
-        "In a vacuum diode the real current is limited by whichever is smaller: that Richardson saturation (temperature-limited), or Child–Langmuir space-charge current (I ∝ V^3/2) when…"
+        "In a vacuum diode the real current is limited by whichever is smaller: that Richardson saturation (temperature-limited), or Child-Langmuir space-charge current (I $\\propto V^3/2)$ when…"
       ],
       "answer": 2,
-      "explain": "A liquid at a high-voltage nozzle faces a grounded collector."
+      "explain": "A liquid at a high-voltage nozzle faces a grounded collector.",
+      "reason": "The principle of Electrostatic Spraying and Spinning is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A liquid at a high-voltage nozzle faces a grounded collector."
     },
     {
       "id": "q-x2",
       "type": "selection",
       "prompt": "Which relation belongs to Electrostatic Spraying and Spinning?",
       "choices": [
-        "|ψ⟩ = α|0⟩ + β|1⟩ · P(0)=|α|² · H|0⟩ = |+⟩",
-        "accelerating charge radiates → spiral · any r allowed → continuous spectrum",
-        "ω ∝ r^-3/2 (Kepler-like) · radiating electron loses energy → spiral",
-        "q_R = 8 _0 R^3 (Rayleigh limit)"
+        "|$\\psi\\rangle = \\alpha$|$0\\rangle + \\beta$|$1\\rangle \\cdot$ P(0)=|$\\alpha$|$^{2} \\cdot$ H|$0\\rangle =$ |$+\\rangle$",
+        "accelerating charge radiates → spiral $\\cdot$ any r allowed → continuous spectrum",
+        "$\\omega \\propto r^-3/2 (Kepler-like) \\cdot$ radiating electron loses energy → spiral",
+        "$q_R = 8 _0 R^3 (Rayleigh$ limit)"
       ],
       "answer": 3,
-      "explain": "q_R = 8 _0 R^3 (Rayleigh limit)"
+      "explain": "q_R = 8 _0 R^3 (Rayleigh limit)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Electrostatic Spraying and Spinning uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $q_R = 8 _0 R^3 (Rayleigh$ limit)."
     },
     {
       "id": "q-x3",
       "type": "selection",
       "prompt": "What should you watch in Electrostatic Spraying and Spinning?",
       "choices": [
-        "Readout shows hf, φ, f₀, KE_max.",
+        "Readout shows hf, $\\phi$, $f_{0}$, $KE_max$.",
         "Green dashed = vacuum line energies.",
         "Gold marker on the Rayleigh curve.",
         "The top one is the experiment."
       ],
       "answer": 2,
-      "explain": "Gold marker on the Rayleigh curve."
+      "explain": "Gold marker on the Rayleigh curve.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Gold marker on the Rayleigh curve."
     },
     {
       "id": "q-x4",
@@ -114,7 +130,9 @@
         "Prospective peak current of the strike being protected against."
       ],
       "answer": 2,
-      "explain": "Raise voltage above onset to form a Taylor cone and start jetting."
+      "explain": "Raise voltage above onset to form a Taylor cone and start jetting.",
+      "reason": "In Electrostatic Spraying and Spinning, what does “Nozzle voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The required statement is: Raise voltage above onset to form a Taylor cone and start jetting."
     },
     {
       "id": "q-x5",
@@ -127,20 +145,24 @@
         "The law requires: Control rods are neutron absorbers; more insertion → lower reactivity → lower power."
       ],
       "answer": 2,
-      "explain": "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning)."
+      "explain": "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous nanofiber (electrospinning).",
+      "reason": "Which statement does Electrostatic Spraying and Spinning actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The required statement is: Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous…."
     },
     {
       "id": "q-x6",
       "type": "selection",
       "prompt": "Which description matches Electrostatic Spraying and Spinning?",
       "choices": [
-        "Nucleon diagrams, energy-level schemes, and spectra for α, β⁻, β⁺, and γ — including Co-60 cascade and PET β⁺.",
+        "Nucleon diagrams, energy-level schemes, and spectra for $\\alpha, \\beta^{-}, \\beta^{+}$, and $\\gamma$ — including Co-60 cascade and PET $\\beta^{+}$.",
         "Nozzle at high voltage vs grounded collector: above onset the meniscus forms a Taylor cone — low-viscosity liquids electrospray into charged droplets, high-viscosity liquids…",
-        "Transient gas-gap breakdown at the Paschen voltage V_b(p·d); RC relaxation oscillator charges a capacitor toward V_supply and sparks over each time it reaches V_b, producing a…",
+        "Transient gas-gap breakdown at the Paschen voltage $V_b(p\\cdot d)$; RC relaxation oscillator charges a capacitor toward $V_supply$ and sparks over each time it reaches $V_b$, producing a…",
         "Euler vs leapfrog vs RK4 on harmonic oscillator — energy drift."
       ],
       "answer": 1,
-      "explain": "Nozzle at high voltage vs grounded collector: above onset the meniscus forms a Taylor cone — low-viscosity liquids electrospray into charged droplets, high-viscosity liquids electrospin into a continuous nanofiber."
+      "explain": "Nozzle at high voltage vs grounded collector: above onset the meniscus forms a Taylor cone — low-viscosity liquids electrospray into charged droplets, high-viscosity liquids electrospin into a continuous nanofiber.",
+      "reason": "Which description matches Electrostatic Spraying and Spinning? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The required statement is: Nozzle at high voltage vs grounded collector: above onset the meniscus forms a Taylor cone — low-viscosity liquids electrospray into charged droplets, high-viscosity liquids…."
     },
     {
       "id": "q-x7",
@@ -153,7 +175,9 @@
         "A coherent wave hits two slits and interferes on a far screen."
       ],
       "answer": 1,
-      "explain": "Above an onset voltage the meniscus becomes a Taylor cone and a thin jet is drawn out."
+      "explain": "Above an onset voltage the meniscus becomes a Taylor cone and a thin jet is drawn out.",
+      "reason": "The principle of Electrostatic Spraying and Spinning is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Above an onset voltage the meniscus becomes a Taylor cone and a thin jet is drawn out."
     },
     {
       "id": "q-x8",
@@ -162,37 +186,43 @@
       "choices": [
         "Watch continuous white trails.",
         "Below the nozzle: droplet fan (spray) or whipping fiber (spin).",
-        "Left: ψ oscillates in wells, decays in barrier.",
-        "Follow α then β⁻ → β⁻ → α … down to stable Pb-206."
+        "Left: $\\psi$ oscillates in wells, decays in barrier.",
+        "Follow $\\alpha$ then $\\beta^{-}$ → $\\beta^{-}$ → $\\alpha$ … down to stable Pb-206."
       ],
       "answer": 1,
-      "explain": "Below the nozzle: droplet fan (spray) or whipping fiber (spin)."
+      "explain": "Below the nozzle: droplet fan (spray) or whipping fiber (spin).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Below the nozzle: droplet fan (spray) or whipping fiber (spin)."
     },
     {
       "id": "q-x9",
       "type": "selection",
       "prompt": "In Electrostatic Spraying and Spinning, what does “Droplet radius R” change?",
       "choices": [
-        "Charge grows as r², drag grows as r — drift velocity w scales with r.",
+        "Charge grows as $r^{2}$, drag grows as r — drift velocity w scales with r.",
         "Sets the point marked on the Rayleigh charge-limit curve below.",
-        "Gray–Scott feed rate. Higher F tends toward spots.",
+        "Gray-Scott feed rate. Higher F tends toward spots.",
         "Zero means the two piles sit together in the middle. A stronger gradient pushes them apart."
       ],
       "answer": 1,
-      "explain": "Sets the point marked on the Rayleigh charge-limit curve below."
+      "explain": "Sets the point marked on the Rayleigh charge-limit curve below.",
+      "reason": "In Electrostatic Spraying and Spinning, what does “Droplet radius R” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The required statement is: Sets the point marked on the Rayleigh charge-limit curve below."
     },
     {
       "id": "q-x10",
       "type": "selection",
       "prompt": "Which full statement fits Electrostatic Spraying and Spinning?",
       "choices": [
-        "The law requires: ⟨x⟩ = ∫ x|ψ|² dx.",
+        "The law requires: $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx.",
         "Neutrons are neutral; capture produces ionizing charged particles.",
-        "This is the Rayleigh limit, q_R = 8π√(ε₀γR³).",
+        "This is the Rayleigh limit, $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$.",
         "Inelastic collisions at discrete voltages."
       ],
       "answer": 2,
-      "explain": "This is the Rayleigh limit, q_R = 8π√(ε₀γR³)."
+      "explain": "This is the Rayleigh limit, q_R = 8π√(ε₀γR³).",
+      "reason": "Which full statement fits Electrostatic Spraying and Spinning? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Spraying and Spinning requires.",
+      "solution": "The required statement is: This is the Rayleigh limit, $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$. This is the Rayleigh limit, $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$."
     }
   ],
   "choiceOrder": "shuffled-v1",

@@ -9,6 +9,7 @@ import { createAssessment } from './assessment.js';
 import { createLabAgent } from './labAgent.js';
 import { loadMastery, saveMastery, applyOutcome, suggestNext, CONCEPTS } from './mastery.js';
 import { bindDrag } from './dragDialog.js';
+import { fillMath } from './modules/common/latex.js';
 
 const el = (tag, cls, txt) => {
   const e = document.createElement(tag);
@@ -78,6 +79,16 @@ export class Shell {
     if (!c.customGroups.length) {
       c.customGroups = [{ id: 'atomic_physics', title: this.t('settings.defaultGroupTitle') }];
     }
+    let hasAtomicUse = false;
+    for (let i = 0; i < c.customGroups.length; i++) {
+      if (c.customGroups[i].id === 'atomic_use') hasAtomicUse = true;
+    }
+    if (!hasAtomicUse) {
+      c.customGroups.unshift({
+        id: 'atomic_use',
+        title: this.t('nav.groups.atomicUse'),
+      });
+    }
   }
 
   sidebarHeadingText() {
@@ -110,6 +121,9 @@ export class Shell {
     const override = this.config.moduleGroups[mod.id];
     if (override && ids[override]) return override;
     if (mod.group && ids[mod.group]) return mod.group;
+    for (let i = 0; i < groups.length; i++) {
+      if (groups[i].id !== 'atomic_use') return groups[i].id;
+    }
     return groups.length ? groups[0].id : (mod.group || '');
   }
 
@@ -429,7 +443,7 @@ export class Shell {
       this.content.innerHTML = '';
     }
     this._hTitle.textContent = this.t(module.titleKey);
-    this._hDesc.textContent = this.t(module.descKey);
+    fillMath(this._hDesc, this.t(module.descKey));
     for (let j = 0; j < this._navList.children.length; j++) {
       const item = this._navList.children[j];
       item.classList.toggle('active', item.dataset.id === module.id);

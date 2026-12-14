@@ -8,6 +8,7 @@ import crossSection from './cross_section/module.js';
 import planetary from './planetary/module.js';
 import planetaryDisadvantages from './planetary_disadvantages/module.js';
 import cloudChamber from './cloud_chamber/module.js';
+import thomson from './thomson/module.js';
 import rutherford from './rutherford/module.js';
 import mechanicalEquilibrium from './mechanical_equilibrium/module.js';
 import spectralDensity from './spectral_density/module.js';
@@ -120,6 +121,14 @@ import emWaveRefraction from './em_wave_refraction/module.js';
 import radarPrinciples from './radar_principles/module.js';
 import stealthTechnology from './stealth_technology/module.js';
 import microwaveOven from './microwave_oven/module.js';
+import xrayImage from './xray_image/module.js';
+import mriScanner from './mri_scanner/module.js';
+import petScan from './pet_scan/module.js';
+import isotopeId from './isotope_id/module.js';
+import carbonDating from './carbon_dating/module.js';
+import solarCell from './solar_cell/module.js';
+import powerPlant from './power_plant/module.js';
+import smokeDetector from './smoke_detector/module.js';
 
 export const NAV_GROUPS = [
   { id: 'intro', titleKey: 'nav.groups.intro' },
@@ -131,11 +140,12 @@ export const NAV_GROUPS = [
   { id: 'nuclear', titleKey: 'nav.groups.nuclear' },
   { id: 'detectors', titleKey: 'nav.groups.detectors' },
   { id: 'applications', titleKey: 'nav.groups.applications' },
+  { id: 'atomic_use', titleKey: 'nav.groups.atomicUse' },
   { id: 'electromagnetics', titleKey: 'nav.groups.electromagnetics' },
 ];
 
 const GROUP_LISTS = {
-  intro: [cathodeRay, millikan, massSpec, crossSection, planetary, planetaryDisadvantages, cloudChamber, rutherford, mechanicalEquilibrium],
+  intro: [cathodeRay, millikan, massSpec, crossSection, planetary, planetaryDisadvantages, cloudChamber, thomson, rutherford, mechanicalEquilibrium],
   thermal: [spectralDensity, bbFeatures, rayleighJeans, planck, photoelectric, prismSpectroscope, frankHertz, hydrogenSpectrum, absorptionSpectrum],
   waves: [waveTheory, quantumTheory, waveBeam, doubleSlit, davissonGermer, deBroglie],
   quantum: [bohr, stimulatedEmission, sternGerlach, zeeman, fineStructure, schrodingerDiscovery, infiniteWell, uncertaintyXp, uncertaintyEt, waveParticleProbability, wavefunctionStats, orbital, lightDuality],
@@ -152,6 +162,7 @@ const GROUP_LISTS = {
   ],
   detectors: [naiSpectrometer, hpgeVsNai, gmDeadTime, geigerCounter, alphaSpectroscopy, neutronDetector, petCoincidence, shieldingDetector],
   applications: [applications, quantumComputer, nmrMri, esrEpr],
+  atomic_use: [xrayImage, mriScanner, petScan, isotopeId, carbonDating, solarCell, powerPlant, smokeDetector],
   electromagnetics: [
     laserPrinter, electrostaticShielding, electrosprayspinning,
     electrostaticPrecipitator, microElectrokinetics, meissnerEffect,

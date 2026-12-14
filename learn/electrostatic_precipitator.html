@@ -73,7 +73,7 @@
     <div class="step"><strong>Idea.</strong> Industrial flue gas from power plants, cement kilns, and smelters carries fine ash and dust. An electrostatic precipitator (ESP) removes it in three steps: (1) a thin wire at high voltage sustains a corona discharge, flooding the gas with ions; (2) passing dust particles are bombarded by these ions and pick up a charge roughly proportional to their surface area (∝ r²); (3) the strong electric field between the wire and the grounded plates pushes the charged particles sideways until they drift onto a plate and stick, while cleaned gas exits downstream. Periodically the plates are "rapped" (vibrated) to shake the collected dust into a hopper below.</div>
 
     <h2>2. Key formulas</h2>
-    <div class="formula">E \approx V/d\quad\cdot\quad w = \dfrac{qE}{6\pi\mu r}\quad\cdot\quad \eta = 1 - e^{-wA/Q}</div>
+    <div class="formula">$$E \approx V/d\quad\cdot\quad w = \dfrac{qE}{6\pi\mu r}\quad\cdot\quad \eta = 1 - e^{-wA/Q}$$</div>
     <ul>
       <li>E: field between wire and plate (V/m); V: applied voltage; d: wire-to-plate spacing.</li>
       <li>w: drift (migration) velocity, from balancing the electric force qE against Stokes drag 6πμrv.</li>
@@ -86,7 +86,7 @@
 
     <h2>4. Step-by-step reasoning</h2>
     <div class="step"><strong>Step A.</strong> Start from the physical picture: corona charging, electric drift, and plate collection, described above.</div>
-    <div class="step"><strong>Step B.</strong> Write the governing relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">E \approx V/d\quad\cdot\quad w = \dfrac{qE}{6\pi\mu r}\quad\cdot\quad \eta = 1 - e^{-wA/Q}</span></div>
+    <div class="step"><strong>Step B.</strong> Write the governing relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">$$E \approx V/d\quad\cdot\quad w = \dfrac{qE}{6\pi\mu r}\quad\cdot\quad \eta = 1 - e^{-wA/Q}$$</span></div>
     <div class="step"><strong>Step C.</strong> Change one control at a time (voltage, particle size, gas velocity, plate spacing) and predict the sign of the change in η before you look.</div>
     <div class="step"><strong>Step D.</strong> When an AI panel is present, collect data and compare the learned constant with the accepted value.</div>
 

@@ -72,23 +72,28 @@
     <h2>1. Principle</h2>
     <div class="step"><strong>Idea.</strong> Target atoms present an effective cross-section σ. A beam particle travels in a straight line until it strikes one. Averaged over many particles, the distance before collision is the mean free path λ = 1/(nσ). The fraction transmitted through thickness L falls as exp(−L/λ).</div>
 
-    <h2>2. Key formulas</h2>
-    <div class="formula">λ = 1 / (n·σ)    ·    T = exp(−L / λ)</div>
+    <h2>2. The figure — interaction of a bombardment particle with a target</h2>
+    <div class="step"><strong>The picture.</strong> One fast particle flies at a thin slice of target. The slice has face area A and thickness dx. Each nucleus is drawn as a disk of area σ, the effective cross section.</div>
+    <div class="step"><strong>The chance of a hit.</strong> N nuclei block area Nσ. The probability the particle hits one of them is Nσ/A. With number density n = N/(A dx), that probability is nσ dx.</div>
+    <div class="formula">$$\lambda = 1/(n\sigma) \qquad T = e^{-n\sigma L} = e^{-L/\lambda}$$</div>
+
+    <h2>3. Key formulas</h2>
+    <div class="formula">$$\lambda = 1 / (n\cdot\sigma) \cdot T = exp(-L / \lambda)$$</div>
     <ul>
       <li>Identify each symbol in the formula and its unit.</li>
       <li>Ask which quantity you control in the simulator, and which you measure.</li>
     </ul>
 
-    <h2>3. What to observe</h2>
+    <h2>4. What to observe</h2>
     <div class="step"><strong>In the sim.</strong> Raise density or target size → more collisions, lower transmission. Compare measured λ with theory.</div>
 
-    <h2>4. Step-by-step reasoning</h2>
+    <h2>5. Step-by-step reasoning</h2>
     <div class="step"><strong>Step A.</strong> Start from the physical picture (particles, waves, fields, or levels) described above.</div>
-    <div class="step"><strong>Step B.</strong> Write the governing relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">λ = 1 / (n·σ)    ·    T = exp(−L / λ)</span></div>
+    <div class="step"><strong>Step B.</strong> Write the governing relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">$$\lambda = 1 / (n\cdot\sigma) \cdot T = exp(-L / \lambda)$$</span></div>
     <div class="step"><strong>Step C.</strong> Change one control at a time in the experiment and predict the sign of the change before you look.</div>
     <div class="step"><strong>Step D.</strong> When an AI panel is present, collect data and compare the learned constant with the accepted value.</div>
 
-    <h2>5. Check your understanding</h2>
+    <h2>6. Check your understanding</h2>
     <p>Open <strong>Exercises</strong> in the top bar for selection, fill-in, and calculation problems on this topic.</p>
   </article>
 </body>

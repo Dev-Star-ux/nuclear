@@ -13,7 +13,9 @@
         "the chance a pump fails to start"
       ],
       "answer": 1,
-      "explain": "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost."
+      "explain": "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost.",
+      "reason": "While both pumps are available, the largest piece of the risk is. The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The required statement is: the surge tank. One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost."
     },
     {
       "id": "q2",
@@ -26,7 +28,9 @@
         "the pump that already failed"
       ],
       "answer": 2,
-      "explain": "The failed pump is already out. If the remaining pump fails too, the loop stops, so that pump jumps above the tank."
+      "explain": "The failed pump is already out. If the remaining pump fails too, the loop stops, so that pump jumps above the tank.",
+      "reason": "After pump A fails at 1008 h, the part that matters most is. The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The required statement is: pump B, the one still running. The failed pump is already out. If the remaining pump fails too, the loop stops, so that pump jumps above the tank."
     },
     {
       "id": "q3",
@@ -38,7 +42,9 @@
         "1080 h",
         "1080h"
       ],
-      "explain": "1080 is the next 120 hour mark after 1008. The repair at that same hour is not seen until 1200."
+      "explain": "1080 is the next 120 hour mark after 1008. The repair at that same hour is not seen until 1200.",
+      "reason": "A check every 120 hours first sees the 1008 h failure at hour ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 1080. 1080 is the next 120 hour mark after 1008. The repair at that same hour is not seen until 1200."
     },
     {
       "id": "q-hard",
@@ -52,7 +58,9 @@
         "The law requires: One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost."
       ],
       "answer": 3,
-      "explain": "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost."
+      "explain": "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost.",
+      "reason": "Harder follow-up. While both pumps are available, the largest piece of the risk is. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The law requires: One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost."
     },
     {
       "id": "q-x1",
@@ -62,10 +70,12 @@
         "Thermal neutrons are detected far more efficiently than fast ones; a moderator helps thermalize a fast beam.",
         "A living PSA is a risk model that stays in step with the plant.",
         "Because charge comes in whole electrons, the balancing charges of many drops are all multiples of one smallest value — the elementary charge.",
-        "Like the École Polytechnique free-wavepacket lab: momentum φ(p) sits above position ψ(x)."
+        "Like the École Polytechnique free-wavepacket lab: momentum $\\phi(p)$ sits above position $\\psi(x)$."
       ],
       "answer": 1,
-      "explain": "A living PSA is a risk model that stays in step with the plant."
+      "explain": "A living PSA is a risk model that stays in step with the plant.",
+      "reason": "The principle of Living PSA is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A living PSA is a risk model that stays in step with the plant."
     },
     {
       "id": "q-x2",
@@ -78,7 +88,9 @@
         "Watch the loop, the risk curve, and the ranking."
       ],
       "answer": 3,
-      "explain": "Watch the loop, the risk curve, and the ranking."
+      "explain": "Watch the loop, the risk curve, and the ranking.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Watch the loop, the risk curve, and the ranking."
     },
     {
       "id": "q-x3",
@@ -88,23 +100,27 @@
         "Hotter cathode → far more electrons cross the work function barrier (exponential dependence).",
         "The story runs for 1440 hours. Swap at 720, pump A fails at 1008, and the repair is finished at 1080.",
         "Raise V to strengthen the field and speed up drift (only while the field is On).",
-        "Multiplies σₚ above the minimum σₚ = ℏ/(2σₓ). 1× = minimum-uncertainty packet."
+        "Multiplies $\\sigma_{p}$ above the minimum $\\sigma_{p} = \\hbar/(2\\sigma_{x}). 1\\times =$ minimum-uncertainty packet."
       ],
       "answer": 1,
-      "explain": "The story runs for 1440 hours. Swap at 720, pump A fails at 1008, and the repair is finished at 1080."
+      "explain": "The story runs for 1440 hours. Swap at 720, pump A fails at 1008, and the repair is finished at 1080.",
+      "reason": "In Living PSA — Risk That Updates, what does “Hour” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The required statement is: The story runs for 1440 hours. Swap at 720, pump A fails at 1008, and the repair is finished at 1080."
     },
     {
       "id": "q-x4",
       "type": "selection",
       "prompt": "Which statement does Living PSA — Risk That Updates actually require?",
       "choices": [
-        "σ_fission is largest near thermal energies (~0.025 eV).",
+        "$\\sigma_fission$ is largest near thermal energies (~0.025 eV).",
         "Photoelectric absorption in matter.",
         "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost.",
         "One orbital holds at most two electrons, and those two must have opposite spins."
       ],
       "answer": 2,
-      "explain": "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost."
+      "explain": "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost.",
+      "reason": "Which statement does Living PSA — Risk That Updates actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The required statement is: One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost."
     },
     {
       "id": "q-x5",
@@ -113,11 +129,13 @@
       "choices": [
         "Short-lived excited states have broad spectral lines.",
         "A cooling loop with two pumps, two heat exchangers, and one tank.",
-        "∂u/∂t=D∇²u — hot pulse spreading in 1D or 2D.",
+        "$\\partial u/\\partial t=D\\nabla^{2}u$ — hot pulse spreading in 1D or 2D.",
         "Electrons orbit a tiny nucleus."
       ],
       "answer": 1,
-      "explain": "A cooling loop with two pumps, two heat exchangers, and one tank."
+      "explain": "A cooling loop with two pumps, two heat exchangers, and one tank.",
+      "reason": "Which description matches Living PSA — Risk That Updates? The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The required statement is: A cooling loop with two pumps, two heat exchangers, and one tank."
     },
     {
       "id": "q-x6",
@@ -130,46 +148,54 @@
         "A coherent wave hits two slits and interferes on a far screen."
       ],
       "answer": 1,
-      "explain": "Each pump has one small fault tree with every way it can fail."
+      "explain": "Each pump has one small fault tree with every way it can fail.",
+      "reason": "The principle of Living PSA is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Each pump has one small fault tree with every way it can fail."
     },
     {
       "id": "q-x7",
       "type": "selection",
       "prompt": "Which observation belongs in the lab Living PSA — Risk That Updates?",
       "choices": [
-        "Raising n adds shells; raising ℓ adds lobes.",
+        "Raising n adds shells; raising $\\ell$ adds lobes.",
         "The solid curve updates the moment a pump changes.",
         "Bottom plot is Einstein KE vs f.",
         "Step through atomic number, or click a cell in the table."
       ],
       "answer": 1,
-      "explain": "The solid curve updates the moment a pump changes."
+      "explain": "The solid curve updates the moment a pump changes.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The solid curve updates the moment a pump changes."
     },
     {
       "id": "q-x8",
       "type": "selection",
       "prompt": "Which full statement fits Living PSA — Risk That Updates?",
       "choices": [
-        "B(λ_L) = B_0 e^(−λ_L/λ_L) = B_0/e ≈ 0.368 B_0, about 37% of the surface value.",
-        "The law requires: hf ≥ φ for emission.",
+        "$B(\\lambda_L) = B_0$ e^$(-\\lambda_L/\\lambda_L) = B_0/e \\approx 0.368 B_0$, about 37% of the surface value.",
+        "The law requires: hf $\\ge \\phi$ for emission.",
         "pump B, the one still running",
         "Magnet off is one line. Magnet on is three. Compare the two cards."
       ],
       "answer": 2,
-      "explain": "pump B, the one still running"
+      "explain": "pump B, the one still running",
+      "reason": "Which full statement fits Living PSA — Risk That Updates? The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The required statement is: pump B, the one still running."
     },
     {
       "id": "q-x9",
       "type": "selection",
       "prompt": "Which picture fits Living PSA — Risk That Updates?",
       "choices": [
-        "Overlay MCA spectra for the same γ source — sharp HPGe peaks (~0.2%) vs broad NaI (~7%), FWHM and R = FWHM/E.",
-        "Look into a diffusion cloud chamber: white condensation trails show α particles.",
+        "Overlay MCA spectra for the same $\\gamma$ source — sharp HPGe peaks (~0.2%) vs broad NaI (~7%), FWHM and R = FWHM/E.",
+        "Look into a diffusion cloud chamber: white condensation trails show $\\alpha$ particles.",
         "The risk model keeps one fault tree and updates it from the plant, hour by hour.",
-        "Balmer, Lyman, and Paschen series follow 1/λ = R_H(1/n₁² − 1/n₂²)."
+        "Balmer, Lyman, and Paschen series follow $1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$."
       ],
       "answer": 2,
-      "explain": "The risk model keeps one fault tree and updates it from the plant, hour by hour."
+      "explain": "The risk model keeps one fault tree and updates it from the plant, hour by hour.",
+      "reason": "Which picture fits Living PSA — Risk That Updates? The other choices contradict this law or belong to a different experiment. Only one statement is the one Living PSA requires.",
+      "solution": "The required statement is: The risk model keeps one fault tree and updates it from the plant, hour by hour."
     },
     {
       "id": "q-x10",
@@ -182,7 +208,9 @@
         "Energy resolution R = FWHM/E."
       ],
       "answer": 1,
-      "explain": "The current state turns the modes that cannot happen off, leaves the real mode on, or marks the pump certain if it is already down."
+      "explain": "The current state turns the modes that cannot happen off, leaves the real mode on, or marks the pump certain if it is already down.",
+      "reason": "The principle of Living PSA is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The current state turns the modes that cannot happen off, leaves the real mode on, or marks the pump certain if it is already down."
     }
   ],
   "choiceOrder": "shuffled-v1",

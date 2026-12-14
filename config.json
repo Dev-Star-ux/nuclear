@@ -2,7 +2,7 @@
   "language": "en",
   "fontFamily": "",
   "fontSize": 14,
-  "activeModule": "rayleigh_jeans",
+  "activeModule": "atomic_nuclear_formulas",
   "sidebarCollapsed": false,
   "exercisesEnabled": true,
   "problemEditorEnabled": true,
@@ -21,6 +21,10 @@
   "sidebarTitle": "Atomic Physics",
   "groupTitles": {},
   "customGroups": [
+    {
+      "id": "atomic_use",
+      "title": "Applications using atomic physics"
+    },
     {
       "id": "atomic_physics",
       "title": "Atomic Physics"

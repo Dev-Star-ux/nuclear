@@ -2,7 +2,8 @@
 // a Principle card (what & why + the equation + what to watch), a scene legend
 // (what each 3D element is), and labelled parameter sliders with units.
 
-import { equationEl } from './latex.js';
+import { equationEl, fillMath } from './latex.js';
+import { bindDrag } from '../../dragDialog.js';
 
 export const el = (tag, cls, txt) => {
   const e = document.createElement(tag);
@@ -38,9 +39,13 @@ export function collapsibleCard(title, { open = true, extraClass = '' } = {}) {
 // <prefix>.principle.* :
 //   desc (required), equation (optional), goal (optional),
 //   steps (optional, "\n"-separated), observe (optional)
-export function principleCard(t, prefix) {
-  const { card, body } = collapsibleCard(t('common.principle'), { open: false, extraClass: 'principle' });
-  body.appendChild(el('p', 'principle-desc', t(prefix + '.principle.desc')));
+// opts.fill(body) appends extra teaching (a figure, a derivation) inside the card.
+export function principleCard(t, prefix, opts) {
+  const open = !!(opts && opts.open);
+  const { card, body } = collapsibleCard(t('common.principle'), { open: open, extraClass: 'principle' });
+  const desc = el('p', 'principle-desc');
+  fillMath(desc, t(prefix + '.principle.desc'));
+  body.appendChild(desc);
   const eq = t(prefix + '.principle.equation');
   if (eq && eq !== prefix + '.principle.equation') {
     const parts = String(eq).split(/\n|;;/).map(function (s) { return s.trim(); }).filter(Boolean);
@@ -58,7 +63,9 @@ export function principleCard(t, prefix) {
   if (goal && goal !== prefix + '.principle.goal') {
     const g = el('div', 'principle-goal');
     g.appendChild(el('div', 'principle-label', t('common.labGoal')));
-    g.appendChild(el('p', 'principle-goal-text', goal));
+    const goalText = el('p', 'principle-goal-text');
+    fillMath(goalText, goal);
+    g.appendChild(goalText);
     body.appendChild(g);
   }
   const steps = t(prefix + '.principle.steps');
@@ -68,7 +75,11 @@ export function principleCard(t, prefix) {
     const ol = el('ol', 'principle-steps-list');
     String(steps).split('\n').forEach(function (line) {
       const s = String(line).trim();
-      if (s) ol.appendChild(el('li', null, s));
+      if (s) {
+        const li = el('li');
+        fillMath(li, s);
+        ol.appendChild(li);
+      }
     });
     wrap.appendChild(ol);
     body.appendChild(wrap);
@@ -77,9 +88,12 @@ export function principleCard(t, prefix) {
   if (ob && ob !== prefix + '.principle.observe') {
     const o = el('div', 'observe');
     o.appendChild(el('span', 'observe-ico', '👁'));
-    o.appendChild(el('span', null, ob));
+    const seen = el('span');
+    fillMath(seen, ob);
+    o.appendChild(seen);
     body.appendChild(o);
   }
+  if (opts && typeof opts.fill === 'function') opts.fill(body);
   return card;
 }
 
@@ -95,7 +109,11 @@ export function aiHowBlock(t, howKey) {
   body.style.display = 'none';
   const text = t(howKey);
   for (const line of String(text).split('\n')) {
-    if (line.trim()) body.appendChild(el('p', 'ai-how-line', line.trim()));
+    if (line.trim()) {
+      const row = el('p', 'ai-how-line');
+      fillMath(row, line.trim());
+      body.appendChild(row);
+    }
   }
   btn.onclick = () => {
     const hidden = body.style.display === 'none';
@@ -106,7 +124,8 @@ export function aiHowBlock(t, howKey) {
   return wrap;
 }
 
-// A floating legend inside the 3D viewport: items = [{ color, label }]
+// A floating legend inside the viewport: items = [{ color, label }].
+// The whole "What you see" box can be dragged.
 export function sceneLegend(viewport, title, items) {
   const box = el('div', 'scene-legend');
   if (title) box.appendChild(el('div', 'scene-legend-title', title));
@@ -118,6 +137,7 @@ export function sceneLegend(viewport, title, items) {
     box.appendChild(row);
   }
   viewport.appendChild(box);
+  bindDrag(box, box);
   return box;
 }
 

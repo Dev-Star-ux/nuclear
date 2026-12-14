@@ -73,7 +73,7 @@
     <div class="step"><strong>Idea.</strong> A lightning rod (Franklin rod) works in two complementary ways. First, its sharp point concentrates the local electric field — the same geometry that drives corona discharge — enough to trigger a mild, continuous corona/streamer that bleeds off some charge and makes a strike starting right at the structure less likely. Second, and more importantly, the rod offers a low-impedance path straight to earth: it is the tallest, sharpest, best-grounded conductor around, so if a lightning stroke is going to occur nearby, it preferentially attaches to the rod rather than to the building, and the enormous current is conducted safely to ground instead of through the structure's walls and occupants. This grounded-path role is what a rod has that an ungrounded sharp point (as in the corona-discharge module) does not.</div>
 
     <h2>2. Key formulas</h2>
-    <div class="formula">r_s = 10 · I^0.65&#10;R_p = sqrt(r_s² − (r_s − h)²)  for h ≤ r_s&#10;R_p ≈ r_s  for h ≥ r_s</div>
+    <div class="formula">$$r_s = 10 \cdot I^0.65 R_p = sqrt(r_s^{2} - (r_s - h)^{2}) for h \le r_s R_p \approx r_s for h \ge r_s$$</div>
     <ul>
       <li>r_s (m) is the striking distance — how close a descending leader with prospective peak current I (kA) gets before "choosing" the nearest grounded point to attach to.</li>
       <li>h (m) is the rod height above the structure it protects; R_p (m) is the horizontal protection radius at ground level.</li>
@@ -85,7 +85,7 @@
 
     <h2>4. Step-by-step reasoning</h2>
     <div class="step"><strong>Step A.</strong> Smaller prospective strikes (lower I) have a smaller striking distance r_s — they are "choosier" and only attach to something very close by, so they are less reliably captured by a rod some distance away.</div>
-    <div class="step"><strong>Step B.</strong> Write the governing relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">r_s = 10 · I^0.65,  R_p = sqrt(r_s² − (r_s − h)²)</span></div>
+    <div class="step"><strong>Step B.</strong> Write the governing relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">$$r_s = 10 \cdot I^0.65, R_p = sqrt(r_s^{2} - (r_s - h)^{2})$$</span></div>
     <div class="step"><strong>Step C.</strong> Increase the rod height h and watch R_p grow (for fixed I) — a taller rod reaches farther into the rolling sphere's geometry and protects more ground, up to the point where h ≥ r_s and the geometry saturates.</div>
     <div class="step"><strong>Step D.</strong> Increase the design stroke current I and watch both r_s and R_p grow — engineers usually size protection for a chosen minimum current (a lower design current gives more conservative, smaller protection radii).</div>
 

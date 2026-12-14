@@ -137,7 +137,8 @@ body {
 #app.sidebar-collapsed .brand-text,
 #app.sidebar-collapsed .nav-head,
 #app.sidebar-collapsed .nav-group-head,
-#app.sidebar-collapsed .nav-label { display: none; }
+#app.sidebar-collapsed .nav-label,
+#app.sidebar-collapsed .next-practice { display: none; }
 #app.sidebar-collapsed .brand { justify-content: center; }
 #app.sidebar-collapsed .sidebar-top { flex-direction: column; align-items: center; }
 #app.sidebar-collapsed .nav-item { justify-content: center; padding: 10px 6px; }
@@ -575,7 +576,9 @@ body {
   letter-spacing: 0.04em;
 }
 .le-answer-val { font-weight: 700; color: #0f172a; font-size: 14px; }
-.le-explain { margin: 8px 0 0; font-size: 13px; color: #475569; line-height: 1.45; }
+.le-explain, .le-reason, .le-solution { margin: 8px 0 0; font-size: 13px; color: #475569; line-height: 1.5; }
+.le-reason b, .le-solution b { color: #0f172a; }
+.le-choice .katex, .le-prob-prompt .katex, .le-reason .katex, .le-solution .katex { font-size: 1.05em; }
 
 /* Problem editor — authoring studio */
 .pe-overlay {
@@ -1111,6 +1114,7 @@ body {
 #app.hide-assist .aa-overlay { display: none; }
 #app.hide-key-ideas .panel .card[class$="-teach"] { display: none; }
 .principle-desc { font-size: 15px; line-height: 1.55; color: #dce5f4; margin: 0 0 10px; }
+.principle-extra { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--edge); }
 .principle-label {
   font-size: 10px;
   font-weight: 700;
@@ -1151,7 +1155,7 @@ body {
 }
 .equation.eq-latex .katex {
   font-size: 1.35em;
-  color: #7dd3fc;
+  color: inherit;
 }
 .equation.eq-latex .katex-display {
   margin: 0;
@@ -1163,7 +1167,7 @@ body {
 .equation-stack .equation { margin-bottom: 0; }
 .panel .equation.eq-latex .katex { font-size: 1.28em; }
 .panel .principle-desc { font-size: 15px; }
-.eq-inline .katex { font-size: 1.05em; color: #7dd3fc; }
+.eq-inline .katex { font-size: 1.05em; color: inherit; }
 
 /* Atomic & nuclear formulas handbook */
 .module-formulas .anf-viewport {
@@ -1791,8 +1795,24 @@ button.pt-el.pt-nuke-radio {
   position: absolute; left: 16px; top: 14px; background: rgba(10,17,34,0.72);
   border: 1px solid var(--edge); border-radius: 10px; padding: 9px 11px; backdrop-filter: blur(6px);
   font-size: 13.5px; color: var(--text); z-index: 5;
+  cursor: grab; touch-action: none; user-select: none;
 }
+.scene-legend.is-dragging { cursor: grabbing; z-index: 40; }
 .scene-legend-title { font-size: 12px; text-transform: uppercase; letter-spacing: .7px; color: var(--muted); margin-bottom: 6px; }
+.figure-note { font-size: 12.5px; color: var(--muted); line-height: 1.5; margin: 0 0 8px; }
+.figure-steps { margin: 0; padding-left: 18px; }
+.figure-steps li { margin: 0 0 8px; font-size: 12.5px; line-height: 1.45; color: var(--text); }
+.iso-lesson { margin-top: 8px; }
+.iso-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; font-size: 12.5px; }
+.iso-name { width: 58px; flex: none; font-weight: 650; }
+.iso-track { flex: 1; height: 8px; background: rgba(255,255,255,0.06); border-radius: 99px; overflow: hidden; }
+.iso-fill { height: 100%; background: #22d3ee; border-radius: 99px; }
+.iso-pct { width: 52px; text-align: right; color: var(--muted); flex: none; }
+.derive-kicker { font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.derive-title { font-weight: 700; margin-bottom: 6px; }
+.derive-body { font-size: 13px; line-height: 1.5; }
+.derive-nav { display: flex; gap: 8px; margin-top: 10px; }
+.derive-nav .btn { flex: 1; }
 .leg-item { display: flex; align-items: center; gap: 7px; padding: 2px 0; }
 .leg-dot { width: 11px; height: 11px; border-radius: 3px; flex: none; box-shadow: 0 0 6px rgba(0,0,0,.4); }
 
@@ -5235,6 +5255,14 @@ input[type=range] {
 .why-bit.psa-now { box-shadow: inset 0 0 0 2px #7fd4ff; }
 
 .next-practice { padding: 8px 10px 0; }
+.scene-explain {
+  position: absolute; left: 16px; right: 16px; bottom: 58px; z-index: 6;
+  max-width: 640px; padding: 12px 14px; border-radius: 12px;
+  background: rgba(8, 14, 28, 0.88); border: 1px solid rgba(255,255,255,0.14);
+  color: #e8eef8; font-size: 15px; line-height: 1.45;
+  pointer-events: none;
+}
+.scene-explain .katex { color: inherit; font-size: 1.05em; }
 .next-practice-btn {
   display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
   width: 100%; text-align: left; cursor: pointer;
@@ -5318,7 +5346,7 @@ input[type=range] {
 .agent-body { padding: 12px 14px 14px; overflow: auto; }
 .agent-kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #7dd3fc; margin: 0 0 4px; }
 .agent-desc, .agent-equation, .agent-lesson { font-size: 13px; line-height: 1.45; margin: 0 0 8px; }
-.agent-equation { color: #7dd3fc; }
+.agent-equation { color: inherit; }
 .agent-lesson { color: #cbd5e1; }
 .agent-field { display: flex; flex-direction: column; gap: 4px; margin: 0 0 8px; font-size: 12px; font-weight: 700; }
 .agent-field select, .agent-field input {

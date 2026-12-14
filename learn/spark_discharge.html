@@ -74,7 +74,7 @@
     </div>
 
     <h2>2. Key formulas</h2>
-    <div class="formula">V_b(pd) = B·(pd) / [ln(A·pd) − ln(ln(1+1/γ))]&#10;t = R·C·ln[V_supply / (V_supply − V_b)]&#10;f_spark = 1 / t   (only if V_supply &gt; V_b)</div>
+    <div class="formula">$$V_b(pd) = B\cdot(pd) / [ln(A\cdot pd) - ln(ln(1+1/\gamma))] t = R\cdot C\cdot ln[V_supply / (V_supply - V_b)] f_spark = 1 / t (only if V_supply > V_b)$$</div>
     <ul>
       <li>p·d is the product of gas pressure and gap spacing (Paschen's law variable); A, B, γ are teaching constants for air.</li>
       <li>t is the RC charging time to reach V_b, from the standard exponential charging law V(t) = V_supply·(1 − e^(−t/RC)) solved for t.</li>
@@ -86,7 +86,7 @@
 
     <h2>4. Step-by-step reasoning</h2>
     <div class="step"><strong>Step A.</strong> Start from Paschen's law: as you change pressure or gap spacing, p·d moves along the U-shaped breakdown curve, and V_b changes accordingly.</div>
-    <div class="step"><strong>Step B.</strong> Write the RC charging relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">t = R·C·ln[V_supply/(V_supply−V_b)]</span></div>
+    <div class="step"><strong>Step B.</strong> Write the RC charging relation: <span class="formula" style="display:inline;padding:4px 8px;margin:0">$$t = R\cdot C\cdot ln[V_supply/(V_supply-V_b)]$$</span></div>
     <div class="step"><strong>Step C.</strong> Predict before you look: does increasing R or C speed up or slow down the spark rate? Does raising V_supply toward V_b make sparks more or less frequent?</div>
     <div class="step"><strong>Step D.</strong> Compare a spark (transient, self-extinguishing, high peak current for a brief instant) to a glow discharge (steady, self-sustained, low current density) and an arc discharge (steady, self-sustained, very high current, thermionic-assisted). The differences hinge on whether an external circuit continues to supply current fast enough to sustain the ionized channel.</div>
 

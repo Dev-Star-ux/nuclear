@@ -3,6 +3,7 @@ import { ScatterScene } from './scene3d.js';
 import { ScatterFitter } from './scatterfit.js';
 import { ELEMENTS, closestApproach, fractionBeyond } from './physics.js';
 import { el, principleCard, paramSlider, aiHowBlock, infoTable, sceneLegend } from '../common/ui.js';
+import { fillMath } from '../common/latex.js';
 import { createAIPanelWithHow } from '../common/aiPanel.js';
 import { mountDualView, wireDualPause } from '../common/dualView.js';
 import { loadModuleTips, bindSceneTips } from '../common/sceneChrome.js';
@@ -35,7 +36,10 @@ class RutherfordInstance {
     this.viewport.appendChild(el('div', 'hint', this.T('hint')));
     root.appendChild(this.viewport);
     this.panel = el('div', 'panel ru-panel');
-    this.panel.appendChild(principleCard(this.t, 'modules.rutherford'));
+    this.panel.appendChild(principleCard(this.t, 'modules.rutherford', {
+      open: true,
+      fill: function (body) { body.appendChild(self._buildDeriveSection()); },
+    }));
     this.panel.appendChild(this._buildParamCard());
     this.panel.appendChild(this._buildAICard());
     root.appendChild(this.panel);
@@ -116,6 +120,45 @@ class RutherfordInstance {
     if (this.viewport) {
       this.viewport.classList.toggle('ru-mode-3d-active', mode === '3d');
     }
+  }
+
+  _buildDeriveSection() {
+    const self = this;
+    const card = el('div', 'principle-extra');
+    card.appendChild(el('div', 'principle-label', this.T('derive.title')));
+    this._deriveKicker = el('div', 'derive-kicker', '');
+    this._deriveTitle = el('div', 'derive-title', '');
+    this._deriveBody = el('div', 'derive-body', '');
+    card.appendChild(this._deriveKicker);
+    card.appendChild(this._deriveTitle);
+    card.appendChild(this._deriveBody);
+    const nav = el('div', 'derive-nav');
+    const back = el('button', 'btn', this.T('derive.back'));
+    const next = el('button', 'btn primary', this.T('derive.next'));
+    back.type = 'button';
+    next.type = 'button';
+    back.onclick = function () { self._showDerive(self._deriveStep - 1); };
+    next.onclick = function () { self._showDerive(self._deriveStep + 1); };
+    nav.appendChild(back);
+    nav.appendChild(next);
+    card.appendChild(nav);
+    this._deriveBack = back;
+    this._deriveNext = next;
+    this._deriveStep = 1;
+    this._showDerive(1);
+    return card;
+  }
+
+  _showDerive(n) {
+    const total = 6;
+    const step = Math.max(1, Math.min(total, n));
+    this._deriveStep = step;
+    this._deriveKicker.textContent = this.T('derive.progress', { n: String(step), total: String(total) });
+    this._deriveTitle.textContent = this.T('derive.t' + step);
+    this._deriveBody.innerHTML = '';
+    fillMath(this._deriveBody, this.T('derive.s' + step));
+    this._deriveBack.disabled = step === 1;
+    this._deriveNext.disabled = step === total;
   }
 
   _buildParamCard() {

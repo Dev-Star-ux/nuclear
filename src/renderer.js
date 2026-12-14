@@ -6,6 +6,9 @@ import { I18n } from './i18n.js';
 import { Fonts } from './fonts.js';
 import { Shell } from './shell.js';
 import { browserApi } from './api.js';
+import { fillMath } from './modules/common/latex.js';
+
+window.atomicFill = fillMath;
 
 setupOfflineTf();
 

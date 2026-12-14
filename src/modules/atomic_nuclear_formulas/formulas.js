@@ -176,6 +176,64 @@ export const FORMULA_SECTIONS = [
           'q = ne,\\quad n = 1,2,3,\\ldots',
         ],
       },
+      {
+        id: 'bohr_radius',
+        title: 'Bohr radius and orbit size',
+        principle: 'The ground-state radius of hydrogen is the Bohr radius. In a hydrogen-like ion the nth orbit grows as n² and shrinks as 1/Z.',
+        equations: [
+          'a_0 = \\frac{4\\pi\\varepsilon_0 \\hbar^{2}}{m_e e^{2}} = 0.529\\,\\text{Å}',
+          'r_n = \\frac{n^{2}}{Z}\\,a_0',
+        ],
+        note: 'For hydrogen Z = 1, so the n = 2 orbit is four times a₀.',
+      },
+      {
+        id: 'shells',
+        title: 'Shell and subshell capacity',
+        principle: 'Pauli’s rule limits how many electrons share a shell. Shell n holds 2n² electrons. Subshell ℓ holds 2(2ℓ+1).',
+        equations: [
+          'N_{\\mathrm{shell}} = 2n^{2}',
+          'N_{\\ell} = 2(2\\ell+1),\\quad \\ell = 0,1,\\ldots,n-1',
+        ],
+        note: 'The s, p, d and f subshells hold 2, 6, 10 and 14 electrons.',
+      },
+      {
+        id: 'angmom',
+        title: 'Orbital and spin angular momentum',
+        principle: 'Only the size of the angular momentum and one component are sharp at the same time. Orbital ℓ and spin ½ label the electron.',
+        equations: [
+          'L = \\sqrt{\\ell(\\ell+1)}\\,\\hbar,\\quad L_z = m_{\\ell}\\hbar',
+          'S_z = m_s\\hbar,\\quad m_s = \\pm\\tfrac{1}{2}',
+        ],
+      },
+      {
+        id: 'selection',
+        title: 'Electric-dipole selection rules',
+        principle: 'A photon carries one unit of angular momentum, so an atom changes ℓ by ±1 when it emits or absorbs light.',
+        equations: [
+          '\\Delta\\ell = \\pm 1',
+          '\\Delta m_{\\ell} = 0,\\ \\pm 1',
+        ],
+      },
+      {
+        id: 'zeeman',
+        title: 'Normal Zeeman shift',
+        principle: 'A magnetic field splits a level according to mℓ. The Bohr magneton sets the size of the shift.',
+        equations: [
+          '\\Delta E = m_{\\ell}\\,\\mu_B B',
+          '\\mu_B = \\frac{e\\hbar}{2m_e} = 5.788\\times 10^{-5}\\,\\mathrm{eV\\,T^{-1}}',
+        ],
+        note: 'The anomalous Zeeman effect also includes electron spin and the Landé g-factor.',
+      },
+      {
+        id: 'electron_lambda',
+        title: 'Wavelength of an accelerated electron',
+        principle: 'An electron that has fallen through a voltage V has kinetic energy eV. Its de Broglie wavelength follows from that momentum.',
+        equations: [
+          '\\lambda = \\frac{h}{\\sqrt{2 m_e e V}}',
+          '\\lambda\\ (\\mathrm{nm}) \\approx \\frac{1.226}{\\sqrt{V\\ (\\mathrm{V})}}',
+        ],
+        note: 'This form is non-relativistic. Electron microscopes at tens of kilovolts need the relativistic momentum.',
+      },
     ],
   },
   {
@@ -217,6 +275,85 @@ export const FORMULA_SECTIONS = [
           'E_n = -\\frac{13.6\\,\\mathrm{eV}}{n^{2}},\\quad n=1,2,3,\\ldots',
           '\\frac{1}{\\lambda} = R_{\\infty}\\left(\\frac{1}{n_{1}^{2}}-\\frac{1}{n_{2}^{2}}\\right)',
           'L = n\\hbar\\quad(\\text{Bohr postulate})',
+        ],
+      },
+      {
+        id: 'hydrogenlike',
+        title: 'Hydrogen-like ions',
+        principle: 'One electron around a nucleus of charge Z has Bohr levels scaled by Z². He⁺ and Li²⁺ use this formula.',
+        equations: [
+          'E_n = -\\frac{13.6\\,\\mathrm{eV}\\,Z^{2}}{n^{2}}',
+          '\\frac{1}{\\lambda} = R_{\\infty} Z^{2}\\left(\\frac{1}{n_1^{2}}-\\frac{1}{n_2^{2}}\\right)',
+        ],
+      },
+      {
+        id: 'series',
+        title: 'Lyman, Balmer and Paschen series',
+        principle: 'Each series is the Rydberg formula with one fixed lower level. The series limit is the jump down from n = ∞.',
+        equations: [
+          '\\text{Lyman } n_1=1,\\quad \\text{Balmer } n_1=2,\\quad \\text{Paschen } n_1=3',
+          '\\frac{1}{\\lambda_{\\mathrm{limit}}} = \\frac{R_{\\infty}}{n_1^{2}}',
+        ],
+        note: 'R∞ = 1.097×10⁷ m⁻¹. The Balmer lines fall in the visible.',
+      },
+      {
+        id: 'franck_hertz',
+        title: 'Franck–Hertz steps',
+        principle: 'Electrons in a vapour lose kinetic energy only in fixed steps, equal to an excitation energy of the atom. For mercury the first step is 4.9 eV.',
+        equations: [
+          '\\Delta K = E_{\\mathrm{exc}}',
+          'E_{\\mathrm{exc}}(\\mathrm{Hg}) \\approx 4.9\\,\\mathrm{eV}',
+        ],
+      },
+      {
+        id: 'moseley',
+        title: 'Moseley’s law',
+        principle: 'The K X-ray frequency grows as (Z−1)². The inner electron sees the nucleus screened by the one K electron that remains.',
+        equations: [
+          '\\frac{1}{\\lambda_{K\\alpha}} = R_{\\infty}(Z-1)^{2}\\left(\\frac{1}{1^{2}}-\\frac{1}{2^{2}}\\right)',
+          '\\sqrt{f} \\propto (Z-1)',
+        ],
+      },
+      {
+        id: 'bragg',
+        title: 'Bragg’s law',
+        principle: 'X-rays reflect from crystal planes only when the path difference is a whole number of wavelengths.',
+        equations: [
+          'n\\lambda = 2d\\sin\\theta',
+        ],
+        note: 'n is the order, d the spacing of the planes, and θ the glancing angle.',
+      },
+      {
+        id: 'duane',
+        title: 'Duane–Hunt limit',
+        principle: 'A bremsstrahlung photon cannot carry more energy than the electron that made it. That sets a shortest wavelength.',
+        equations: [
+          '\\lambda_{\\min} = \\frac{hc}{eV}',
+        ],
+      },
+      {
+        id: 'planck_law',
+        title: 'Planck radiation law',
+        principle: 'The energy in a blackbody at frequency ν is built from quanta hf. This cuts off the ultraviolet catastrophe of the Rayleigh–Jeans law.',
+        equations: [
+          'u(\\nu)\\,d\\nu = \\frac{8\\pi h \\nu^{3}}{c^{3}}\\frac{1}{e^{h\\nu/kT}-1}\\,d\\nu',
+        ],
+      },
+      {
+        id: 'wien_stefan',
+        title: 'Wien and Stefan–Boltzmann',
+        principle: 'The peak wavelength moves toward the blue as the temperature rises. The power from a black surface grows as T⁴.',
+        equations: [
+          '\\lambda_{\\max} T = 2.898\\times 10^{-3}\\,\\mathrm{m\\,K}',
+          'j = \\sigma T^{4},\\quad \\sigma = 5.67\\times 10^{-8}\\,\\mathrm{W\\,m^{-2}\\,K^{-4}}',
+        ],
+      },
+      {
+        id: 'photon_p',
+        title: 'Photon momentum',
+        principle: 'A photon has energy and momentum and no rest mass. Radiation pressure is that momentum delivered to a surface.',
+        equations: [
+          'E = pc,\\quad p = \\frac{h}{\\lambda} = \\frac{E}{c}',
         ],
       },
     ],
@@ -280,6 +417,24 @@ export const FORMULA_SECTIONS = [
           'T \\sim e^{-2\\kappa a}\\quad(\\text{thick barrier estimate})',
         ],
       },
+      {
+        id: 'spin_half',
+        title: 'Stern–Gerlach and spin ½',
+        principle: 'A beam of silver atoms splits into two paths, not a smear. Electron spin has only two projections along any chosen axis.',
+        equations: [
+          'm_s = \\pm\\tfrac{1}{2}',
+          '\\mu_z = \\pm \\mu_B\\quad(\\text{electron, } g_s \\approx 2)',
+        ],
+      },
+      {
+        id: 'reduced_mass',
+        title: 'Reduced mass',
+        principle: 'The electron and the nucleus both orbit their common centre of mass. A real atom therefore has a Rydberg constant slightly below R∞.',
+        equations: [
+          '\\mu = \\frac{m_e M}{m_e + M}',
+          'R_M = \\frac{R_{\\infty}}{1 + m_e/M}',
+        ],
+      },
     ],
   },
   {
@@ -320,6 +475,32 @@ export const FORMULA_SECTIONS = [
         equations: [
           'B \\approx a_v A - a_s A^{2/3} - a_c\\frac{Z(Z-1)}{A^{1/3}} - a_a\\frac{(A-2Z)^{2}}{A} \\pm a_p A^{-1/2}',
         ],
+      },
+      {
+        id: 'qvalue',
+        title: 'Q-value of a reaction',
+        principle: 'Q is the rest energy that becomes kinetic energy. A positive Q means the reaction releases energy.',
+        equations: [
+          'Q = \\Bigl(\\sum m_{\\mathrm{in}} - \\sum m_{\\mathrm{out}}\\Bigr)c^{2}',
+        ],
+        note: 'Use atomic masses throughout, or nuclear masses throughout. Q > 0 is exoergic.',
+      },
+      {
+        id: 'separation',
+        title: 'Neutron separation energy',
+        principle: 'S_n is the energy needed to pull one neutron out of the nucleus. It jumps up at a magic neutron number.',
+        equations: [
+          'S_n = \\bigl[M(A-1,Z) + m_n - M(A,Z)\\bigr]c^{2}',
+        ],
+      },
+      {
+        id: 'magic',
+        title: 'Magic numbers',
+        principle: 'A nucleus with a filled proton shell or neutron shell is extra stable. The shell model gives these closed counts.',
+        equations: [
+          '2,\\ 8,\\ 20,\\ 28,\\ 50,\\ 82,\\ 126',
+        ],
+        note: 'Doubly magic nuclei, such as ⁴He, ¹⁶O and ²⁰⁸Pb, have both Z and N magic.',
       },
     ],
   },
@@ -374,6 +555,52 @@ export const FORMULA_SECTIONS = [
           'A_2 \\approx A_1 \\quad(\\lambda_2 \\gg \\lambda_1,\\; t\\gg 1/\\lambda_2)',
         ],
       },
+      {
+        id: 'alpha_ke',
+        title: 'How the α energy is shared',
+        principle: 'The α particle and the daughter leave in opposite directions. The lighter α particle carries almost all of Q.',
+        equations: [
+          'K_{\\alpha} = Q\\,\\frac{A-4}{A}',
+          'K_{\\mathrm{recoil}} = Q\\,\\frac{4}{A}',
+        ],
+      },
+      {
+        id: 'ec',
+        title: 'Electron capture',
+        principle: 'A proton-rich nucleus can take an inner electron instead of emitting a positron. A neutrino leaves, and an X-ray often follows.',
+        equations: [
+          'p + e^{-} \\to n + \\nu_e',
+          '{}^{A}_{Z}X + e^{-} \\to {}^{A}_{Z-1}Y + \\nu_e',
+        ],
+      },
+      {
+        id: 'geiger_nuttall',
+        title: 'Geiger–Nuttall rule',
+        principle: 'A small rise in α energy makes the half-life much shorter. The α particle must tunnel out through the Coulomb barrier.',
+        equations: [
+          '\\log_{10}\\lambda = A - \\frac{B Z}{\\sqrt{Q_{\\alpha}}}',
+        ],
+        note: 'A and B are nearly constant along one decay series. This is the Gamow factor written for the laboratory.',
+      },
+      {
+        id: 'activity_mass',
+        title: 'Activity from a measured mass',
+        principle: 'Count the nuclei in the sample, then multiply by the decay constant. The same mass is more active when the half-life is shorter.',
+        equations: [
+          'N = \\frac{m}{M} N_A',
+          'A = \\lambda N = \\frac{\\ln 2}{T_{1/2}}\\frac{m}{M} N_A',
+        ],
+        note: 'T½ must be in seconds if A is in becquerel. M is the molar mass.',
+      },
+      {
+        id: 'dating',
+        title: 'Age from the fraction left',
+        principle: 'The decay law solves for time when the starting amount and the amount left are both known. Radiocarbon uses a half-life of 5730 years.',
+        equations: [
+          't = \\frac{T_{1/2}}{\\ln 2}\\ln\\frac{N_0}{N}',
+          'T_{1/2}(^{14}\\mathrm{C}) = 5730\\,\\mathrm{y}',
+        ],
+      },
     ],
   },
   {
@@ -408,6 +635,43 @@ export const FORMULA_SECTIONS = [
           'Q = \\bigl[\\sum M_{\\mathrm{in}} - \\sum M_{\\mathrm{out}}\\bigr]c^{2}',
         ],
       },
+      {
+        id: 'four_factor',
+        title: 'Four-factor formula',
+        principle: 'In an infinite thermal reactor, k∞ is the product of neutrons per absorption in the fuel, the fast-fission factor, resonance escape, and thermal utilisation.',
+        equations: [
+          'k_{\\infty} = \\eta\\,\\varepsilon\\,p\\,f',
+        ],
+        note: 'A finite core also leaks neutrons, so k_eff is k∞ times a non-leakage factor. Critical still means k_eff = 1.',
+      },
+      {
+        id: 'fission_split',
+        title: 'Where the fission energy goes',
+        principle: 'One fission of uranium releases about 200 MeV. Most of it is kinetic energy of the two fragments, and that becomes heat in the fuel.',
+        equations: [
+          'Q \\approx 200\\,\\mathrm{MeV}',
+          'K_{\\mathrm{fragments}} \\approx 168\\,\\mathrm{MeV}',
+        ],
+        note: 'Prompt neutrons and γ rays take a few MeV each. Neutrinos from the later β decays leave the reactor.',
+      },
+      {
+        id: 'threshold',
+        title: 'Threshold of an endoergic reaction',
+        principle: 'If Q is negative, the projectile must supply at least |Q| in the centre of mass. In the lab, where the target is at rest, the beam energy is a little higher.',
+        equations: [
+          'E_{\\mathrm{th}} = -Q\\left(1+\\frac{m}{M}\\right)\\quad (Q<0)',
+        ],
+        note: 'm is the projectile mass and M is the target mass.',
+      },
+      {
+        id: 'thermal_n',
+        title: 'Thermal neutrons',
+        principle: 'A moderator slows fission neutrons until they share the temperature of the material. At room temperature that energy is about kT.',
+        equations: [
+          'E \\approx kT \\approx 0.025\\,\\mathrm{eV}',
+          'v \\approx 2200\\,\\mathrm{m\\,s^{-1}}',
+        ],
+      },
     ],
   },
   {
@@ -439,6 +703,42 @@ export const FORMULA_SECTIONS = [
         equations: [
           '\\xi \\approx \\Bigl\\langle \\ln\\frac{E_{\\mathrm{before}}}{E_{\\mathrm{after}}}\\Bigr\\rangle',
           'A\\to 1 \\Rightarrow \\text{more energy loss per collision}',
+        ],
+      },
+      {
+        id: 'attenuation',
+        title: 'Attenuation and half-value layer',
+        principle: 'A narrow beam falls exponentially in an absorber. The half-value layer is the thickness that cuts the beam in half.',
+        equations: [
+          'I = I_0 e^{-\\mu x}',
+          'x_{1/2} = \\frac{\\ln 2}{\\mu}',
+        ],
+      },
+      {
+        id: 'cross_section',
+        title: 'Cross section and mean free path',
+        principle: 'σ is the effective area one target offers to a projectile. The mean free path is the average distance travelled before the next hit.',
+        equations: [
+          '\\lambda_{\\mathrm{mfp}} = \\frac{1}{n\\sigma}',
+          '1\\,\\mathrm{b} = 10^{-28}\\,\\mathrm{m}^{2}',
+        ],
+        note: 'n is the number of targets per unit volume. The chance of crossing a thickness L with no hit is e^{−L/λ}.',
+      },
+      {
+        id: 'inverse_square',
+        title: 'Inverse-square law',
+        principle: 'From a point source in open air, the same emissions spread over a larger sphere. Intensity falls as the square of the distance.',
+        equations: [
+          'I = \\frac{S}{4\\pi r^{2}} \\propto \\frac{1}{r^{2}}',
+        ],
+        note: 'S is the emission rate. Shielding and buildup change this law.',
+      },
+      {
+        id: 'pair',
+        title: 'Pair-production threshold',
+        principle: 'A photon can create an electron and a positron only if it carries at least twice the electron rest energy, and only near a nucleus that takes the recoil.',
+        equations: [
+          'E_{\\gamma} \\ge 2 m_e c^{2} = 1.022\\,\\mathrm{MeV}',
         ],
       },
     ],

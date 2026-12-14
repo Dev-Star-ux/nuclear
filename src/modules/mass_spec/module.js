@@ -3,6 +3,7 @@ import { MassSpec2D } from './scene2d.js';
 import { SpectrumClassifier } from './classifier.js';
 import { ELEMENTS, ELEMENT_NAMES, spectrumVector, binToMass, M_MIN, M_MAX, BINS } from './physics.js';
 import { el, principleCard, sceneLegend, paramSlider, aiHowBlock } from '../common/ui.js';
+import { fillMath } from '../common/latex.js';
 import { createAIPanelWithHow } from '../common/aiPanel.js';
 import { mountDualView, wireDualPause } from '../common/dualView.js';
 import { loadModuleTips } from '../common/sceneChrome.js';
@@ -27,7 +28,8 @@ class MassSpecInstance {
   constructor(ctx) {
     this.t = ctx.t;
     this.clf = new SpectrumClassifier();
-    this.trueName = 'Chlorine (Cl)';
+    this.trueName = 'Neon (Ne)';
+    this.studyMode = true;
     this.observed = null;
     this.result = null;
     this.revealed = false;
@@ -121,7 +123,7 @@ class MassSpecInstance {
       self._drawSpectrum();
     };
     window.addEventListener('resize', this._resize);
-    this._newSample({ logger: this._ai.logger });
+    this._pickElement(this.trueName);
   }
 
   _buildFlowGuide() {
@@ -141,6 +143,7 @@ class MassSpecInstance {
     if (s2) {
       if (typeof s2.setIonCount === 'function') s2.setIonCount(this.ionCount);
       if (typeof s2.setElement === 'function') s2.setElement(this.trueName);
+      if (typeof s2.setReveal === 'function') s2.setReveal(this.studyMode);
       if (typeof s2.setParams === 'function') s2.setParams(this.V, this.B);
     }
     if (s3) {
@@ -153,6 +156,17 @@ class MassSpecInstance {
   _buildParamCard() {
     const card = el('div', 'card');
     card.appendChild(el('div', 'card-title', this.T('controls.title')));
+    card.appendChild(el('div', 'field-label', this.T('controls.sample')));
+    this._elBox = el('div', 'chips');
+    const self = this;
+    ELEMENT_NAMES.forEach(function (name) {
+      const b = el('button', 'chip' + (name === self.trueName ? ' active' : ''), name);
+      b.onclick = function () { self._pickElement(name); };
+      self._elBox.appendChild(b);
+    });
+    card.appendChild(this._elBox);
+    this._lesson = el('div', 'iso-lesson');
+    card.appendChild(this._lesson);
     paramSlider(card, {
       label: this.T('controls.ionCount'),
       unit: '',
@@ -237,13 +251,75 @@ class MassSpecInstance {
     return this._ai.card;
   }
 
+  _markChips() {
+    if (!this._elBox) return;
+    const kids = this._elBox.children;
+    for (let i = 0; i < kids.length; i++) {
+      kids[i].classList.toggle('active', this.studyMode && kids[i].textContent === this.trueName);
+    }
+  }
+
+  _isoSymbol(name, m) {
+    const found = String(name).match(/\(([^)]+)\)/);
+    const sym = found ? found[1] : name;
+    return sym + '-' + m;
+  }
+
+  _pickElement(name) {
+    this.studyMode = true;
+    this.trueName = name;
+    this.observed = spectrumVector(name, { noise: this.noise });
+    this._syncScenes();
+    this.result = null;
+    this.revealed = true;
+    this._markChips();
+    this._renderLesson();
+    this._verdict.textContent = this.T('lesson.known', { name: name });
+    this._drawSpectrum();
+    this._drawConfidence([]);
+  }
+
+  _renderLesson() {
+    if (!this._lesson) return;
+    this._lesson.innerHTML = '';
+    if (!this.studyMode) {
+      const hidden = el('p', 'figure-note');
+      hidden.textContent = this.T('lesson.hidden');
+      this._lesson.appendChild(hidden);
+      return;
+    }
+    const isos = ELEMENTS[this.trueName] || [];
+    const lead = el('p', 'figure-note');
+    const key = this.trueName.indexOf('Neon') === 0 ? 'lesson.neon' : 'lesson.other';
+    fillMath(lead, this.T(key, { n: String(isos.length), name: this.trueName }));
+    this._lesson.appendChild(lead);
+    for (let i = 0; i < isos.length; i++) {
+      const iso = isos[i];
+      const row = el('div', 'iso-row');
+      row.appendChild(el('span', 'iso-name', this._isoSymbol(this.trueName, iso.m)));
+      const track = el('div', 'iso-track');
+      const fill = el('div', 'iso-fill');
+      fill.style.width = Math.max(6, Math.sqrt(iso.ab) * 100) + '%';
+      track.appendChild(fill);
+      row.appendChild(track);
+      row.appendChild(el('span', 'iso-pct', (iso.ab * 100).toFixed(iso.ab < 0.01 ? 2 : 1) + '%'));
+      this._lesson.appendChild(row);
+    }
+    const note = el('p', 'figure-note');
+    note.textContent = this.T('lesson.barNote');
+    this._lesson.appendChild(note);
+  }
+
   _newSample(opts) {
     const logger = opts && opts.logger;
     this.trueName = ELEMENT_NAMES[Math.floor(Math.random() * ELEMENT_NAMES.length)];
+    this.studyMode = false;
     this.observed = spectrumVector(this.trueName, { noise: this.noise });
     this._syncScenes();
     this.result = null;
     this.revealed = false;
+    this._markChips();
+    this._renderLesson();
     this._verdict.textContent = this.T('ai.unknown');
     this._ai.findBtn.disabled = false;
     this._drawSpectrum();
@@ -349,7 +425,7 @@ class MassSpecInstance {
       }
     }
 
-    const isos = ELEMENTS[this.trueName] || [];
+    const isos = this.studyMode ? (ELEMENTS[this.trueName] || []) : [];
     for (let i = 0; i < isos.length; i++) {
       const m = isos[i].m;
       if (m < mLo || m > mHi) continue;
@@ -390,6 +466,12 @@ class MassSpecInstance {
     c.font = '11px system-ui';
     c.textAlign = 'center';
     c.fillText(this.T('chart.massAxis') + '  (m/z ' + mLo + '\u2013' + mHi + ')', padL + plotW / 2, H - 6);
+    if (this.studyMode && this.trueName.indexOf('Neon') === 0) {
+      c.fillStyle = '#fde047';
+      c.font = '700 12px system-ui';
+      c.textAlign = 'left';
+      c.fillText(this.T('chart.neon'), padL, 16);
+    }
   }
 
   _drawConfidence(res) {

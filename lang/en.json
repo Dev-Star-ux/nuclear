@@ -35,6 +35,7 @@
       "nuclear": "Nuclear physics",
       "detectors": "Nuclear detectors",
       "applications": "Applications & technology",
+      "atomicUse": "Applications using atomic physics",
       "electromagnetics": "Electromagnetics"
     }
   },
@@ -96,6 +97,8 @@
     "check": "Check",
     "showAnswer": "Show answer",
     "answer": "Answer",
+    "reason": "Why.",
+    "solution": "Solution.",
     "correct": "Correct",
     "incorrect": "Not quite — try again or show the answer",
     "pickFirst": "Enter or select an answer first",
@@ -227,7 +230,7 @@
       "desc": "Real hydrogen orbitals in GPU 3D, with a neural network that learns the wavefunction live.",
       "principle": {
         "desc": "An electron in an atom isn't a dot on an orbit — it's a cloud of probability. Solving the Schrödinger equation for hydrogen gives these clouds, the orbitals ψₙₗₘ. Each dot here is a place the electron is likely to be; blue and red mark where the wavefunction is positive or negative. Where the colour vanishes is a node.",
-        "equation": "ψₙₗₘ(r,θ,φ) = Rₙₗ(r)·Yₗₘ(θ,φ)    ·    Eₙ = −13.6 / n²  eV",
+        "equation": "\\psi_{nlm}(r,\\theta,\\phi) = R_{nl}(r)\\cdot Y_{lm}(\\theta,\\phi) \\cdot E_{n} = -13.6 / n^{2} eV",
         "observe": "Raising n adds shells; raising ℓ adds lobes. Nodes = n − 1 in total."
       },
       "legend": {
@@ -254,7 +257,7 @@
       "hint": "drag to rotate · scroll to zoom · click parts for details",
       "principle": {
         "desc": "Electrons boiled off the cathode are accelerated, then pass between charged plates (electric field, pushes up) and through magnetic coils (pushes down). Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed. The leftover deflection then reveals the electron's charge-to-mass ratio.",
-        "equation": "v = √(2·(e/m)·V_acc)    ·    balance: v = E/B",
+        "equation": "v = \\sqrt{2\\cdot(e/m)\\cdot V_acc} \\cdot balance: v = E/B",
         "observe": "Raise B until the beam is straight (forces balanced), then read e/m."
       },
       "legend": {
@@ -338,7 +341,7 @@
       "hint": "drag to rotate · scroll to zoom · click parts for details",
       "principle": {
         "desc": "A tiny oil drop carrying a few extra electrons hangs between two charged plates. Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats. Because charge comes in whole electrons, the balancing charges of many drops are all multiples of one smallest value — the elementary charge.",
-        "equation": "q·(V/d) = m·g    →    q = m·g·d / V    ·    q = n·e",
+        "equation": "q\\cdot(V/d) = m\\cdot g → q = m\\cdot g\\cdot d / V \\cdot q = n\\cdot e",
         "observe": "Plot every drop's charge: they line up on evenly-spaced rungs. The rung spacing is e."
       },
       "legend": {
@@ -405,8 +408,8 @@
       "hint": "toggle 2D/3D · watch ions curve by mass · AI reads the isotope fingerprint",
       "principle": {
         "desc": "The sample is ionised and accelerated to the same energy, then a magnetic field bends each ion into a semicircle. Heavier ions are harder to bend, so they travel a wider arc and land farther along the detector. The pattern of landing positions — the mass spectrum — shows each isotope's mass and abundance, a fingerprint unique to the element.",
-        "equation": "r = √(2·m·V / q) / B    →    r ∝ √m",
-        "observe": "2D: accelerator → velocity selector → B-field arcs → detector. Heavier isotopes swing wider; raise B or lower V shrinks every radius."
+        "equation": "r = \\sqrt{2\\cdot m\\cdot V / q} / B → r \\propto \\sqrt{m}",
+        "observe": "2D and 3D both separate the ions. Start with neon: three landing places means three isotopes, $^{20}\\mathrm{Ne}$, $^{21}\\mathrm{Ne}$, and $^{22}\\mathrm{Ne}$."
       },
       "legend": {
         "source": "ion source",
@@ -429,7 +432,8 @@
       },
       "chart": {
         "massAxis": "Mass (m/z)",
-        "intensity": "Intensity"
+        "intensity": "Intensity",
+        "neon": "Neon: three peaks — three isotopes"
       },
       "tips": {
         "source": {
@@ -463,6 +467,7 @@
       },
       "controls": {
         "title": "Parameters",
+        "sample": "Study this element",
         "voltage": "Accelerating voltage",
         "voltageHelp": "Sets the ion energy. Higher V → wider arcs.",
         "field": "Magnetic field B",
@@ -484,6 +489,13 @@
         "aiSays": "AI says",
         "actual": "actual",
         "how": "Every element has a unique isotope 'fingerprint' — a set of peaks at particular masses with particular heights.\nThe AI knows the ideal fingerprint of each candidate element.\nIt compares the measured spectrum to each one and measures how similar they are (cosine similarity).\nThose similarities become confidence percentages (softmax), and the best match is the AI's answer. This is pattern-recognition classification, the same idea behind image recognition."
+      },
+      "lesson": {
+        "neon": "Neon’s mass spectrum has three peaks, at mass 20, 21, and 22. Aston read that as three kinds of neon atom — isotopes — not three different elements. $^{20}\\mathrm{Ne}$ is about 90.5%, $^{22}\\mathrm{Ne}$ about 9.3%, and $^{21}\\mathrm{Ne}$ only 0.27%, so the middle line is real but short.",
+        "other": "{name} shows {n} peaks. Each peak is one isotope: same chemistry, different mass, because the neutron number differs.",
+        "known": "Studying {name}. The peaks above are its isotopes.",
+        "hidden": "The element name is hidden. Watch the spectrum, then Analyze. Pick Neon again to study its three isotopes.",
+        "barNote": "The bar uses a square root of the abundance so the rare line stays visible. The percentage is the real abundance."
       }
     },
     "cross_section": {
@@ -492,9 +504,9 @@
       "desc": "Fire a particle beam through a target slab. Each collision removes a particle; the AI estimates the cross-section σ from transmission measurements.",
       "hint": "drag to rotate · scroll to zoom · click parts for details",
       "principle": {
-        "desc": "Target atoms present an effective cross-section σ. A beam particle travels in a straight line until it strikes one. Averaged over many particles, the distance before collision is the mean free path λ = 1/(nσ). The fraction transmitted through thickness L falls as exp(−L/λ).",
-        "equation": "λ = 1 / (n·σ)    ·    T = exp(−L / λ)",
-        "observe": "Raise density or target size → more collisions, lower transmission. Compare measured λ with theory."
+        "desc": "Target atoms present an effective cross-section σ. The figure shows one bombardment particle meeting a thin slice of target. Each nucleus blocks an area σ. The chance of a hit in thickness dx is nσ dx, so the mean free path is λ = 1/(nσ).",
+        "equation": "\\lambda = 1 / (n\\cdot\\sigma) \\cdot T = exp(-L / \\lambda)",
+        "observe": "Open the 2D figure first. Then switch to 3D and raise density or target size — more collisions, lower transmission."
       },
       "legend": {
         "beam": "beam particle",
@@ -513,6 +525,16 @@
         "lambdaTheory": "Mean free path λ (theory)",
         "lambdaMeasured": "Mean free path λ (measured)",
         "transmission": "Transmission"
+      },
+      "figure": {
+        "title": "The figure",
+        "lead": "This is the picture called “Interaction of a bombardment particle with a target.” One fast particle flies at a thin slice of target. The slice has face area $A$ and thickness $dx$.",
+        "s1": "Each target nucleus is drawn as a disk. The area of that disk is the effective cross section $\\sigma$. It is the area the particle must hit in order to interact. It is not always the geometric size of the nucleus.",
+        "s2": "If the slice holds $N$ nuclei, the blocked area is $N\\sigma$. The particle hits one of them with probability $N\\sigma / A$.",
+        "s3": "Number density is nuclei per volume, $n = N / (A\\, dx)$. Substitute that in and the probability becomes $n\\sigma\\, dx$.",
+        "s4": "The particle crosses many slices. The chance it is still going after thickness $L$ is the transmission $T = e^{-n\\sigma L}$.",
+        "s5": "The average distance it travels before a hit is the mean free path $\\lambda = 1/(n\\sigma)$. Then $T = e^{-L/\\lambda}$.",
+        "s6": "A larger $\\sigma$, or more nuclei (higher $n$), makes $\\lambda$ shorter and $T$ smaller. That is what the 3D beam shows when you raise density or target size."
       },
       "ai": {
         "title": "AI — Estimates cross-section σ",
@@ -541,6 +563,35 @@
         }
       }
     },
+    "thomson": {
+      "navTitle": "Thomson's Atom",
+      "title": "Thomson's Atomic Model",
+      "desc": "The plum-pudding atom: positive charge fills a sphere, and electrons oscillate inside it. There is no nucleus. Open the 3D view and drag to look around.",
+      "hint": "3D plum pudding · drag to orbit · electrons oscillate through the centre",
+      "principle": {
+        "desc": "In 1904 Thomson pictured the atom as a ball of spread-out positive charge with electrons embedded in it, like plums in a pudding. An electron inside that ball is pulled back toward the centre. The force is proportional to the distance, so the electron oscillates. Rutherford's scattering later showed this picture cannot be right: the positive charge is a tiny nucleus.",
+        "equation": "F \\propto -r \\quad \\text{inside the sphere}",
+        "observe": "3D: the gold sphere is the positive pudding. Blue electrons swing through the centre. Shrink the radius and they oscillate faster. 2D is the same atom in cross-section."
+      },
+      "legend": {
+        "pudding": "positive charge (spread out)",
+        "electron": "electron"
+      },
+      "controls": {
+        "title": "Parameters",
+        "lead": "Inside a uniform sphere of positive charge the force on an electron is restoring, $F \\propto -r$. That is why the electrons pass back and forth through the middle.",
+        "electrons": "Electrons",
+        "electronsHelp": "How many electrons sit in the pudding.",
+        "radius": "Atom radius",
+        "radiusHelp": "A smaller sphere pulls harder, so the oscillation is faster.",
+        "speed": "Animation speed"
+      },
+      "info": {
+        "force": "Force law",
+        "forceValue": "$F \\propto -r$",
+        "period": "Oscillation period (model)"
+      }
+    },
     "rutherford": {
       "navTitle": "Rutherford Scattering",
       "title": "Rutherford Scattering — the Nucleus",
@@ -548,8 +599,8 @@
       "hint": "2D|3D · PhET-style 2D: plum pudding vs nuclear · 3D: orbit & click tips",
       "principle": {
         "desc": "Positively-charged alpha particles are repelled by the atom's positive charge. In Thomson's plum pudding model the charge is spread out — alphas barely bend. Rutherford's nuclear model concentrates charge in a tiny core — rare head-on hits bounce back. How often large angles occur reveals the nuclear charge Z.",
-        "equation": "N(θ) ∝ Z² / sin⁴(θ/2)    ·    b = (D/2)·cot(θ/2)",
-        "observe": "Switch to Nuclear atom and Gold — watch back-scatter in the histogram. Plum pudding keeps angles small. Lower energy → more bending."
+        "equation": "N(\\theta) \\propto Z^{2} / sin^{4}(\\theta/2) \\cdot b = (D/2)\\cdot cot(\\theta/2)",
+        "observe": "In 2D, step through how the scattering formula is derived. Switch to Nuclear atom and Gold — watch back-scatter in the histogram. Plum pudding keeps angles small."
       },
       "legend": {
         "nucleus": "nucleus (charge +Z)",
@@ -573,6 +624,24 @@
         "charge": "Nuclear charge",
         "closest": "Closest approach D",
         "backscatter": "Scattered > 90°"
+      },
+      "derive": {
+        "title": "How the formula is found",
+        "back": "Back",
+        "next": "Next step",
+        "progress": "Step {n} of {total}",
+        "t1": "1. The force",
+        "s1": "An alpha particle has charge $+2e$. The nucleus has charge $+Ze$. They repel by Coulomb's law, $F = k(2e)(Ze)/r^{2}$. The path is one branch of a hyperbola, with the nucleus at the focus.",
+        "t2": "2. Impact parameter",
+        "s2": "$b$ is how far the alpha would miss the nucleus if there were no force. A head-on particle ($b = 0$) stops at the distance of closest approach $D = k(2e)(Ze)/E$. $E$ is the kinetic energy. Larger $Z$, or smaller $E$, makes $D$ larger.",
+        "t3": "3. Angle from the hyperbola",
+        "s3": "The geometry of the hyperbola ties the scattering angle to the miss distance: $b = (D/2)\\cot(\\theta/2)$, or $\\theta = 2\\arctan\\!\\left(D/(2b)\\right)$. A small $b$ makes a large $\\theta$. A direct hit comes straight back, $\\theta = 180^{\\circ}$.",
+        "t4": "4. Counting the particles",
+        "s4": "Alphas aimed between $b$ and $b+db$ pass through a ring of area $2\\pi b\\,|db|$. That ring is the cross section for those angles. A detector does not see the ring. It sees a patch of solid angle $d\\Omega = 2\\pi\\sin\\theta\\, d\\theta$.",
+        "t5": "5. Rutherford's formula",
+        "s5": "Change variables from $b$ to $\\theta$ and divide the ring area by $d\\Omega$. The result is $\\dfrac{d\\sigma}{d\\Omega} = \\left(\\dfrac{D}{4}\\right)^{2} / \\sin^{4}(\\theta/2)$. Because $D \\propto Z$, the count at angle $\\theta$ follows $N(\\theta) \\propto Z^{2}/\\sin^{4}(\\theta/2)$.",
+        "t6": "6. What the picture means",
+        "s6": "Most alphas have a large $b$, so $\\theta$ is small and they go almost straight on. Only a few have a tiny $b$ and bounce back. Thomson's atom, with its positive charge spread out, cannot make those large angles. The steep $1/\\sin^{4}(\\theta/2)$ curve is the signature of a point-like nucleus."
       },
       "note": "PhET-inspired side view. Plum pudding uses weak spread charge; nuclear model uses full Coulomb repulsion from a point nucleus.",
       "ai": {
@@ -617,7 +686,7 @@
       "hint": "toggle radiation ON to see why classical atoms cannot be stable",
       "principle": {
         "desc": "Rutherford's scattering showed positive charge concentrated in a tiny nucleus with electrons orbiting outside — like a miniature solar system. Pure classical orbits are unstable: accelerating charges must radiate.",
-        "equation": "ω ∝ r^{-3/2} (Kepler-like)    ·    radiating electron loses energy → spiral",
+        "equation": "\\omega \\propto r^{-3/2} (Kepler-like) \\cdot radiating electron loses energy → spiral",
         "observe": "Radiation OFF: orbits look stable (unphysical). Radiation ON: electrons spiral inward, emitting light — atom collapses in ~10⁻¹¹ s classically."
       },
       "legend": {
@@ -696,7 +765,7 @@
       "hint": "2D top view · Fire batch · Clear · gold flash = nuclear hit",
       "principle": {
         "desc": "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour. Ionising alphas leave white droplet trails. Almost every track is straight — the atom is mostly empty. A rare sharp kink is a close encounter with a tiny nucleus.",
-        "equation": "Rutherford scatter: rare close hits bend +2 α away from +Z nucleus",
+        "equation": "Rutherford scatter: rare close hits bend +2 \\alpha away from +Z nucleus",
         "observe": "Watch continuous white trails. Fire a batch of ~40 — expect a few bright gold/red bends. A gold flash marks the nucleus at the kink."
       },
       "legend": {
@@ -758,7 +827,7 @@
       "hint": "pause to inspect · move cursor along the spectrum · click parts for details",
       "principle": {
         "desc": "Thermal radiation is described by spectral energy density u(λ,T): energy per unit volume per wavelength interval. The Planck curve is the measured blackbody spectrum.",
-        "equation": "u(λ,T) = 8πhc/λ⁵ · 1/(e^{hc/λkT}−1)",
+        "equation": "u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^{hc/\\lambda kT}-1)",
         "observe": "Move the cursor: the shaded band shows u·dλ — energy in a narrow wavelength range."
       },
       "controls": {
@@ -807,7 +876,7 @@
       "note": "Hotter → peak moves to shorter λ (Wien) and total power grows as σT⁴. The colour swatch approximates the glow.",
       "principle": {
         "desc": "A cavity with a small hole is an ideal blackbody (Kirchhoff). Planck’s law gives u(λ,T). Wien’s law λ_max = b/T shifts the peak; Stefan–Boltzmann power grows as σT⁴. Inspired by classroom blackbody spectrum labs.",
-        "equation": "λ_max T = b    ·    P/A = σT⁴",
+        "equation": "\\lambda_max T = b \\cdot P/A = \\sigma T^{4}",
         "observe": "2D: rainbow visible band, Wien peak marker, colour orb. Raise T → peak shifts left and brightens. 3D: cavity aperture emits; the sphere shows the thermal colour."
       },
       "controls": {
@@ -849,7 +918,7 @@
       "hint": "toggle 2D/3D · dashed red = classical · cyan = Planck · click parts for details",
       "principle": {
         "desc": "Classical equipartition gives u = 8πkT/λ⁴, matching experiment only at long wavelengths. As λ→0 it predicts infinite energy — the ultraviolet catastrophe.",
-        "equation": "u_RJ = 8πkT/λ⁴    vs    u_Planck",
+        "equation": "u_RJ = 8\\pi kT/\\lambda^{4} vs u_Planck",
         "observe": "2D overlay: curves agree at long λ; classical shoots up in the UV while Planck rolls over."
       },
       "legend": {
@@ -895,7 +964,7 @@
       "hint": "pause to inspect · switch problem with chips · click parts for details",
       "principle": {
         "desc": "Rutherford's nuclear model places electrons in classical orbits, but electrodynamics predicts radiative collapse, continuous emission spectra, and no preferred orbit size — all wrong for real atoms.",
-        "equation": "accelerating charge radiates → spiral    ·    any r allowed → continuous spectrum",
+        "equation": "accelerating charge radiates → spiral \\cdot any r allowed → continuous spectrum",
         "observe": "Step through radiation, spectrum, and stability animations."
       },
       "problems": {
@@ -955,7 +1024,7 @@
       "hint": "drag to rotate · scroll to zoom · click cavity for details",
       "principle": {
         "desc": "Classical physics predicted infinite energy at short wavelengths (the ultraviolet catastrophe). Planck fixed it by assuming energy is exchanged in quanta E = hν. The Planck spectrum matches experiment; as h → 0 it collapses to the divergent Rayleigh–Jeans curve.",
-        "equation": "u(λ,T) = 8πhc/λ⁵ · 1/(e^{hc/λkT}−1)    ·    λ_max T = b",
+        "equation": "u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^{hc/\\lambda kT}-1) \\cdot \\lambda_max T = b",
         "observe": "Raise temperature → peak shifts to shorter λ. Lower h scale → Planck curve approaches classical (diverges in UV)."
       },
       "legend": {
@@ -1094,7 +1163,7 @@
       "desc": "Classical wave predictions for the photoelectric effect are wrong on all three counts — compare them side by side with experiment and let an AI discover h.",
       "principle": {
         "desc": "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy. Experiment shows KE depends only on frequency, there is a threshold, and emission is instantaneous.",
-        "equation": "Classical: KE ∝ I    ·    Quantum: KE_max = hν − W",
+        "equation": "Classical: KE \\propto I \\cdot Quantum: KE_max = h\\nu - W",
         "observe": "Raise intensity — classical bar grows, quantum bar unchanged. Raise frequency past threshold — electrons appear instantly."
       },
       "controls": {
@@ -1151,7 +1220,7 @@
       "desc": "Light arrives as photons E = hν. One photon frees one electron: KE_max = hν − W. An AI discovers h from the KE vs frequency line.",
       "principle": {
         "desc": "Einstein's photon model: each photon carries energy hν and can free at most one electron. Below the threshold frequency ν₀ = W/h, no electrons emerge regardless of intensity. Plotting KE_max vs ν gives a line of slope h.",
-        "equation": "KE_max = hν − W    ·    ν₀ = W/h",
+        "equation": "KE_max = h\\nu - W \\cdot \\nu_{0} = W/h",
         "observe": "Switch metal to change W. Below threshold: photons arrive but no electrons. Above: instant ejection."
       },
       "controls": {
@@ -1209,7 +1278,7 @@
       "hint": "switch device · watch one photon become thousands (PMT) or e⁻/h⁺ pairs (solar)",
       "principle": {
         "desc": "A PMT: one photon frees one electron at the photocathode; each dynode emits δ secondary electrons, so gain ≈ δ^N. A solar cell: photons at a p-n junction create e-h pairs swept to contacts, driving current through a load.",
-        "equation": "PMT gain ≈ δ^N    ·    Solar: I ∝ light intensity",
+        "equation": "PMT gain \\approx \\delta^N \\cdot Solar: I \\propto light intensity",
         "observe": "PMT: green photon → 1 electron → δ at each dynode → huge pulse at anode. Solar: more sunlight → more carriers → higher µA."
       },
       "legend": {
@@ -1302,7 +1371,7 @@
       "hint": "drag to rotate · scroll to zoom · click parts for details",
       "principle": {
         "desc": "Electrons boiled off the cathode are accelerated toward a collector through low-pressure gas. When an electron's kinetic energy reaches the first excitation energy E₀, inelastic collisions drain energy and fewer electrons arrive — a dip in current. Repeating dips at multiples of E₀ prove quantization.",
-        "equation": "KE = e·V    ·    dips at V = n·E₀/e",
+        "equation": "KE = e\\cdot V \\cdot dips at V = n\\cdot E_{0}/e",
         "observe": "Sweep voltage and watch I–V dips line up at E₀, 2E₀, … Switch gas to see a different E₀."
       },
       "legend": {
@@ -1365,7 +1434,7 @@
       "hint": "switch source · compare rainbow vs sharp lines · pause to click parts",
       "principle": {
         "desc": "Hot solids emit a continuous spectrum (every wavelength present). Gas discharge lamps emit discrete lines characteristic of the element. A prism bends each wavelength by a different amount, spreading the beam on a screen.",
-        "equation": "deviation ∝ n(λ)    ·    continuous vs emission lines",
+        "equation": "deviation \\propto n(\\lambda) \\cdot continuous vs emission lines",
         "observe": "Start with Hot solid — smooth rainbow on screen. Switch to Hydrogen — only bright lines remain."
       },
       "legend": {
@@ -1593,7 +1662,7 @@
       "note": "λ_min = hc / (eV) — higher voltage → shorter wavelength → more penetrating",
       "principle": {
         "desc": "Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping. Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage.",
-        "equation": "λ_min = hc / (eV)    ·    E_max = eV",
+        "equation": "\\lambda_min = hc / (eV) \\cdot E_max = eV",
         "observe": "Raise voltage → shorter λ_min and harder, more penetrating X-rays."
       },
       "legend": {
@@ -1649,7 +1718,7 @@
       "note": "Constructive when path difference δ = 2d sin θ equals an integer number of wavelengths (nλ). Classic crystallography condition.",
       "principle": {
         "desc": "X-rays reflect from regularly spaced crystal planes. The extra path from the deeper plane is 2d sin θ. When that equals nλ, reflected waves are in phase — Bragg diffraction — proof that X-rays are waves (OSP Bragg's Law style).",
-        "equation": "nλ = 2d sin θ    ·    δ = 2d sin θ",
+        "equation": "n\\lambda = 2d sin \\theta \\cdot \\delta = 2d sin \\theta",
         "observe": "2D: two rays + wavefronts; green I(θ) peaks at Bragg angles. 3D: detector glows when constructive. Try λ=100 pm, d=200 pm, θ=30° (n=2)."
       },
       "legend": {
@@ -1708,7 +1777,7 @@
       "hint": "pause to freeze · raise energy above binding energy to eject electrons · click parts for details",
       "principle": {
         "desc": "Hard X-rays behave as discrete photons. When E_photon exceeds a shell binding energy, one photon ejects at most one photoelectron: E = W + KE.",
-        "equation": "E = hc/λ = W + KE_photoelectron",
+        "equation": "E = hc/\\lambda = W + KE_photoelectron",
         "observe": "Below binding energy: photons arrive but no electrons. Above: discrete ejection events."
       },
       "legend": {
@@ -1760,7 +1829,7 @@
       "hint": "drag to rotate · scroll to zoom · click a spectral line below to see the jump",
       "principle": {
         "desc": "Bohr kept Rutherford's nucleus but added quantization: only certain orbits are allowed (principal quantum number n). The electron does not radiate while on one orbit. When it jumps from a higher level n₂ to a lower n₁, it emits one photon whose wavelength is fixed by the Rydberg formula.",
-        "equation": "r_n = n² a₀    ·    E_n = −13.6/n² eV    ·    1/λ = R_H(1/n₁² − 1/n₂²)",
+        "equation": "r_n = n^{2} a_{0} \\cdot E_n = -13.6/n^{2} eV \\cdot 1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})",
         "observe": "Click a spectral line or change n — the electron jumps orbits and a photon flies out. Match lines to ΔE = hf."
       },
       "legend": {
@@ -1840,7 +1909,11 @@
         "title": "The gas",
         "help": "The same gas is hot in the middle strip and cool in the bottom strip."
       },
-      "gases": { "hydrogen": "Hydrogen", "helium": "Helium", "sodium": "Sodium" },
+      "gases": {
+        "hydrogen": "Hydrogen",
+        "helium": "Helium",
+        "sodium": "Sodium"
+      },
       "board": {
         "banner": "{gas}: the dark lines sit where the bright lines sit.",
         "continuous": "1 · Hot solid",
@@ -2114,7 +2187,7 @@
       "desc": "lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it. Tune λ and slit separation; AI discovers h from E = hν.",
       "principle": {
         "desc": "Light is neither purely wave nor purely particle. Unobserved photons through a double slit build an interference pattern (wave). Detecting which slit each photon took (which-path) destroys the fringes (particle). Complementarity — inspired by the lookang / EJS Double Slit Wave Particle Duality model.",
-        "equation": "Wave: I ∝ cos²(δ)    ·    Particle: E = hν    ·    Observe path → no fringes",
+        "equation": "Wave: I \\propto cos^{2}(\\delta) \\cdot Particle: E = h\\nu \\cdot Observe path → no fringes",
         "observe": "2D and 3D: source → slits → screen. Wave mode shows continuous fringes. Photons mode: discrete hits sample the interference probability. Which-path: red detectors → two clumps, no fringes. Change λ or slit separation d to reshape I(y)."
       },
       "controls": {
@@ -2265,7 +2338,7 @@
       "hint": "pause to inspect · shorter lifetime → broader line · click parts for details",
       "principle": {
         "desc": "A short-lived excited state (lifetime τ ≈ Δt) cannot have a sharp energy. The natural linewidth Γ ≈ ħ/τ (or ΔE ≈ ħ/2τ) widens as τ shortens — the energy–time uncertainty relation.",
-        "equation": "ΔE · Δt ≥ ħ/2",
+        "equation": "\\Delta E \\cdot \\Delta t \\ge \\hbar/2",
         "observe": "Shorten τ: the decay curve dies faster and the Lorentzian spectrum gets wider."
       },
       "controls": {
@@ -2320,7 +2393,7 @@
       "hint": "ψ / |ψ|² / Detections · watch φ(p) on top · pause freezes phase",
       "principle": {
         "desc": "Like the École Polytechnique free-wavepacket lab: momentum φ(p) sits above position ψ(x). Colour is quantum phase. Born rule: you never see ψ itself — detections sample |ψ|² one hit at a time.",
-        "equation": "P(x) = |ψ(x)|²    ·    Δx Δp ≥ ħ/2",
+        "equation": "P(x) = |\\psi(x)|^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2",
         "observe": "Widen σ: |ψ| spreads in x while φ(p) narrows. Switch to Detections — random dots rebuild the |ψ|² envelope."
       },
       "controls": {
@@ -2388,7 +2461,7 @@
       "hint": "2D charts · 3D chamber · fire detections · raise n",
       "principle": {
         "desc": "Born rule: each measurement finds the particle at one random x. After many detections the histogram converges to |ψ_n(x)|². 2D is the Wavefiz-style plot; 3D is a chamber — glowing lobes mark likely regions, amber hits fall and stack on the detector.",
-        "equation": "P(x) dx = |ψ(x)|² dx",
+        "equation": "P(x) dx = |\\psi(x)|^{2} dx",
         "observe": "2D: toggle ψ ↔ |ψ|² and watch amber bars fill the cyan curve. 3D: fire detections — spheres rain into the bright lobes and build the same pattern."
       },
       "controls": {
@@ -2442,7 +2515,7 @@
       "hint": "toggle 2D/3D · pause · watch fringes and the I(y) plot · click parts for details",
       "principle": {
         "desc": "A coherent wave hits two slits and interferes on a far screen. Bright fringes: path difference ≈ mλ. Dark fringes: path difference ≈ (m+½)λ. Fringe spacing Δy = λL/d — change λ, d, or L and watch the I(y) plot.",
-        "equation": "I ∝ cos²(π d y / λL)",
+        "equation": "I \\propto cos^{2}(\\pi d y / \\lambda L)",
         "observe": "2D and 3D both show source → slits → wavefronts → screen fringes + I(y). Widen d → fringes squeeze; raise λ → fringes spread."
       },
       "controls": {
@@ -2629,7 +2702,7 @@
       "note": "Surface grating: nλ = D sin θ   ·   Ni row spacing D ≈ {d} pm   ·   peak near 50° at V ≈ 54 V",
       "principle": {
         "desc": "Davisson and Germer (1927) fired low-energy electrons at a nickel crystal and observed diffraction peaks — proof that electrons are matter waves. Intensity spikes when nλ = D sin θ (surface grating), matching de Broglie λ = h/√(2meV).",
-        "equation": "λ = h/√(2meV)    ·    nλ = D sin θ",
+        "equation": "\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda = D sin \\theta",
         "observe": "2D: apparatus + I(θ) curve — green marker is your detector. 3D: watch electrons scatter; detector glows at a Bragg peak. At V ≈ 54 V the first peak is near θ ≈ 50° (Ni D ≈ 218 pm)."
       },
       "legend": {
@@ -2685,7 +2758,7 @@
       "note": "Narrower width → larger Δk. Higher momentum → faster drift and tighter ripples. Dispersion spreads the packet over time.",
       "principle": {
         "desc": "A localized particle is a wave packet: carrier oscillations (Re ψ) inside a Gaussian envelope (|ψ|²). Width sets Δx, momentum sets drift and λ, dispersion makes the packet spread — as in physics-simulations.org wave-packet demos.",
-        "equation": "λ = h/p    ·    Δk ≈ 1/(2Δx)",
+        "equation": "\\lambda = h/p \\cdot \\Delta k \\approx 1/(2\\Delta x)",
         "observe": "2D: cyan Re(ψ) above purple |ψ|². 3D: phase-coloured Re/Im ribbon over a |ψ|² glow. Narrow width → Δk rises."
       },
       "legend": {
@@ -2855,7 +2928,7 @@
       "note": "Think of control rods as a power dial: IN = quieter, OUT = louder. The pump is the cooling fan. If you make lots of heat without enough cooling, the plant trips.",
       "principle": {
         "desc": "A nuclear power plant does not burn fuel like coal. It splits uranium atoms (fission). That heat boils water into steam, and steam turns a turbine that makes electricity — the same idea as many power stations, but the heat source is nuclear. In a PWR the water that touches the fuel stays in a closed loop and never mixes with the steam that spins the turbine.",
-        "equation": "Heat from fission  →  steam  →  spinning turbine  →  electricity",
+        "equation": "Heat from fission → steam → spinning turbine → electricity",
         "observe": "In 3D follow the orange labels ①→⑤. Pull rods OUT to raise power; push IN to shut down. Raise pump flow to keep the core cool. Try to match the yellow demand line in 2D."
       },
       "guide": {
@@ -2952,7 +3025,7 @@
       "note": "k = neutrons next generation / neutrons now. More U-235 → higher k. k<1 dies out, k≈1 steady, k>1 grows. (Reactor rods are a separate lab.)",
       "principle": {
         "desc": "A slow neutron can split a uranium-235 nucleus into two lighter fragments, free 2–3 more neutrons, and release about 200 MeV. If those neutrons cause more fissions, you get a chain reaction. This lab shows that general process — not reactor control hardware.",
-        "equation": "U-235 + n → fragments A + B + (2–3)n + ~200 MeV    ·    k = N_next / N_now",
+        "equation": "U-235 + n → fragments A + B + (2-3)n + ~200 MeV \\cdot k = N_next / N_now",
         "observe": "Orange = U-235 (can fission). Grey = U-238 (usually absorbs/scatters). Blue = neutron. Orange pieces flying out = fission fragments."
       },
       "guide": {
@@ -3151,7 +3224,7 @@
       "hint": "Toggle fission / fusion · pick ²³⁵U or ²³⁸U · watch arrows and energy released",
       "principle": {
         "desc": "The binding energy per nucleon B/A peaks near iron-56. Light nuclei can fuse upward; heavy nuclei can fission into more tightly bound fragments — both release energy.",
-        "equation": "B/A(A) peak ≈ 8.8 MeV at Fe · ΔE from moving up the curve",
+        "equation": "B/A(A) peak \\approx 8.8 MeV at Fe \\cdot \\Delta E from moving up the curve",
         "observe": "Red arrows: U fission splits to medium A. Green: D+T fusion moves up from light A."
       },
       "controls": {
@@ -3299,7 +3372,7 @@
       "hint": "2D|3D · move source · add lead mm · watch count histogram",
       "principle": {
         "desc": "Geiger–Müller tubes detect ionizing radiation as discrete clicks. Count rate drops with distance (~1/r² geometry) and falls exponentially through absorber (μ·x).",
-        "equation": "Rate ∝ A / r² · e^(−μx)",
+        "equation": "Rate \\propto A / r^{2} \\cdot e^(-\\mu x)",
         "observe": "Cyan rings = flux spread. Shield slab between source and tube cuts rate."
       },
       "controls": {
@@ -4407,7 +4480,7 @@
       "hint": "2D|3D · pick moderator · watch fast (yellow) → thermal (blue) neutrons",
       "principle": {
         "desc": "Fission emits fast neutrons (~MeV). Moderators slow them by elastic collisions. Thermal neutrons are much more likely to cause another fission in enriched uranium — the heart of reactor physics.",
-        "equation": "σ_fission ↑ as E → 0.025 eV · N collisions ~ ln(E/E_th)/ξ",
+        "equation": "\\sigma_fission ↑ as E → 0.025 eV \\cdot N collisions ~ ln(E/E_th)/\\xi",
         "observe": "Grey block = moderator. Green plot: fission cross-section vs energy."
       },
       "controls": {
@@ -4427,7 +4500,7 @@
       "hint": "Scroll time · follow α/β steps · radon indoor-air note",
       "principle": {
         "desc": "U-238 decays through a long chain of α and β steps. ²²²Rn is a gas that can accumulate indoors. The series ends at stable lead-206.",
-        "equation": "Each step: N → N e^(−λt) with its own T½",
+        "equation": "Each step: N → N e^(-\\lambda t) with its own T\\frac{1}{2}",
         "observe": "Red = α, green = β⁻. Activity plot shows approach to secular equilibrium."
       },
       "controls": {
@@ -4698,7 +4771,7 @@
       "principle": {
         "desc": "This handbook opens with conservation laws, atomic models, duality, quantum postulates, and nuclear ideas — then lists the working formulas. Equations are true LaTeX (KaTeX), offline.",
         "equation": "E = mc^{2};;E = hf;;N = N_0 e^{-\\lambda t}",
-        "observe": "Use topic chips: start with “Basic principles & theories”, then constants, atoms, QM, nuclei, decay, fission."
+        "observe": "Use the topic chips. New cards cover orbits and shells, spectral series, Moseley, Bragg, Q-values, α-energy sharing, dating, attenuation, and the four-factor formula."
       },
       "controls": {
         "topics": "Topics",
@@ -4713,7 +4786,7 @@
       "hint": "Compare · Qubit · Gates · Hardware · Apply gate · Measure / Run shots",
       "principle": {
         "desc": "Classical computers move definite bits through logic gates. Quantum computers evolve complex amplitudes with unitary gates, then measurement samples |α|² and |β|². Algorithms use interference; hardware fights decoherence. Inspired by QEntangle’s quantum-computers lab — expanded here with fuller step-by-step Learn.",
-        "equation": "|ψ⟩ = α|0⟩ + β|1⟩    ·    P(0)=|α|²    ·    H|0⟩ = |+⟩",
+        "equation": "|\\psi\\rangle = \\alpha|0\\rangle + \\beta|1\\rangle \\cdot P(0)=|\\alpha|^{2} \\cdot H|0\\rangle = |+\\rangle",
         "observe": "Top status: classical register, quantum state, P(0)/P(1). Left = normal computer. Right = quantum (circuit, Bloch, amplitudes, cryostat, histogram). Modes only highlight what to focus on."
       },
       "controls": {
@@ -4799,7 +4872,7 @@
       "hint": "Tissue · RF pulse · B₀ · T1/T2 · watch FID · 2D Bloch + 3D coil",
       "principle": {
         "desc": "Nuclear spins align with B₀ (longitudinal M_z). An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while M_z recovers with T1. The free-induction decay (FID) is what NMR detects — MRI images encode spatial variation of these rates.",
-        "equation": "dM/dt = γ M × B − (M_x/T2, M_y/T2, (M_z−M₀)/T1)    ·    f_L = γB₀/2π",
+        "equation": "dM/dt = \\gamma M \\times B - (M_x/T2, M_y/T2, (M_z-M_{0})/T1) \\cdot f_L = \\gamma B_{0}/2\\pi",
         "observe": "2D: Bloch sphere side view + FID plot. 3D: sphere, B₀, RF coil, MRI bore. Apply 90° to start FID; compare tissue T1/T2."
       },
       "controls": {
@@ -4856,7 +4929,7 @@
       "hint": "g · A · hyperfine · linewidth · ν · 2D spectrum · 3D spin in cavity",
       "principle": {
         "desc": "Unpaired electrons resonate when microwave energy hν matches the Zeeman splitting gμ_BB. Hyperfine coupling to nuclei splits each line by A (mT). EPR identifies radicals, defects, and spin labels in chemistry and materials.",
-        "equation": "hν = g μ_B B    ·    ΔB_hf = A · m_I    ·    2ⁿ lines (n equiv. I=½)",
+        "equation": "h\\nu = g \\mu_B B \\cdot \\Delta B_hf = A \\cdot m_I \\cdot 2^{n} lines (n equiv. I=\\frac{1}{2})",
         "observe": "2D: absorption vs B with peak markers. 3D: spin precession in microwave cavity. Sweep g, A, and number of equivalent nuclei."
       },
       "controls": {
@@ -4913,7 +4986,7 @@
       "hint": "Preset · harmonics N · watch sum vs target",
       "principle": {
         "desc": "Any periodic function can be expanded in sin/cos harmonics. Truncating the series causes overshoot near jumps (Gibbs phenomenon).",
-        "equation": "f(t)=Σ aₙ sin(nωt)+bₙ cos(nωt)",
+        "equation": "f(t)=\\Sigma a_{n} sin(n\\omega t)+b_{n} cos(n\\omega t)",
         "observe": "Top: target (dashed) vs partial sum. Bottom: harmonic amplitudes."
       },
       "controls": {
@@ -4938,7 +5011,7 @@
       "hint": "Open or slit · amplitude · frequency",
       "principle": {
         "desc": "The wave equation governs ripples, sound, and EM waves. Finite-difference time domain (FDTD) updates each cell from neighbours (Laplacian).",
-        "equation": "∂²u/∂t² = c²∇²u",
+        "equation": "\\partial^{2}u/\\partial t^{2} = c^{2}\\nabla^{2}u",
         "observe": "Bright regions = crests. Slit → diffraction pattern."
       },
       "controls": {
@@ -4968,7 +5041,7 @@
       "hint": "Level n · toggle |ψ|²",
       "principle": {
         "desc": "The HO is exactly solvable. Wavefunctions are Hermite polynomials × Gaussian. Energies are equally spaced.",
-        "equation": "Eₙ=(n+½)ℏω   ·   ψₙ ∝ Hₙ(x)e^{-x²/2}",
+        "equation": "E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^{-x^{2}/2}",
         "observe": "Cyan: ψ(x). Fill: probability density."
       },
       "controls": {
@@ -4994,7 +5067,7 @@
       "hint": "Energy E · barrier height V₀ · width",
       "principle": {
         "desc": "Classically forbidden regions allow small but nonzero ψ inside barriers. Transmission drops exponentially with barrier width.",
-        "equation": "T(E) ≈ e^{-2κa}   for E<V₀",
+        "equation": "T(E) \\approx e^{-2\\kappa a} for E<V_{0}",
         "observe": "Left: ψ oscillates in wells, decays in barrier. Right: T(E) curve."
       },
       "controls": {
@@ -5022,7 +5095,7 @@
       "hint": "Diffusion D · 1D/2D · reset",
       "principle": {
         "desc": "Diffusion smooths sharp temperature gradients. Fourier modes decay exponentially — high k modes die fastest.",
-        "equation": "∂u/∂t = D∇²u",
+        "equation": "\\partial u/\\partial t = D\\nabla^{2}u",
         "observe": "Heatmap or curve flattens over time."
       },
       "controls": {
@@ -5047,7 +5120,7 @@
       "hint": "Matrix entries · mode n · length L",
       "principle": {
         "desc": "Av=λv defines special directions unchanged by A. Sturm–Liouville problems yield orthogonal eigenmodes on strings.",
-        "equation": "det(A−λI)=0   ·   sin(nπx/L)",
+        "equation": "det(A-\\lambda I)=0 \\cdot sin(n\\pi x/L)",
         "observe": "Left: eigenvectors from matrix. Right: standing wave mode."
       },
       "controls": {
@@ -5076,7 +5149,7 @@
       "hint": "Well width · level n",
       "principle": {
         "desc": "Discretise −ℏ²/2m d²/dx² on a grid inside V=0 well. Diagonalising gives approximate quantized energies.",
-        "equation": "−ℏ²/2m · d²ψ/dx² = Eψ",
+        "equation": "-\\hbar^{2}/2m \\cdot d^{2}\\psi/dx^{2} = E\\psi",
         "observe": "Ladder: computed Eₙ. Plot: ψ and |ψ|²."
       },
       "controls": {
@@ -5101,7 +5174,7 @@
       "hint": "Shape · width σ or w",
       "principle": {
         "desc": "The Fourier transform maps time ↔ frequency. Narrow pulses have broad spectra (uncertainty principle).",
-        "equation": "F(ω)=∫ f(t)e^{-iωt} dt",
+        "equation": "F(\\omega)=\\int f(t)e^{-i\\omega t} dt",
         "observe": "Left: f(t). Right: |F(ω)|."
       },
       "controls": {
@@ -5129,7 +5202,7 @@
       "hint": "Slide α · find minimum ⟨H⟩",
       "principle": {
         "desc": "Any trial wavefunction gives an upper bound on ground-state energy. Minimising ⟨ψ|H|ψ⟩ improves the estimate.",
-        "equation": "E₀ ≤ ⟨H⟩[ψ(α)]",
+        "equation": "E_{0} \\le \\langle H\\rangle[\\psi(\\alpha)]",
         "observe": "Green curve: ⟨H⟩ vs α. Minimum ≈ true E₀."
       },
       "controls": {
@@ -5153,7 +5226,7 @@
       "hint": "Phases φ₁, φ₂ · animation",
       "principle": {
         "desc": "AC and wave optics use e^{iωt} phasors. Superposition is vector addition in the complex plane.",
-        "equation": "z = A e^{i(ωt+φ)}",
+        "equation": "z = A e^{i(\\omega t+\\phi)}",
         "observe": "Circles: individual phasors. Wave: Re[z₁+z₂]."
       },
       "controls": {
@@ -5178,7 +5251,7 @@
       "hint": "l and m sliders (l≤4)",
       "principle": {
         "desc": "Yₗᵐ are eigenfunctions of L² and L_z on the sphere. They label atomic orbital angular patterns.",
-        "equation": "Yₗᵐ(θ,φ)   ·   l=0,1,2…",
+        "equation": "Y_{l}ᵐ(\\theta,\\phi) \\cdot l=0,1,2…",
         "observe": "Heatmap over θ (vertical) and φ (horizontal)."
       },
       "controls": {
@@ -5205,7 +5278,7 @@
       "hint": "Legendre or Bessel · orders",
       "principle": {
         "desc": "SL problems d/dx[p(x)y']+(λw−q)y=0 yield complete orthogonal sets used in PDE separation.",
-        "equation": "∫ PₘPₙ dx ∝ δₘₙ",
+        "equation": "\\int P_{m}P_{n} dx \\propto \\delta_{mn}",
         "observe": "Plotted functions; product shows orthogonality when distinct."
       },
       "controls": {
@@ -5240,7 +5313,7 @@
       "hint": "Preset · F and k · speed",
       "principle": {
         "desc": "Coupled diffusion-reaction PDEs produce Turing patterns — spatial structure from instability of uniform state.",
-        "equation": "∂u/∂t = Dᵤ∇²u − uv² + F(1−u)",
+        "equation": "\\partial u/\\partial t = D_{u}\\nabla^{2}u - uv^{2} + F(1-u)",
         "observe": "v-field heatmap evolves in time."
       },
       "controls": {
@@ -5270,7 +5343,7 @@
       "hint": "ω · Δt · initial x",
       "principle": {
         "desc": "Different finite-difference schemes trade accuracy vs stability. Symplectic leapfrog preserves energy better than Euler.",
-        "equation": "ẍ = −ω²x",
+        "equation": "ẍ = -\\omega^{2}x",
         "observe": "Time plot + phase-space spirals (Euler) vs closed loops (leapfrog)."
       },
       "controls": {
@@ -5834,6 +5907,251 @@
           "title": "D–T boost",
           "desc": "Fusion neutrons (schematic) help fission the pit more completely."
         }
+      }
+    },
+    "xray_image": {
+      "navTitle": "X-ray Image",
+      "title": "X-ray Image",
+      "desc": "A chest radiograph. Bone stops more of the beam than soft tissue because the photoelectric effect grows with Z cubed.",
+      "hint": "Drag to orbit. Raise the tube energy and watch the bones fade on the film.",
+      "explain": "At {energy} keV, {soft}% of the beam gets through soft tissue and only {bone}% gets through bone. The film is white where the beam was stopped. Bone blocks more because that extra absorption grows as $Z^3$.",
+      "principle": {
+        "desc": "An X-ray tube sends a beam through the body onto a detector. Each layer removes some of the beam, so the transmission is an exponential. Soft tissue and bone do not remove the beam equally. At diagnostic energies the photoelectric part of the absorption grows as Z cubed over E cubed. Calcium in bone has a higher Z than the light atoms in tissue, so bone casts a white shadow. Raise the energy and that extra absorption fades, so the picture loses contrast.",
+        "equation": "T = e^{-\\mu x};;\\mu = \\mu_C + C\\,\\rho Z^{3}/E^{3}",
+        "observe": "The gold cone is the beam. The pale ribs and spine are bone. The screen on the right is the radiograph: white means the beam was stopped. At about 60 keV the spine is bright and the lung region is gray. Near 120 keV both are gray."
+      },
+      "legend": {
+        "beam": "X-ray beam",
+        "tissue": "soft tissue",
+        "bone": "bone",
+        "film": "radiograph"
+      },
+      "controls": {
+        "title": "Tube",
+        "lead": "Transmission through a fixed chest: 16 cm of soft tissue, or 12 cm of tissue plus 4 cm of bone. $T = e^{-\\mu x}$.",
+        "energy": "Photon energy",
+        "energyHelp": "A real tube is set in kilovolts. Higher energy means the beam punches through bone as well as tissue."
+      },
+      "info": {
+        "soft": "Through tissue",
+        "bone": "Through bone",
+        "contrast": "Bone contrast"
+      }
+    },
+    "mri_scanner": {
+      "navTitle": "MRI Scanner",
+      "title": "MRI Scanner",
+      "desc": "A hospital magnet tips hydrogen nuclei only when the radio wave matches their precession frequency.",
+      "hint": "Match the radio frequency to 42.58 times B. Drag to look into the bore.",
+      "explain": "In this {field} T magnet the hydrogen nuclei precess at {freq} MHz, because $f = 42.58\\times B$. The radio is set to {rf} MHz, so the scanner is {match}. The slice on the monitor appears only on resonance.",
+      "principle": {
+        "desc": "The body is mostly water, and each hydrogen nucleus is a tiny magnet. In the scanner field B those nuclei precess at a frequency set by the proton gyromagnetic ratio. A radio pulse tips them, and the scanner listens to the signal they send back, only when the radio is on that frequency. The picture on the monitor is one slice. Off resonance, the spins stay along the field and the slice stays dark. This is the same resonance as the NMR lab, built as a scanner.",
+        "equation": "f = 42.58\\,\\mathrm{MHz/T}\\times B",
+        "observe": "The ring is the magnet. Blue arrows are hydrogen nuclei. On resonance they tip over and the slice on the monitor lights. Change B and the matching frequency moves with it."
+      },
+      "legend": {
+        "magnet": "scanner magnet",
+        "proton": "hydrogen nucleus",
+        "slice": "image slice"
+      },
+      "controls": {
+        "title": "Scanner",
+        "lead": "Resonance is $f = 42.58\\,\\mathrm{MHz/T}\\times B$. The signal is strong only when the radio sits on that frequency.",
+        "field": "Magnetic field",
+        "fieldHelp": "Clinical scanners are often 1.5 T or 3 T.",
+        "rf": "Radio frequency",
+        "rfHelp": "Slide this onto the resonance readout. A few megahertz off, and the signal collapses."
+      },
+      "info": {
+        "resonance": "Resonance",
+        "rf": "Radio set to",
+        "signal": "Signal",
+        "match": "Match",
+        "on": "on resonance",
+        "near": "close",
+        "off": "off resonance"
+      }
+    },
+    "pet_scan": {
+      "navTitle": "PET Scan",
+      "title": "PET Scan",
+      "desc": "A tracer emits a positron. Each annihilation makes two 511 keV photons that leave back to back, and the ring finds where they started.",
+      "hint": "Move the tracer. Pairs of yellow lines cross at the source.",
+      "explain": "The tracer is {place}. Each annihilation makes two photons of 511 keV that leave 180° apart. Every yellow line passes through the red spot, so the crossing is the organ that took up the tracer.",
+      "principle": {
+        "desc": "A PET tracer such as a sugar labeled with fluorine-18 is taken up where cells are busy. The nucleus emits a positron. The positron meets an electron and both vanish. Their rest energy becomes two gamma photons of 511 keV each, flying in opposite directions so momentum is conserved. The ring records the two detectors that fired together. That pair is one line. Many lines cross at the organ that held the tracer.",
+        "equation": "e^{+}+e^{-}\\rightarrow 2\\gamma;;E_{\\gamma}=511\\,\\mathrm{keV},\\quad \\theta=180^{\\circ}",
+        "observe": "The red spot is the tracer. Each flash marks two detectors hit by one annihilation. The yellow lines are lines of response. Slide the source and the crossing point moves with it."
+      },
+      "legend": {
+        "tracer": "tracer",
+        "gamma": "511 keV photon",
+        "ring": "detector ring"
+      },
+      "controls": {
+        "title": "Tracer",
+        "lead": "Every annihilation gives two photons of $511\\,\\mathrm{keV}$, $180^{\\circ}$ apart. The ring does not need to know the direction in advance. The crossing of many lines locates the source.",
+        "source": "Source position",
+        "sourceHelp": "Left and right in the body. The lines always pass through the red spot."
+      },
+      "info": {
+        "photon": "Each photon",
+        "angle": "Opening angle",
+        "place": "Tracer sits",
+        "left": "left side",
+        "right": "right side",
+        "center": "on the midline"
+      }
+    },
+    "isotope_id": {
+      "navTitle": "Isotope Identification",
+      "title": "Isotope Identification",
+      "desc": "A mass spectrometer names neon because the beam lands in three places, at masses 20, 21, and 22.",
+      "hint": "Drag to see the three arcs. A stronger field pulls every landing closer to the source.",
+      "explain": "Same energy and charge, so the arc grows as $\\sqrt{m}$. Neon makes three beams: mostly mass 20, a little 22, and a trace of 21. At {field} T every radius shrinks together and the mass ratios stay put.",
+      "principle": {
+        "desc": "The ions leave with the same kinetic energy and the same charge. In the magnetic field the radius of the semicircle is proportional to the square root of the mass. Neon has three stable isotopes, so one element draws three lines. Neon-20 is about 90.5 percent, neon-22 about 9.3 percent, and neon-21 only 0.27 percent. The picture spreads those landings so the eye can separate them. The ratios in the table are the true square roots of the masses. This is the same separation as the mass-spectrometer lab, read as a name for the sample.",
+        "equation": "r = \\sqrt{2mV}/(qB) \\propto \\sqrt{m}",
+        "observe": "Cyan is neon-20, the thick beam. Amber is the rare neon-21. Violet is neon-22. Raise B and all three radii shrink together. The magnet poles are the blue and red blocks."
+      },
+      "legend": {
+        "ne20": "Ne-20, about 90.5%",
+        "ne21": "Ne-21, 0.27%",
+        "ne22": "Ne-22, about 9.3%",
+        "magnet": "magnet pole"
+      },
+      "controls": {
+        "title": "Spectrometer",
+        "lead": "Same energy and charge, so $r \\propto \\sqrt{m}/B$. The gaps on the detector are drawn wider than a real instrument so the three isotopes stay visible.",
+        "field": "Magnetic field",
+        "fieldHelp": "A stronger field bends every ion harder. The mass ratios do not change."
+      },
+      "info": {
+        "field": "Field"
+      }
+    },
+    "carbon_dating": {
+      "navTitle": "Carbon Dating",
+      "title": "Carbon Dating",
+      "desc": "Carbon-14 in a dead sample falls by half every 5730 years. The fraction left is the time since death.",
+      "hint": "The sample opens at one half-life. Slide the age and count the green nuclei.",
+      "explain": "After {years} years, {lives} half-lives, {left}% of the carbon-14 is still in the wood. Half remains at 5730 years. Green dots have not decayed yet.",
+      "principle": {
+        "desc": "Living things take in carbon, including a trace of carbon-14 made by cosmic rays. After death, no new carbon-14 arrives, and the nuclei that remain decay with a half-life of 5730 years. Measure the fraction still there and the age follows from the decay law. One half-life leaves half. Two half-lives leave a quarter. The green dots are the carbon-14 still in the sample. The dark dots have already decayed.",
+        "equation": "N = N_0 e^{-\\lambda t};;t_{1/2} = 5730\\,\\mathrm{y};;t = t_{1/2}\\,\\ln(N_0/N)/\\ln 2",
+        "observe": "The log is the sample. At 5730 years, 18 of the 36 dots are still green. At 11460 years only about a quarter remain. Drag the age back to zero and every dot is green."
+      },
+      "legend": {
+        "sample": "sample",
+        "c14": "C-14 remaining",
+        "gone": "already decayed"
+      },
+      "controls": {
+        "title": "Age",
+        "lead": "Half-life $t_{1/2} = 5730$ years. Remaining fraction $N/N_0 = (1/2)^{t/t_{1/2}}$.",
+        "years": "Years since death",
+        "yearsHelp": "The lab sets the age so you can see the fraction. A real measurement does the reverse: the fraction gives the age."
+      },
+      "info": {
+        "half": "Half-life",
+        "lives": "Half-lives elapsed",
+        "left": "C-14 remaining"
+      }
+    },
+    "solar_cell": {
+      "navTitle": "Solar Cell",
+      "title": "Solar Cell",
+      "desc": "A photon frees an electron in silicon only when its energy clears the 1.12 eV gap. That current lights the lamp.",
+      "hint": "Green light works. Slide into the infrared, past about 1100 nm, and the lamp goes out.",
+      "explain": "This {nm} nm photon carries {energy} eV. Silicon needs 1.12 eV, from $E = 1240/\\lambda$. The cell is {state}.",
+      "principle": {
+        "desc": "A solar cell is a photoelectric device in a solid. Silicon’s band gap is 1.12 eV. The photon energy is 1240 eV·nm divided by the wavelength. If the photon is below the gap, it cannot lift an electron into the conduction band, and the current is zero. If it is above the gap, each absorbed photon can free one electron, and the current follows the brightness. The lamp is the load. This is the photoelectric threshold, used as a panel.",
+        "equation": "E = 1240\\,\\mathrm{eV\\cdot nm}/\\lambda;;E > 1.12\\,\\mathrm{eV}",
+        "observe": "Photons fall from the sun onto the blue panel. Above the gap, blue electrons run along the wire and the lamp glows. Past about 1100 nm the photons still arrive, but the lamp stays dark."
+      },
+      "legend": {
+        "photon": "photon",
+        "cell": "silicon cell",
+        "electron": "freed electron",
+        "lamp": "load lamp"
+      },
+      "controls": {
+        "title": "Sunlight",
+        "lead": "Photon energy $E = 1240/\\lambda$ with $\\lambda$ in nanometres and $E$ in electronvolts. Silicon conducts only for $E > 1.12\\,\\mathrm{eV}$.",
+        "wavelength": "Wavelength",
+        "wavelengthHelp": "Visible light is about 400 to 700 nm. The silicon threshold is near 1100 nm.",
+        "intensity": "Brightness",
+        "intensityHelp": "More photons mean more current, but only after the wavelength has cleared the gap."
+      },
+      "info": {
+        "energy": "Photon energy",
+        "gap": "Silicon gap",
+        "current": "Current",
+        "state": "Cell",
+        "conducting": "making current",
+        "dark": "below the gap"
+      }
+    },
+    "power_plant": {
+      "navTitle": "Nuclear Power Plant",
+      "title": "Nuclear Power Plant",
+      "desc": "Control rods hold the chain reaction at k = 1. The heat turns a turbine. This is a power station, not a weapon.",
+      "hint": "Rods halfway keep the power steady. Pull them out and the power climbs. Push them in and it falls.",
+      "explain": "The rods set k to {k}. Power is {power}% and the core is {status}. At k = 1 each generation of neutrons replaces itself, so the turbine holds a steady speed.",
+      "principle": {
+        "desc": "In the core, each fission can cause another. k is the number of neutrons in the next generation divided by the number now. Control rods absorb neutrons. With the rods halfway in, k is 1 and the power stays put. Rods out, k is a little above 1 and the power rises slowly. Rods in, k is below 1 and the power falls. The heat boils water, the steam turns the turbine, and the tower dumps waste heat. The model is a slow teaching step, not a reactor design.",
+        "equation": "k = \\text{neutrons next}/\\text{neutrons now};;dP/dt = (k-1)P/\\tau",
+        "observe": "Orange rods are fuel. Dark rods are the control rods. The blades are the turbine. At 50 percent insertion the power holds. At 0 percent it climbs and the turbine speeds up. At 100 percent it settles down."
+      },
+      "legend": {
+        "fuel": "fuel",
+        "rods": "control rod",
+        "turbine": "turbine",
+        "tower": "cooling tower"
+      },
+      "controls": {
+        "title": "Control room",
+        "lead": "Rods set $k$. At $k = 1$ the power is steady. The power moves as $dP/dt = (k-1)P/\\tau$.",
+        "rod": "Rods inserted",
+        "rodHelp": "0 percent is rods out. 50 percent is the steady setting. 100 percent is rods fully in."
+      },
+      "info": {
+        "k": "Multiplication k",
+        "power": "Power",
+        "status": "Core",
+        "steady": "steady",
+        "rising": "rising",
+        "falling": "falling"
+      }
+    },
+    "smoke_detector": {
+      "navTitle": "Smoke Detector",
+      "title": "Smoke Detector",
+      "desc": "A tiny alpha source ionizes the air in a chamber. Smoke grabs those ions, the current drops, and the alarm sounds.",
+      "hint": "With clear air the lamp is green. Add smoke and the alpha tracks shorten, the current falls, and the lamp turns red.",
+      "explain": "Alpha particles ionize the air between the plates. Smoke catches those ions, so the current is {current}% of the clear-air value and the alarm is {alarm}.",
+      "principle": {
+        "desc": "A household ionization alarm holds a speck of americium-241. Its alpha particles knock electrons off air molecules between two plates, and that ion current is the normal signal. Smoke particles are large compared with an ion. They catch the ions, so fewer charges reach the plates. The current falls as 1 over 1 plus a constant times the smoke. Below about 45 percent of the clear-air current, the lamp turns red. The same alpha particle that Rutherford scattered is here doing a job in a ceiling.",
+        "equation": "I = I_0/(1+c\\,n)",
+        "observe": "The gold dot is the source. Yellow streaks are alpha tracks. Blue dots are ions drifting to the red plate. Gray puffs are smoke. The lamp on the housing is green until the current collapses."
+      },
+      "legend": {
+        "source": "Am-241 source",
+        "alpha": "alpha track",
+        "ion": "ion",
+        "alarm": "alarm lamp"
+      },
+      "controls": {
+        "title": "Chamber",
+        "lead": "Clear-air current is $I_0$. With smoke, $I = I_0/(1+c n)$. The alarm trips when the current falls below 45 percent.",
+        "smoke": "Smoke",
+        "smokeHelp": "0 is clean air. A full chamber is 100. Watch the current percentage in the table."
+      },
+      "info": {
+        "current": "Ion current",
+        "alarm": "Alarm",
+        "yes": "sounding",
+        "no": "quiet"
       }
     }
   },
